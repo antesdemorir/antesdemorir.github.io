@@ -1,14 +1,118 @@
 {
  "8746f79675": {
-  "estado": "error",
-  "motivo": "TIDAL 400 /searchResults/Miles%20Davis%20Kind%20of%20Blue/relationships/albums · INVALID_REQUEST Invalid resource ID"
+  "estado": "✅",
+  "score": 1,
+  "via": "texto",
+  "motivos": [
+   "año exacto",
+   "versión ampliada/remaster"
+  ],
+  "id": "2178485",
+  "url": "https://tidal.com/album/2178485",
+  "titulo_tidal": "Kind Of Blue (Legacy Edition)",
+  "artistas_tidal": [
+   "Miles Davis"
+  ],
+  "fecha_tidal": "1959-08-17",
+  "cover": "https://resources.tidal.com/images/5b3b8e43/97ef/4eb3/ae88/54c80a995b9b/640x640.jpg",
+  "cover_s": "https://resources.tidal.com/images/5b3b8e43/97ef/4eb3/ae88/54c80a995b9b/320x320.jpg",
+  "calidad": "Lossless",
+  "temas": 21,
+  "duracion_min": 120.8,
+  "disponible_ar": true,
+  "alternativas": [
+   {
+    "id": "108298921",
+    "titulo": "Take Off: The Complete Blue Note Albums",
+    "fecha": "2014-05-13"
+   },
+   {
+    "id": "1218890",
+    "titulo": "Blue Haze",
+    "fecha": "1954-01-01"
+   },
+   {
+    "id": "1741406",
+    "titulo": "Milestones",
+    "fecha": "1958-04-01"
+   }
+  ]
  },
  "167d7ebf4b": {
-  "estado": "error",
-  "motivo": "TIDAL 400 /searchResults/Prince%20and%20The%20Revolution%20Purple%20Rain/relationships/albums · INVALID_REQUEST Invalid resource ID"
+  "estado": "✅",
+  "score": 1,
+  "via": "texto",
+  "motivos": [
+   "año exacto"
+  ],
+  "id": "363642639",
+  "url": "https://tidal.com/album/363642639",
+  "titulo_tidal": "Purple Rain",
+  "artistas_tidal": [
+   "Prince"
+  ],
+  "fecha_tidal": "1984-06-25",
+  "cover": "https://resources.tidal.com/images/1c803968/9d50/4c61/9412/c4c6c4768139/640x640.jpg",
+  "cover_s": "https://resources.tidal.com/images/1c803968/9d50/4c61/9412/c4c6c4768139/320x320.jpg",
+  "calidad": "Lossless",
+  "temas": 9,
+  "duracion_min": 43.9,
+  "disponible_ar": true,
+  "alternativas": [
+   {
+    "id": "231013116",
+    "titulo": "Prince and The Revolution: Live (2022 Remaster)",
+    "fecha": "2022-06-03"
+   },
+   {
+    "id": "3120808",
+    "titulo": "Prince",
+    "fecha": "1979-10-01"
+   },
+   {
+    "id": "50032890",
+    "titulo": "The Karaoke Channel - Sing Purple Rain Like Prince and the Revolution",
+    "fecha": "2015-07-31"
+   }
+  ]
  },
  "d134c46b90": {
-  "estado": "error",
-  "motivo": "TIDAL 400 /searchResults/John%20Coltrane%20A%20Love%20Supreme/relationships/albums · INVALID_REQUEST Invalid resource ID"
+  "estado": "✅",
+  "score": 1,
+  "via": "texto",
+  "motivos": [
+   "año exacto",
+   "versión ampliada/remaster"
+  ],
+  "id": "4012854",
+  "url": "https://tidal.com/album/4012854",
+  "titulo_tidal": "A Love Supreme (Deluxe Edition)",
+  "artistas_tidal": [
+   "John Coltrane"
+  ],
+  "fecha_tidal": "1965-02-01",
+  "cover": "https://resources.tidal.com/images/5f7462cf/44ab/4485/9b0f/f12a884e5066/640x640.jpg",
+  "cover_s": "https://resources.tidal.com/images/5f7462cf/44ab/4485/9b0f/f12a884e5066/320x320.jpg",
+  "calidad": "Lossless",
+  "temas": 13,
+  "duracion_min": 110.3,
+  "disponible_ar": true,
+  "alternativas": [
+   {
+    "id": "194646280",
+    "titulo": "A Love Supreme, Pt. IV - Psalm (Live In Seattle)",
+    "fecha": "2021-08-26"
+   },
+   {
+    "id": "201312894",
+    "titulo": "A Love Supreme: Live In Seattle",
+    "fecha": "2021-10-22"
+   },
+   {
+    "id": "203607773",
+    "titulo": "A Love Supreme: The Platinum Collection",
+    "fecha": "1965-02-01"
+   }
+  ]
  }
 }
