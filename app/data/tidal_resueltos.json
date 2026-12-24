@@ -4,21 +4,20 @@
   "score": 1,
   "via": "texto",
   "motivos": [
-   "año exacto",
-   "versión ampliada/remaster"
+   "año exacto"
   ],
-  "id": "2178485",
-  "url": "https://tidal.com/album/2178485",
-  "titulo_tidal": "Kind Of Blue (Legacy Edition)",
+  "id": "655910",
+  "url": "https://tidal.com/album/655910",
+  "titulo_tidal": "Kind Of Blue",
   "artistas_tidal": [
    "Miles Davis"
   ],
   "fecha_tidal": "1959-08-17",
-  "cover": "https://resources.tidal.com/images/5b3b8e43/97ef/4eb3/ae88/54c80a995b9b/640x640.jpg",
-  "cover_s": "https://resources.tidal.com/images/5b3b8e43/97ef/4eb3/ae88/54c80a995b9b/320x320.jpg",
-  "calidad": "Lossless",
-  "temas": 21,
-  "duracion_min": 120.8,
+  "cover": "https://resources.tidal.com/images/17c191bd/4a70/43e3/a620/933220d212c7/640x640.jpg",
+  "cover_s": "https://resources.tidal.com/images/17c191bd/4a70/43e3/a620/933220d212c7/320x320.jpg",
+  "calidad": "Hi-Res",
+  "temas": 5,
+  "duracion_min": 45.4,
   "disponible_ar": true,
   "alternativas": [
    {
@@ -81,21 +80,20 @@
   "score": 1,
   "via": "texto",
   "motivos": [
-   "año exacto",
-   "versión ampliada/remaster"
+   "año exacto"
   ],
-  "id": "4012854",
-  "url": "https://tidal.com/album/4012854",
-  "titulo_tidal": "A Love Supreme (Deluxe Edition)",
+  "id": "77609729",
+  "url": "https://tidal.com/album/77609729",
+  "titulo_tidal": "A Love Supreme",
   "artistas_tidal": [
    "John Coltrane"
   ],
   "fecha_tidal": "1965-02-01",
-  "cover": "https://resources.tidal.com/images/5f7462cf/44ab/4485/9b0f/f12a884e5066/640x640.jpg",
-  "cover_s": "https://resources.tidal.com/images/5f7462cf/44ab/4485/9b0f/f12a884e5066/320x320.jpg",
-  "calidad": "Lossless",
-  "temas": 13,
-  "duracion_min": 110.3,
+  "cover": "https://resources.tidal.com/images/2378206e/b3b8/416c/9f40/c36a4b71729c/640x640.jpg",
+  "cover_s": "https://resources.tidal.com/images/2378206e/b3b8/416c/9f40/c36a4b71729c/320x320.jpg",
+  "calidad": "Hi-Res",
+  "temas": 4,
+  "duracion_min": 32.8,
   "disponible_ar": true,
   "alternativas": [
    {
