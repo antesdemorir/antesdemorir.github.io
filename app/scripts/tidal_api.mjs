@@ -29,7 +29,12 @@ export async function tidalGet(path, params = {}) {
     const r = await fetch(u, { headers: { Authorization: `Bearer ${await token()}`, Accept: "application/vnd.api+json" } });
     if (r.status === 429) { await new Promise(s => setTimeout(s, 1000 * 2 ** i)); continue; }
     if (r.status === 401) { tok = null; continue; }
-    if (!r.ok) throw new Error(`TIDAL ${r.status} ${path}`);
+    if (!r.ok) {
+      // Se guarda el motivo que da TIDAL (sin datos sensibles: nunca incluye el token ni la clave) para poder diagnosticar
+      let det = "";
+      try { const j = await r.json(); det = (j.errors || []).map(e => [e.code, e.detail, e.source?.parameter].filter(Boolean).join(" ")).join(" | "); } catch {}
+      const e = new Error(`TIDAL ${r.status} ${path}${det ? " · " + det.slice(0, 300) : ""}`); e.status = r.status; throw e;
+    }
     return r.json();
   }
   throw new Error("TIDAL rate limit");
@@ -58,7 +63,23 @@ export async function porIds(ids) {
 export async function porBarcode(upc) {
   return aplanar(await tidalGet("/albums", { "filter[barcodeId]": upc, include: ["artists", "coverArt"] }));
 }
+// Búsqueda: prueba primero la relación de álbumes y, si TIDAL la rechaza, la búsqueda general con álbumes incluidos.
+let VARIANTE = 0;
+const VARIANTES = [
+  q => tidalGet(`/searchResults/${encodeURIComponent(q)}/relationships/albums`, { explicitFilter: "INCLUDE" }),
+  q => tidalGet(`/searchResults/${encodeURIComponent(q)}`, { include: ["albums"], explicitFilter: "INCLUDE" }),
+  q => tidalGet(`/searchResults/${encodeURIComponent(q)}/relationships/albums`, {}),
+];
 export async function buscar(q, n = 8) {
-  const d = await tidalGet(`/searchResults/${encodeURIComponent(q)}/relationships/albums`, {});
-  return porIds((d.data || []).slice(0, n).map(x => x.id));
+  let ultimo;
+  for (let i = VARIANTE; i < VARIANTES.length; i++) {
+    try {
+      const d = await VARIANTES[i](q);
+      VARIANTE = i;                       // la que funcionó se usa para el resto
+      const rel = d.data?.relationships?.albums?.data;
+      const ids = (Array.isArray(d.data) ? d.data : rel || []).filter(x => x.type === "albums").map(x => x.id);
+      return porIds(ids.slice(0, n));
+    } catch (e) { ultimo = e; if (e.status !== 400 && e.status !== 404) throw e; }
+  }
+  throw ultimo;
 }
