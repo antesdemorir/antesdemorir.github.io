@@ -1,0 +1,1 @@
+{"type":"module","name":"antes-de-morir","private":true,"scripts":{"test":"node --test tests/*.test.mjs","resolver":"node scripts/tidal_resolver.mjs"},"dependencies":{"@fontsource/inter":"^5.3.0","axe-core":"^4.14.1"}}
