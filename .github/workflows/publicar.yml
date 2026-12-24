@@ -1,0 +1,46 @@
+# Publica la app en GitHub Pages cada vez que cambia algo en app/ o en el canon.
+# Gratis: GitHub Pages y los minutos de Actions no se cobran en repositorios públicos.
+name: Publicar app
+
+on:
+  push:
+    branches: [main]
+    paths: ["app/**", "canon/dist/**", ".github/workflows/publicar.yml"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main            # si lo llama el buscador de TIDAL, toma el canon recién guardado
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Armar índice liviano y fichas
+        working-directory: app
+        run: node scripts/build_canon.mjs
+      - name: Tests (si fallan, no se publica)
+        working-directory: app
+        run: node --test tests/*.test.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app/public
+      - id: deploy
+        uses: actions/deploy-pages@v4
