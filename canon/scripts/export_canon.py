@@ -101,7 +101,7 @@ for i, r in enumerate(rows, 1):
     if fi.get("interpretes"): d["interpretes"] = fi["interpretes"]
     d.update({k: fi.get(k) for k in ("subgenero", "idioma", "texto", "temas", "catalogo", "periodo", "anio_composicion",
                                      "anio_grabacion", "sello", "por_que", "alternativas")})
-    d["tidal"] = tidal.get(i_d, {"estado": "pendiente"})
+    d["tidal"] = tidal.get(i_d) if tidal.get(i_d, {}).get("estado") in ("✅", "⚠", "❌") else {"estado": "pendiente"}
     if r.get("reemplaza_a"): d["reemplaza_a"] = r["reemplaza_a"]
     d["duracion_min"] = d["tidal"].get("duracion_min")
     discos.append(d)
