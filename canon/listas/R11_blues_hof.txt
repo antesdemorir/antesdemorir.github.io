@@ -1,0 +1,69 @@
+0;Robert Johnson;King of the Delta Blues Singers;1961
+0;B.B. King;Live at the Regal;1965
+0;Muddy Waters;McKinley Morganfield A.K.A. Muddy Waters;1971
+0;Muddy Waters;The Best of Muddy Waters;1958
+0;Charley Patton;Founder of the Delta Blues;1970
+0;Magic Sam;West Side Soul;1968
+0;Little Walter;Boss Blues Harmonica;1972
+0;Junior Wells;Hoodoo Man Blues;1965
+0;Howlin' Wolf;Chester Burnett A.K.A. Howlin' Wolf;1972
+0;Howlin' Wolf;Howlin' Wolf;1962
+0;Albert King;Born Under a Bad Sign;1967
+0;Albert Collins;Ice Pickin';1978
+0;Willie Dixon;I Am the Blues;1970
+0;Albert King;Live Wire/Blues Power;1968
+0;Freddie King;Hide Away;1969
+0;Bobby "Blue" Bland;Two Steps from the Blues;1961
+0;Leroy Carr;Blues Before Sunrise;1962
+0;Muddy Waters;Down on Stovall's Plantation;1966
+0;Elmore James;The Original Flair & Meteor Sides;1984
+0;Otis Rush;Right Place, Wrong Time;1976
+0;Bessie Smith;The World's Greatest Blues Singer;1970
+0;Albert Collins, Robert Cray & Johnny Copeland;Showdown!;1985
+0;Robert Nighthawk;Live on Maxwell Street 1964;1980
+0;Skip James;The Complete 1931 Session;1986
+0;Magic Sam Blues Band;Black Magic;1969
+0;Muddy Waters;Can't Get No Grindin';1973
+0;Various Artists;Chicago/The Blues/Today!;1966
+0;Little Walter;The Best of Little Walter;1958
+0;Bukka White;Parchman Farm;1970
+0;Champion Jack Dupree;Blues from the Gutter;1958
+0;Son House;Father of the Folk Blues;1965
+0;Jimmy Rogers;Chicago Bound;1970
+0;Otis Spann;Otis Spann Is the Blues;1961
+0;Big Joe Turner;The Boss of the Blues;1956
+0;Hound Dog Taylor & the Houserockers;Hound Dog Taylor & the Houserockers;1971
+0;Paul Butterfield Blues Band;The Paul Butterfield Blues Band;1965
+0;Albert King;I'll Play the Blues for You;1972
+0;Junior Wells;Blues Hit Big Town;1977
+0;Mississippi Fred McDowell;Mississippi Delta Blues;1964
+0;B.B. King;Live in Cook County Jail;1971
+0;Junior Wells;It's My Life, Baby!;1966
+0;Z. Z. Hill;Down Home;1982
+0;Mississippi Fred McDowell;I Do Not Play No Rock 'n' Roll;1970
+0;Etta James;Tell Mama;1968;;Soul/R&B
+0;Junior Parker;Driving Wheel;1962
+0;Sonny Boy Williamson II;Down and Out Blues;1960
+0;Bobby Bland;Members Only;1985
+0;Big Joe Williams;Piney Woods Blues;1958
+0;Etta James;Etta James Rocks the House;1964;;Soul/R&B
+0;Jimmy Reed;I'm Jimmy Reed;1958
+0;Freddie King;Freddy King Sings;1961
+0;Alberta Hunter;Amtrak Blues;1978
+0;T-Bone Walker;T-Bone Blues;1959
+0;Robert Cray;Strong Persuader;1986
+0;Fenton Robinson;I Hear Some Blues Downstairs;1977
+0;Lowell Fulson;Hung Down Head;1970
+0;Sam Cooke;Night Beat;1963;;Soul/R&B
+0;Robert Cray;False Accusations;1985
+0;Howlin' Wolf;The Real Folk Blues;1965
+0;Buddy Guy;Damn Right, I've Got the Blues;1991
+0;The Robert Cray Band;Bad Influence;1983
+0;Howlin' Wolf;More Real Folk Blues;1967
+0;Howlin' Wolf;Moanin' in the Moonlight;1959
+0;J.B. Hutto;Hawk Squat;1969
+0;John Lee Hooker;The Real Folk Blues;1966
+0;B.B. King;Blues Is King;1967
+0;Elmore James;The Sky Is Crying;1965
+0;Bo Diddley;Bo Diddley;1958
+0;Bobby Bland;Here's the Man!;1962

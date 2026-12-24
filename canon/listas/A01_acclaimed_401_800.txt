@@ -1,0 +1,400 @@
+401;Grateful Dead;American Beauty;1970
+402;Arctic Monkeys;AM;2013
+403;Steely Dan;Pretzel Logic;1974
+404;Madvillain;Madvillainy;2004
+405;Aerosmith;Toys in the Attic;1975
+406;IDLES;Joy as an Act of Resistance;2018
+407;Jamie xx;In Colour;2015
+408;The Crickets;The "Chirping" Crickets;1957
+409;Tame Impala;Lonerism;2012
+410;Buena Vista Social Club;Buena Vista Social Club;1997
+411;The National;High Violet;2010
+412;Charles Mingus;The Black Saint and the Sinner Lady;1963
+413;Talk Talk;Spirit of Eden;1988
+414;Creedence Clearwater Revival;Willy and the Poor Boys;1969
+415;Randy Newman;Sail Away;1972
+416;Tortoise;Millions Now Living Will Never Die;1996
+417;The Rolling Stones;Some Girls;1978
+418;The Police;Reggatta de Blanc;1979
+419;Prince;Dirty Mind;1980
+420;Dexys Midnight Runners;Searching for the Young Soul Rebels;1980
+421;Dead Kennedys;Fresh Fruit for Rotting Vegetables;1980
+422;Tracy Chapman;Tracy Chapman;1988
+423;Yo La Tengo;I Can Hear the Heart Beating As One;1997
+424;Grimes;Visions;2012
+425;Madonna;Ray of Light;1998
+426;Elvis Costello and The Attractions;Armed Forces;1979
+427;Richard and Linda Thompson;I Want to See the Bright Lights Tonight;1974
+428;Aerosmith;Rocks;1976
+429;Iron Maiden;The Number of the Beast;1982
+430;TV on the Radio;Dear Science;2008
+431;Hüsker Dü;New Day Rising;1985
+432;Eno;Here Come the Warm Jets;1974
+433;Kraftwerk;Computerwelt / Computer World;1981
+434;Sinéad O'Connor;I Do Not Want What I Haven't Got;1990
+435;New Order;Technique;1989
+436;Sonic Youth;Goo;1990
+437;Sleater-Kinney;Dig Me Out;1997
+438;James Blake;James Blake;2011
+439;Donald Fagen;The Nightfly;1982
+440;Crosby, Stills & Nash;Crosby, Stills & Nash;1969
+441;The B-52's;The B-52's;1979
+442;SZA;Ctrl;2017
+443;Paul McCartney and Wings;Band on the Run;1973
+444;Green Day;American Idiot;2004
+445;Randy Newman;12 Songs;1970
+446;Panda Bear;Person Pitch;2007
+447;D'Angelo;Voodoo;2000
+448;Missy Misdemeanor Elliott;Supa Dupa Fly;1997
+449;Albert Ayler;Spiritual Unity;1965
+450;Björk;Vespertine;2001
+451;Modest Mouse;The Moon & Antarctica;2000
+452;John Mayall;Blues Breakers with Eric Clapton;1966
+453;Kacey Musgraves;Golden Hour;2018
+454;Deep Purple;Deep Purple in Rock;1970
+455;Elliott Smith;XO;1998
+456;Fairport Convention;Liege and Lief;1969
+457;Run the Jewels;Run the Jewels 2;2014
+458;The Clash;Sandinista!;1980
+459;X;Los Angeles;1980
+460;Grateful Dead;Workingman's Dead;1970
+461;James Brown;Sex Machine;1970
+462;Funkadelic;Maggot Brain;1971
+463;Leftfield;Leftism;1995
+464;The Prodigy;Music for the Jilted Generation;1994
+465;Lou Reed;New York;1989
+466;Jane's Addiction;Nothing's Shocking;1988
+467;The Who;Quadrophenia;1973
+468;Leonard Cohen;Songs of Love and Hate;1971
+469;LCD Soundsystem;LCD Soundsystem;2005
+470;Tori Amos;Little Earthquakes;1992
+471;Led Zeppelin;Led Zeppelin III;1970
+472;The Beatles;Please Please Me/Introducing...The Beatles;1963
+473;The Shins;Chutes Too Narrow;2003
+474;The Police;Outlandos D'Amour;1978
+475;Fatboy Slim;You've Come a Long Way, Baby;1998
+476;Richard and Linda Thompson;Shoot Out the Lights;1982
+477;Yeah Yeah Yeahs;Fever to Tell;2003
+478;The Breeders;Last Splash;1993
+479;Erykah Badu;Baduizm;1997
+480;Big Star;#1 Record;1972
+481;TLC;CrazySexyCool;1994
+482;PJ Harvey;Dry;1992
+483;Bob Dylan;John Wesley Harding;1967
+484;Jethro Tull;Aqualung;1971
+485;Grizzly Bear;Veckatimest;2009
+486;Manu Chao;Clandestino;1998
+487;Weyes Blood;Titanic Rising;2019
+488;Broken Social Scene;You Forgot It in People;2002
+489;James Taylor;Sweet Baby James;1970
+490;Echo and the Bunnymen;Ocean Rain;1984
+491;Willie Nelson;Red Headed Stranger;1975
+492;Talk Talk;Laughing Stock;1991
+493;Jane's Addiction;Ritual De Lo Habitual;1990
+494;Herbie Hancock;Head Hunters;1973
+495;Bill Evans;Sunday at the Village Vanguard;1961
+496;Angel Olsen;All Mirrors;2019
+497;Black Sabbath;Black Sabbath;1970
+498;Ryan Adams;Heartbreaker;2000
+499;FKA twigs;Magdalene;2019
+500;The Prodigy;The Fat of the Land;1997
+501;David Bowie;Scary Monsters (And Super Creeps);1980
+502;Howlin' Wolf;Howlin' Wolf;1962
+503;Father John Misty;I Love You, Honeybear;2015
+504;Arcade Fire;Neon Bible;2007
+505;Rihanna;Anti;2016
+506;Billie Eilish;When We All Fall Asleep, Where Do We Go?;2019
+507;Nine Inch Nails;Pretty Hate Machine;1989
+508;Radiohead;Amnesiac;2001
+509;Scott Walker;Scott 4;1969
+510;The Wailers;Burnin';1973
+511;A Tribe Called Quest;We Got It from Here... Thank You 4 Your Service;2016
+512;The Cure;Pornography;1982
+513;Chic;Risqué;1979
+514;Roxy Music;Avalon;1982
+515;Neil Young;On the Beach;1974
+516;Jackson Browne;Late for the Sky;1974
+517;Dinosaur Jr.;You're Living All Over Me;1987
+518;Thelonious Monk;Genius of Modern Music (Volume One);1951
+519;Thin Lizzy;Live and Dangerous;1978
+520;Grimes;Art Angels;2015
+521;Ian Dury;New Boots and Panties!!;1977
+522;Genesis;The Lamb Lies Down on Broadway;1974
+523;St. Vincent;St. Vincent;2014
+524;Weezer;Pinkerton;1996
+525;Snoop Doggy Dogg;Doggystyle;1993
+526;Gram Parsons;GP;1973
+527;Ornette Coleman;Free Jazz;1961
+528;Mount Eerie;A Crow Looked at Me;2017
+529;U2;The Unforgettable Fire;1984
+530;Janelle Monáe;The ArchAndroid;2010
+531;Thelonious Monk;Brilliant Corners;1957
+532;Suede;Suede;1993
+533;Small Faces;Ogdens' Nut Gone Flake;1968
+534;Godspeed You! Black Emperor;Lift Your Skinny Fists Like Antennas to Heaven;2000
+535;Joanna Newsom;Have One On Me;2010
+536;MGMT;Oracular Spectacular;2007
+537;Elvis Costello and The Attractions;Get Happy!!;1980
+538;Captain Beefheart and His Magic Band;Safe As Milk;1967
+539;Lynyrd Skynyrd;(Pronounced Leh-Nerd Skin-Nerd);1973
+540;Kate Bush;The Kick Inside;1978
+541;Billy Joel;The Stranger;1977
+542;The Replacements;Tim;1985
+543;The Feelies;Crazy Rhythms;1980
+544;Nick Cave & The Bad Seeds;The Boatman's Call;1997
+545;Sigur Rós;( );2002
+546;Janelle Monáe;Dirty Computer;2018
+547;Buffalo Springfield;Buffalo Springfield Again;1967
+548;Curtis Mayfield;Curtis;1970
+549;New Order;Low-Life;1985
+550;Led Zeppelin;Houses of the Holy;1973
+551;The Fall;This Nation's Saving Grace;1985
+552;XTC;Skylarking;1986
+553;Bob Dylan;Desire;1976
+554;Wilco;Summerteeth;1999
+555;Guided by Voices;Bee Thousand;1994
+556;Pet Shop Boys;Behaviour;1990
+557;Steely Dan;Can't Buy a Thrill;1972
+558;Meat Loaf;Bat Out of Hell;1977
+559;Joni Mitchell;The Hissing of Summer Lawns;1975
+560;Duke Ellington;Ellington at Newport;1956
+561;At the Drive-In;Relationship of Command;2000
+562;Talking Heads;Stop Making Sense;1984
+563;Bright Eyes;I'm Wide Awake, It's Morning;2005
+564;St. Vincent;Strange Mercy;2011
+565;The Postal Service;Give Up;2003
+566;Drake;Take Care;2011
+567;Deep Purple;Made in Japan;1972
+568;Dire Straits;Dire Straits;1978
+569;David Bowie;Aladdin Sane;1973
+570;Kamasi Washington;The Epic;2015
+571;Herbie Hancock;Maiden Voyage;1966
+572;My Bloody Valentine;Isn't Anything;1988
+573;Tom Waits;Bone Machine;1992
+574;The Undertones;The Undertones;1979
+575;Radiohead;Hail to the Thief;2003
+576;The La's;The La's;1990
+577;Moby Grape;Moby Grape;1967
+578;Bloc Party;Silent Alarm;2005
+579;Björk;Vulnicura;2015
+580;Joni Mitchell;Hejira;1976
+581;The Rolling Stones;The Rolling Stones/England's Newest Hit Makers;1964
+582;Wilco;Being There;1996
+583;Yes;Close to the Edge;1972
+584;Lloyd Cole and The Commotions;Rattlesnakes;1984
+585;Alice in Chains;Dirt;1992
+586;Neu!;Neu!;1972
+587;Randy Newman;Good Old Boys;1974
+588;Underworld;Dubnobasswithmyheadman;1994
+589;Carly Rae Jepsen;E*MO*TION;2015
+590;Jay-Z;Reasonable Doubt;1996
+591;George Michael;Faith;1987
+592;Destroyer;Kaputt;2011
+593;Brian Wilson;SMiLE;2004
+594;Leonard Cohen;I'm Your Man;1988
+595;The Rolling Stones;Get Yer Ya-Ya's Out!;1970
+596;Steve Reich;Music for 18 Musicians;1978
+597;R.E.M.;Lifes Rich Pageant;1986
+598;Dirty Projectors;Bitte Orca;2009
+599;Boogie Down Productions;Criminal Minded;1987
+600;Dire Straits;Brothers in Arms;1985
+601;The Beatles;Help!;1965
+602;Low;Double Negative;2018
+603;The Chemical Brothers;Exit Planet Dust;1995
+604;Benny Goodman;The Famous 1938 Carnegie Hall Jazz Concert;1950
+605;Various Artists;A Christmas Gift for You from Philles Records/Phil Spector;1963
+606;Tom Petty and The Heartbreakers;Damn the Torpedoes;1979
+607;Burning Spear;Marcus Garvey;1975
+608;Keith Jarrett;The Köln Concert;1975
+609;Sparks;Kimono My House;1974
+610;Coldplay;Parachutes;2000
+611;Boston;Boston;1976
+612;Iggy Pop;The Idiot;1977
+613;Pet Shop Boys;Actually;1987
+614;The Cure;The Head on the Door;1985
+615;Billie Holiday;Lady in Satin;1958
+616;Vince Staples;Summertime '06;2015
+617;The Beatles;Let It Be;1970
+618;Primal Scream;Xtrmntr;2000
+619;King Sunny Adé;Juju Music;1982
+620;Teenage Fanclub;Bandwagonesque;1991
+621;A Tribe Called Quest;Midnight Marauders;1993
+622;Elvis Presley;Elvis;1956
+623;Richard Hell & The Voidoids;Blank Generation;1977
+624;Mitski;Be the Cowboy;2018
+625;Marianne Faithfull;Broken English;1979
+626;Pusha T;Daytona;2018
+627;Angel Olsen;My Woman;2016
+628;Chromatics;Kill for Love;2012
+629;Raekwon;Only Built 4 Cuban Linx...;1995
+630;R.E.M.;Reckoning;1984
+631;The Smiths;Strangeways, Here We Come;1987
+632;Nick Cave & The Bad Seeds;Push the Sky Away;2013
+633;Mott the Hoople;Mott;1973
+634;The Roots;Things Fall Apart;1999
+635;Rosalía;El mal querer;2018
+636;Phoenix;Wolfgang Amadeus Phoenix;2009
+637;Young Marble Giants;Colossal Youth;1980
+638;The Smiths;Hatful of Hollow;1984
+639;Deafheaven;Sunbather;2013
+640;Leonard Cohen;You Want It Darker;2016
+641;Stereolab;Emperor Tomato Ketchup;1996
+642;Oliver Nelson;The Blues and the Abstract Truth;1961
+643;John Martyn;Solid Air;1973
+644;Can;Ege Bamyasi;1972
+645;Adele;21;2011
+646;J Dilla;Donuts;2006
+647;Goldie;Timeless;1995
+648;Jay-Z;The Black Album;2003
+649;Peter Gabriel;Peter Gabriel (III);1980
+650;Soul II Soul;Club Classics Vol. One/Keep On Movin';1989
+651;Cyndi Lauper;She's So Unusual;1983
+652;Fugazi;Repeater;1990
+653;The Orb;The Orb's Adventures Beyond the Ultraworld;1991
+654;The Slits;Cut;1979
+655;Brian Eno;Before and After Science;1977
+656;Bobby Bland;Two Steps from the Blues;1961
+657;Taylor Swift;1989;2014
+658;The Nitty Gritty Dirt Band;Will the Circle Be Unbroken;1972
+659;D'Angelo;Brown Sugar;1995
+660;Al Green;I'm Still in Love with You;1972
+661;Prince and The Revolution;Parade;1986
+662;Steely Dan;Countdown to Ecstasy;1973
+663;The Streets;A Grand Don't Come for Free;2004
+664;Janet Jackson;Control;1986
+665;Quicksilver Messenger Service;Happy Trails;1969
+666;The Smiths;Meat Is Murder;1985
+667;Flying Lotus;Cosmogramma;2010
+668;Kiss;Alive!;1975
+669;Van Halen;1984;1984
+670;Augustus Pablo;King Tubbys Meets Rockers Uptown;1977
+671;Run-D.M.C.;Run-D.M.C.;1984
+672;Traffic;John Barleycorn Must Die;1970
+673;System of a Down;Toxicity;2001
+674;Wire;Chairs Missing;1978
+675;Blur;Blur;1997
+676;The Cars;The Cars;1978
+677;Bob Dylan;Nashville Skyline;1969
+678;Howlin' Wolf;Moanin' in the Moonlight;1959
+679;The Congos;Heart of the Congos;1977
+680;Basement Jaxx;Remedy;1999
+681;King Crimson;Red;1974
+682;Motörhead;Ace of Spades;1980
+683;The Quintet;Jazz at Massey Hall;1953
+684;Madonna;Madonna;1983
+685;The Original Broadway Cast;West Side Story;1957
+686;John Coltrane;My Favorite Things;1961
+687;Lana Del Rey;Born to Die;2012
+688;Julia Holter;Have You in My Wilderness;2015
+689;Al Green;Let's Stay Together;1972
+690;Tyler, the Creator;IGOR;2019
+691;Fairport Convention;Unhalfbricking;1969
+692;Tim Buckley;Happy Sad;1969
+693;Of Montreal;Hissing Fauna, Are You The Destroyer?;2007
+694;Manic Street Preachers;Everything Must Go;1996
+695;The Afghan Whigs;Gentlemen;1993
+696;Cocteau Twins;Treasure;1984
+697;Muddy Waters;Muddy Waters at Newport 1960;1960
+698;Cannonball Adderley;Somethin' Else;1958
+699;The Cure;Seventeen Seconds;1980
+700;Bob Dylan;Modern Times;2006
+701;Massive Attack;Protection;1994
+702;Cream;Wheels of Fire;1968
+703;Ella Fitzgerald;Ella Fitzgerald Sings the Cole Porter Songbook;1956
+704;Bo Diddley;Bo Diddley;1958
+705;Spoon;Kill the Moonlight;2002
+706;Eric Clapton;461 Ocean Boulevard;1974
+707;Pearl Jam;Vs.;1993
+708;Various Artists;Woodstock;1970
+709;Justin Timberlake;FutureSex/LoveSounds;2006
+710;Manic Street Preachers;The Holy Bible;1994
+711;Sharon Van Etten;Remind Me Tomorrow;2019
+712;Fever Ray;Fever Ray;2009
+713;Metallica;Kill 'Em All;1983
+714;John Coltrane;Blue Train;1958
+715;Purple Mountains;Purple Mountains;2019
+716;alt-J;An Awesome Wave;2012
+717;The National;Alligator;2005
+718;John Hiatt;Bring the Family;1987
+719;The Rolling Stones;Between the Buttons;1967
+720;Sleater-Kinney;The Woods;2005
+721;My Morning Jacket;Z;2005
+722;Jimi Hendrix;Band of Gypsys;1970
+723;Angel Olsen;Burn Your Fire for No Witness;2014
+724;Roni Size / Reprazent;New Forms;1997
+725;Johnny Cash;At San Quentin;1969
+726;Bruce Springsteen;The Wild, the Innocent & the E Street Shuffle;1973
+727;The Mahavishnu Orchestra;The Inner Mounting Flame;1971
+728;The Knife;Shaking the Habitual;2013
+729;Ghostface Killah;Supreme Clientele;2000
+730;Cat Power;The Greatest;2006
+731;Count Basie;The Atomic Mr. Basie;1958
+732;Mos Def;Black on Both Sides;1999
+733;My Bloody Valentine;m b v;2013
+734;Bill Evans;Waltz for Debby;1962
+735;Boards of Canada;Geogaddi;2002
+736;Genius/GZA;Liquid Swords;1995
+737;Art Blakey & The Jazz Messengers;Moanin';1959
+738;The Rolling Stones;Out of Our Heads;1965
+739;Miles Davis;Porgy and Bess;1959
+740;Rush;Moving Pictures;1981
+741;The Notwist;Neon Golden;2002
+742;Japandroids;Celebration Rock;2012
+743;Blur;13;1999
+744;The Notorious B.I.G.;Life After Death;1997
+745;Public Enemy;Yo! Bum Rush the Show;1987
+746;Sam Cooke;Live at the Harlem Square Club, 1963;1985
+747;Motörhead;No Sleep 'Til Hammersmith;1981
+748;Battles;Mirrored;2007
+749;Paul Simon;Paul Simon;1972
+750;Portishead;Portishead;1997
+751;Big Thief;U.F.O.F.;2019
+752;Pixies;Bossanova;1990
+753;Disclosure;Settle;2013
+754;Yo La Tengo;And Then Nothing Turned Itself Inside Out;2000
+755;Woody Guthrie;Dust Bowl Ballads;1940
+756;X-Ray Spex;Germfree Adolescents;1978
+757;Hüsker Dü;Warehouse: Songs and Stories;1987
+758;Justice;†;2007
+759;Elbow;The Seldom Seen Kid;2008
+760;Wayne Shorter;Speak No Evil;1966
+761;The Beach Boys;Surf's Up;1971
+762;Garbage;Garbage;1995
+763;Aphex Twin;Richard D. James Album;1996
+764;M83;Hurry Up, We're Dreaming;2011
+765;Neil Young and Crazy Horse;Ragged Glory;1990
+766;Syd Barrett;The Madcap Laughs;1970
+767;Arca;Arca;2017
+768;Midnight Oil;Diesel and Dust;1987
+769;Bob Dylan;The Bootleg Series Vol. 4 - Live 1966;1998
+770;Sepultura;Roots;1996
+771;Cat Stevens;Tea for the Tillerman;1970
+772;Madness;One Step Beyond...;1979
+773;The KLF;The White Room;1991
+774;The 13th Floor Elevators;The Psychedelic Sounds of the 13th Floor Elevators;1966
+775;Depeche Mode;Music for the Masses;1987
+776;Tina Turner;Private Dancer;1984
+777;Car Seat Headrest;Teens of Denial;2016
+778;SOPHIE;Oil of Every Pearl's Un-Insides;2018
+779;Sly and the Family Stone;Fresh;1973
+780;The Jam;Sound Affects;1980
+781;Sugar;Copper Blue;1992
+782;Can;Future Days;1973
+783;The Incredible String Band;The Hangman's Beautiful Daughter;1968
+784;Black Sabbath;Master of Reality;1971
+785;Gnarls Barkley;St. Elsewhere;2006
+786;Madonna;Like a Virgin;1984
+787;The Go-Betweens;16 Lovers Lane;1988
+788;Marvin Gaye;Here, My Dear;1978
+789;Grace Jones;Nightclubbing;1981
+790;The Doors;Strange Days;1967
+791;Buzzcocks;Another Music in a Different Kitchen;1978
+792;Suede;Dog Man Star;1994
+793;Dr. John;Gris-Gris;1968
+794;Gorillaz;Demon Days;2005
+795;The Pogues;If I Should Fall from Grace with God;1988
+796;The National;Trouble Will Find Me;2013
+797;Laurie Anderson;Big Science;1982
+798;Duran Duran;Rio;1982
+799;Michael Jackson;Bad;1987
+800;X;Wild Gift;1981

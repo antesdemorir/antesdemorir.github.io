@@ -1,0 +1,40 @@
+1;Happy End;Kazemachi Roman;1971
+2;RC Succession;Rhapsody;1980
+3;The Blue Hearts;The Blue Hearts;1987
+4;Yellow Magic Orchestra;Solid State Survivor;1979
+5;Eikichi Yazawa;Gold Rush;1978
+6;Shoukichi Kina & Champloose;Shoukichi Kina & Champloose;1977
+7;Eiichi Ohtaki;A Long Vacation;1981
+8;Fishmans;Kuchu Camp;1996
+9;Sadistic Mika Band;Kurofune;1974
+10;Cornelius;Fantasma;1997
+11;Motoharu Sano;Someday;1982
+12;Yumi Arai;Hikoki-gumo;1973
+13;The Jacks;Jacks no Sekai;1968
+14;Tatsuro Yamashita;Spacy;1977
+15;X;Blue Blood;1989
+16;Anarchy;Anarchy;1980
+17;Carol;Moetsukiru: Last Live;1975
+18;Jun Togawa;Tamahime-sama;1984
+19;Plastics;Welcome Plastics;1980
+20;Murahachibu;Live;1973
+21;Friction;Atsureki;1980
+22;Jagatara;Nanban Torai;1982
+23;Bow Wow;Warning from Stardust;1982
+24;Gedo;Gedo;1974
+25;Boredoms;Chocolate Synthesizer;1994
+26;Akiko Yano;Japanese Girl;1976
+27;The Stalin;Stop Jap;1982
+28;The Roosters;Good Dreams;1984
+29;Mute Beat;Flower;1987
+30;Kenji Endo;Manzoku Dekiru Kana;1971
+31;Yuukadan;Seibun 59 Mins;1977
+32;Southern All Stars;Ninkimono de Ikou;1984
+33;INU;Meshi Kuuna!;1981
+34;Dir En Grey;Withering to Death;2005
+35;Flipper's Guitar;Camera Talk;1990
+36;Char;Psyche;1988
+37;Shonen Knife;Let's Knife;1992
+38;Yonin Bayashi;Isshoku Sokuhatsu;1974
+39;Carmen Maki & Oz;Carmen Maki & Oz;1975
+40;Loudness;Disillusion;1984

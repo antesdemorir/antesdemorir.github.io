@@ -1,0 +1,69 @@
+{
+ "Rock": [],
+ "Pop global": [
+  "R25"
+ ],
+ "Soul/R&B": [],
+ "Hip-hop": [
+  "R01"
+ ],
+ "Electrónica": [
+  "R04",
+  "R05",
+  "R06",
+  "R07"
+ ],
+ "Metal/punk": [
+  "R02",
+  "R03"
+ ],
+ "Jazz": [
+  "R08",
+  "R09"
+ ],
+ "Clásica": [
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C06",
+  "C07",
+  "C08"
+ ],
+ "Blues/folk/country": [
+  "R10",
+  "R11"
+ ],
+ "Latinoamérica": [
+  "R12",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "R17"
+ ],
+ "Caribe": [
+  "R18"
+ ],
+ "África": [
+  "R19",
+  "R20"
+ ],
+ "Medio Oriente y N. África": [],
+ "Asia del Sur": [],
+ "Asia del Este": [
+  "R21",
+  "R22",
+  "R23",
+  "R24"
+ ],
+ "Europa no anglosajona": [
+  "R26",
+  "R27"
+ ],
+ "Bandas sonoras": [
+  "R28",
+  "R29"
+ ]
+}

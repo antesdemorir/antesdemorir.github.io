@@ -1,0 +1,100 @@
+1;Miles Davis;Kind of Blue;1959
+2;John Coltrane;A Love Supreme;1965
+3;Ornette Coleman;The Shape of Jazz to Come;1959
+4;Bill Evans Trio;Sunday at the Village Vanguard;1961
+5;Sonny Rollins;Saxophone Colossus;1957
+6;Thelonious Monk;Brilliant Corners;1957
+7;Charles Mingus;Mingus Ah Um;1959
+8;Charlie Parker;The Complete Savoy Master Takes;1945
+9;Miles Davis;Bitches Brew;1970
+10;Keith Jarrett;The Köln Concert;1975
+11;John Coltrane;Giant Steps;1960
+12;Eric Dolphy;Out to Lunch!;1964
+13;Louis Armstrong;The Complete Hot Five and Hot Seven Recordings;1925
+14;Duke Ellington;The Blanton-Webster Band;1940
+15;Mahavishnu Orchestra;The Inner Mounting Flame;1971
+16;Albert Ayler;Spiritual Unity;1965
+17;Herbie Hancock;Head Hunters;1973
+18;Dave Brubeck Quartet;Time Out;1959
+19;Ornette Coleman;Free Jazz;1961
+20;Weather Report;Heavy Weather;1977
+21;Ahmad Jamal;At the Pershing: But Not for Me;1958
+22;Jelly Roll Morton;Volume 1;1926
+23;Frank Sinatra;Songs for Swingin' Lovers!;1956
+24;Wes Montgomery;The Incredible Jazz Guitar of Wes Montgomery;1960
+25;Modern Jazz Quartet;Fontessa;1956
+26;Bud Powell;The Genius of Bud Powell;1956
+27;Cecil Taylor;At the Café Montmartre;1962
+28;Art Blakey & The Jazz Messengers;Moanin';1959
+29;Herbie Hancock;Maiden Voyage;1966
+30;Stan Getz & João Gilberto;Getz/Gilberto;1964
+31;Pat Metheny;Bright Size Life;1976
+32;Jimmy Smith;A New Sound... A New Star...;1956
+33;Jan Garbarek;Afric Pepperbird;1970
+34;Woody Herman;The Thundering Herds;1945
+35;Duke Ellington;Ellington at Newport;1956
+36;Ella Fitzgerald;Ella Fitzgerald Sings the Cole Porter Songbook;1956
+37;Charles Mingus;The Black Saint and the Sinner Lady;1963
+38;Cannonball Adderley;Somethin' Else;1958
+39;The Tony Williams Lifetime;Emergency!;1969
+40;Billie Holiday;Billie Holiday at JATP;1945
+41;Chick Corea;Return to Forever;1972
+42;Stan Getz;Focus;1961
+43;Miles Davis;Sketches of Spain;1960
+44;George Russell;The Jazz Workshop;1956
+45;John Coltrane;Impressions;1963
+46;Andrew Hill;Point of Departure;1964
+47;Sonny Rollins;The Bridge;1962
+48;Sun Ra;The Heliocentric Worlds of Sun Ra, Vol. 1;1965
+49;Dizzy Gillespie;Shaw 'Nuff;1945
+50;Lennie Tristano;Tristano;1955
+51;John Zorn;Naked City;1990
+52;John McLaughlin;Extrapolation;1969
+53;Pharoah Sanders;Karma;1969
+54;Lester Young;The Lester Young Buddy Rich Trio;1946
+55;John Coltrane;Ascension;1966
+56;Art Ensemble of Chicago;A Jackson in Your House;1969
+57;Horace Silver;Song for My Father;1965
+58;Clifford Brown & Max Roach;Clifford Brown and Max Roach;1955
+59;Coleman Hawkins;Body and Soul;1939
+60;Peter Brötzmann Octet;Machine Gun;1968
+61;Miles Davis;Birth of the Cool;1957
+62;Count Basie;The Atomic Mr. Basie;1958
+63;Archie Shepp;Four for Trane;1964
+64;Brad Mehldau;The Art of the Trio Vol. 3: Songs;1998
+65;Gerry Mulligan;Gerry Mulligan Quartet;1952
+66;Gil Evans;The Individualism of Gil Evans;1964
+67;John Handy;Live at the Monterey Jazz Festival;1965
+68;Esbjörn Svensson Trio;From Gagarin's Point of View;1999
+69;Stan Tracey;Under Milk Wood;1965
+70;Abdullah Ibrahim (Dollar Brand);African Marketplace;1980
+71;Wayne Shorter;Speak No Evil;1966
+72;Thelonious Monk;Genius of Modern Music Vol. 1;1951
+73;Roland Kirk;Rip, Rig and Panic;1965
+74;Herbie Hancock;The New Standard;1996
+75;Oscar Peterson Trio;Night Train;1963
+76;Charles Lloyd;Dream Weaver;1966
+77;Art Tatum;The Genius of Art Tatum No. 1;1954
+78;Betty Carter;The Audience with Betty Carter;1980
+79;Oliver Nelson;The Blues and the Abstract Truth;1961
+80;John Surman;Tales of the Algonquin;1971
+81;Eberhard Weber;The Colours of Chloë;1974
+82;Steve Coleman and Five Elements;The Tao of Mad Phat;1993
+83;Diana Krall;Love Scenes;1997
+84;Anthony Braxton;For Alto;1969
+85;Krzysztof Komeda;Astigmatic;1966
+86;Steps Ahead;Steps Ahead;1983
+87;Django Reinhardt;Rétrospective 1934–53;2003
+88;Joe Harriott & John Mayer;Indo-Jazz Suite;1966
+89;Jackie McLean;Let Freedom Ring;1962
+90;Charlie Haden;Liberation Music Orchestra;1970
+91;Music Improvisation Company;The Music Improvisation Company;1970
+92;Sarah Vaughan;Sarah Vaughan with Clifford Brown;1955
+93;Jan Johansson;Jazz på svenska;1964
+94;Cassandra Wilson;Blue Light 'til Dawn;1993
+95;Wynton Marsalis;Black Codes (From the Underground);1985
+96;Medeski Martin & Wood;Combustication;1998
+97;Tomasz Stańko;Soul of Things;2002
+98;Courtney Pine;Journey to the Urge Within;1986
+99;The Bad Plus;These Are the Vistas;2003
+100;Polar Bear;Held on the Tips of Fingers;2005

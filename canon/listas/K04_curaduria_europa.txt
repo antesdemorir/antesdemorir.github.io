@@ -1,0 +1,36 @@
+0;Fabrizio De André;La buona novella;1970;IT
+0;Fabrizio De André;Crêuza de mä;1984;IT
+0;Lucio Battisti;Anima latina;1974;IT
+0;Franco Battiato;La voce del padrone;1981;IT
+0;Paolo Conte;Paolo Conte;1984;IT
+0;PFM;Storia di un minuto;1972;IT
+0;Area;Arbeit macht frei;1973;IT
+0;Vasco Rossi;Bollicine;1983;IT
+0;Lucio Dalla;Lucio Dalla;1979;IT
+0;Radio Futura;La ley del desierto, la ley del mar;1984;ES
+0;Héroes del Silencio;Senderos de traición;1990;ES
+0;Paco de Lucía;Fuente y caudal;1973;ES
+0;Enrique Morente & Lagartija Nick;Omega;1996;ES
+0;Triana;El patio;1975;ES
+0;Joan Manuel Serrat;Mediterráneo;1971;ES
+0;Los Planetas;Una semana en el motor de un autobús;1998;ES
+0;Pata Negra;Blues de la frontera;1987;ES
+0;Veneno;Veneno;1977;ES
+0;Lole y Manuel;Nuevo día;1975;ES
+0;Alaska y Dinarama;Deseo carnal;1984;ES
+0;Amália Rodrigues;Com que voz;1970;PT
+0;José Afonso;Cantigas do maio;1971;PT
+0;Madredeus;O espírito da paz;1994;PT
+0;Françoise Hardy;Tous les garçons et les filles;1962;FR
+0;Jane Birkin & Serge Gainsbourg;Jane Birkin/Serge Gainsbourg;1969;FR
+0;IAM;L'école du micro d'argent;1997;FR
+0;MC Solaar;Prose combat;1994;FR
+0;Jacques Brel;Brel;1977;BE
+0;Einstürzende Neubauten;Kollaps;1981;DE
+0;Ton Steine Scherben;Keine Macht für Niemand;1972;DE
+0;Kino;Gruppa krovi;1988;RU
+0;The Plastic People of the Universe;Egon Bondy's Happy Hearts Club Banned;1978;CZ
+0;Krzysztof Komeda;Astigmatic;1966;PL
+0;Omega;10 000 lépés;1969;HU
+0;Jan Johansson;Jazz på svenska;1964;SE
+0;Esbjörn Svensson Trio;Seven Days of Falling;2003;SE

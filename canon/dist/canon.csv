@@ -1,0 +1,1301 @@
+id,rank,rank_cupo,cupo,genero,region,artista,compositor,titulo,anio,pais,consenso,curaduria,subgenero,idioma,temas,tidal_id,tidal_url,tidal_estado
+8746f79675,1,1,Jazz,Jazz,Anglosajón,Miles Davis,,Kind of Blue,1959,,3.5353,False,Jazz modal,instrumental,So What / Blue in Green / All Blues,,,pendiente
+167d7ebf4b,2,1,Rock,Rock,Anglosajón,Prince & The Revolution,,Purple Rain,1984,,3.5229,False,"Pop rock, funk",inglés,When Doves Cry / Let's Go Crazy / Purple Rain,,,pendiente
+d134c46b90,3,2,Jazz,Jazz,Anglosajón,John Coltrane,,A Love Supreme,1965,,3.4535,False,"Jazz espiritual, post-bop",instrumental,Part 1: Acknowledgement / Part 2: Resolution / Part 4: Psalm,,,pendiente
+3d2ccf1df5,4,1,Metal/punk,Metal,Anglosajón,Metallica,,Master of Puppets,1986,,3.371,False,Thrash metal,inglés,Master of Puppets / Battery / Welcome Home (Sanitarium),,,pendiente
+9711124a2b,5,3,Jazz,Jazz,Anglosajón,Miles Davis,,Bitches Brew,1970,,3.3508,False,Jazz fusión,instrumental,Pharaoh's Dance / Bitches Brew / Miles Runs the Voodoo Down,,,pendiente
+b33aa9d8dc,6,1,Blues/folk/country,Country,Anglosajón,Johnny Cash,,At Folsom Prison,1968,,3.17,False,Country,inglés,Folsom Prison Blues / Cocaine Blues / Greystone Chapel,,,pendiente
+eabb9822d1,7,1,Europa no anglosajona,Electrónica,Europa no anglosajona,Kraftwerk,,Trans-Europa Express,1977,,3.0587,False,"Electrónica, krautrock",alemán / inglés,Trans-Europe Express / Europe Endless / Showroom Dummies,,,pendiente
+fab495e30b,8,2,Rock,Rock,Anglosajón,The Beatles,,A Hard Day's Night,1964,,2.9442,False,"Beat, pop rock",inglés,A Hard Day's Night / Can't Buy Me Love / If I Fell,,,pendiente
+3e4285b98b,9,2,Metal/punk,Metal,Anglosajón,Rage Against the Machine,,Rage Against the Machine,1992,,2.9423,False,Rap metal,inglés,Killing in the Name / Bullet in the Head / Bombtrack,,,pendiente
+4f7d1b9d20,10,1,Hip-hop,Electrónica,Anglosajón,Massive Attack,,Blue Lines,1991,,2.905,False,Trip hop,inglés,Unfinished Sympathy / Safe from Harm / Daydreaming,,,pendiente
+4875a8c6d3,11,3,Metal/punk,Metal,Anglosajón,Metallica,,Metallica (The Black Album),1991,,2.9035,False,Heavy metal,inglés,Enter Sandman / The Unforgiven / Nothing Else Matters,,,pendiente
+b74b020e00,12,2,Blues/folk/country,Country,Anglosajón,Lucinda Williams,,Car Wheels on a Gravel Road,1998,,2.7233,False,"Americana, alt-country",inglés,Car Wheels on a Gravel Road / Right in Time / Drunken Angel,,,pendiente
+4a1812e71c,13,1,Soul/R&B,Soul,Anglosajón,Marvin Gaye,,What's Going On,1971,,2.6993,False,Soul,inglés,What's Going On / Mercy Mercy Me (The Ecology) / Inner City Blues (Make Me Wanna Holler),,,pendiente
+de3ce4ea16,14,3,Rock,Rock,Anglosajón,The Beach Boys,,Pet Sounds,1966,,2.698,False,Pop barroco,inglés,"God Only Knows / Wouldn't It Be Nice / Caroline, No",,,pendiente
+26b1c55709,15,4,Metal/punk,Metal,Anglosajón,Black Sabbath,,Paranoid,1970,,2.6975,False,Heavy metal,inglés,War Pigs / Paranoid / Iron Man,,,pendiente
+9db68e3786,16,4,Rock,Rock,Anglosajón,Nirvana,,Nevermind,1991,,2.6898,False,Grunge,inglés,Smells Like Teen Spirit / Come as You Are / Lithium,,,pendiente
+cfcedd0573,17,5,Rock,Rock,Anglosajón,The Beatles,,Abbey Road,1969,,2.6888,False,Rock,inglés,Come Together / Something / Here Comes the Sun,,,pendiente
+4427d77b20,18,3,Blues/folk/country,Folk,Anglosajón,Joni Mitchell,,Blue,1971,,2.688,False,"Cantautora, folk",inglés,A Case of You / River / California,,,pendiente
+8504377ddd,19,2,Soul/R&B,Soul,Anglosajón,Stevie Wonder,,Songs in the Key of Life,1976,,2.6867,False,"Soul, funk",inglés,Sir Duke / Isn't She Lovely / As,,,pendiente
+6d31bc1541,20,4,Blues/folk/country,Folk,Anglosajón,Bob Dylan,,Blood on the Tracks,1975,,2.6805,False,Folk rock,inglés,Tangled Up in Blue / Simple Twist of Fate / Shelter from the Storm,,,pendiente
+935ad7f033,21,6,Rock,Rock,Anglosajón,The Beatles,,Revolver,1966,,2.6797,False,"Rock psicodélico, pop",inglés,"Eleanor Rigby / Tomorrow Never Knows / Here, There and Everywhere",,,pendiente
+af1497b2a9,22,1,Pop global,Pop,Anglosajón,Fleetwood Mac,,Rumours,1977,,2.6783,False,Soft rock,inglés,Go Your Own Way / Dreams / The Chain,,,pendiente
+5b38890964,23,3,Soul/R&B,Soul,Anglosajón,Ray Charles,,Modern Sounds in Country and Western Music,1962,,2.6747,False,Country soul,inglés,I Can't Stop Loving You / Born to Lose / You Don't Know Me,,,pendiente
+cfe5dfb920,24,2,Pop global,Pop,Anglosajón,Michael Jackson,,Thriller,1982,,2.6743,False,"Pop, R&B",inglés,Billie Jean / Beat It / Thriller,,,pendiente
+299d122823,25,7,Rock,Rock,Anglosajón,The Rolling Stones,,Exile on Main St.,1972,,2.6725,False,"Rock, blues rock",inglés,Tumbling Dice / Rocks Off / Happy,,,pendiente
+2f3009c6ca,26,2,Hip-hop,Hip-hop,Anglosajón,Public Enemy,,It Takes a Nation of Millions to Hold Us Back,1988,,2.6692,False,Hip hop político,inglés,Bring the Noise / Don't Believe the Hype / Black Steel in the Hour of Chaos,,,pendiente
+6741f7fb2b,27,8,Rock,Rock,Anglosajón,The Clash,,London Calling,1979,,2.669,False,"Punk, post-punk",inglés,London Calling / Train in Vain / The Guns of Brixton,,,pendiente
+281cff7648,28,1,Caribe,Reggae,Caribe,Bob Marley & The Wailers,,Exodus,1977,,2.6652,False,Reggae,inglés,Exodus / Jamming / One Love / People Get Ready,,,pendiente
+e6af6c1f12,29,9,Rock,Rock,Anglosajón,Bob Dylan,,Highway 61 Revisited,1965,,2.6643,False,Folk rock,inglés,Like a Rolling Stone / Desolation Row / Ballad of a Thin Man,,,pendiente
+b3cf8dfae9,30,3,Hip-hop,Hip-hop,Anglosajón,Kanye West,,My Beautiful Dark Twisted Fantasy,2010,,2.6638,False,Hip hop,inglés,Runaway / Power / All of the Lights,,,pendiente
+acba8e8982,31,4,Hip-hop,R&B,Anglosajón,Lauryn Hill,,The Miseducation of Lauryn Hill,1998,,2.6633,False,"Neo soul, hip hop",inglés,Doo Wop (That Thing) / Ex-Factor / Everything Is Everything,,,pendiente
+5362177d59,32,4,Soul/R&B,Soul,Anglosajón,Aretha Franklin,,I Never Loved a Man the Way I Love You,1967,,2.6617,False,Soul,inglés,"Respect / I Never Loved a Man (The Way I Love You) / Do Right Woman, Do Right Man",,,pendiente
+73f2a9c81c,33,10,Rock,Rock,Anglosajón,Bruce Springsteen,,Born to Run,1975,,2.6575,False,Heartland rock,inglés,Born to Run / Thunder Road / Jungleland,,,pendiente
+b0726810e6,34,11,Rock,Rock,Anglosajón,Radiohead,,Kid A,2000,,2.6563,False,"Rock experimental, electrónica",inglés,Everything in Its Right Place / Idioteque / How to Disappear Completely,,,pendiente
+1b803c5357,35,12,Rock,Rock,Anglosajón,The Velvet Underground & Nico,,The Velvet Underground & Nico,1967,,2.6555,False,"Art rock, proto-punk",inglés,Heroin / Venus in Furs / Sunday Morning,,,pendiente
+824dbdfb81,36,13,Rock,Rock,Anglosajón,The Beatles,,Sgt. Pepper's Lonely Hearts Club Band,1967,,2.6532,False,Rock psicodélico,inglés,A Day in the Life / Lucy in the Sky with Diamonds / With a Little Help from My Friends,,,pendiente
+1697d87a01,37,5,Metal/punk,Punk,Anglosajón,Patti Smith,,Horses,1975,,2.646,False,"Punk, art rock",inglés,Gloria / Land / Free Money,,,pendiente
+ff0da246b1,38,14,Rock,Rock,Anglosajón,The Beatles,,The Beatles (White Album),1968,,2.642,False,Rock,inglés,While My Guitar Gently Weeps / Blackbird / Helter Skelter,,,pendiente
+0f97202830,39,3,Pop global,Pop,Anglosajón,Carole King,,Tapestry,1971,,2.6407,False,"Cantautora, pop",inglés,It's Too Late / I Feel the Earth Move / (You Make Me Feel Like) A Natural Woman,,,pendiente
+9d845c7b79,40,15,Rock,Rock,Anglosajón,The Jimi Hendrix Experience,,Are You Experienced?,1967,,2.6398,False,Rock psicodélico,inglés,Purple Haze / Hey Joe / The Wind Cries Mary,,,pendiente
+d9b9fcee7c,41,5,Hip-hop,Hip-hop,Anglosajón,Wu-Tang Clan,,Enter the Wu-Tang (36 Chambers),1993,,2.6322,False,Hip hop East Coast,inglés,C.R.E.A.M. / Protect Ya Neck / Method Man,,,pendiente
+f9cb77f67b,42,5,Soul/R&B,Soul,Anglosajón,Stevie Wonder,,Innervisions,1973,,2.6262,False,"Soul, funk",inglés,Living for the City / Higher Ground / Golden Lady,,,pendiente
+90ef397054,43,16,Rock,Rock,Anglosajón,Bob Dylan,,Blonde on Blonde,1966,,2.6247,False,Folk rock,inglés,Visions of Johanna / Just Like a Woman / Sad Eyed Lady of the Lowlands,,,pendiente
+3f081c7f0a,44,6,Hip-hop,Hip-hop,Anglosajón,The Notorious B.I.G.,,Ready to Die,1994,,2.6203,False,Hip hop East Coast,inglés,Juicy / Big Poppa / Gimme the Loot,,,pendiente
+4013959f2a,45,17,Rock,Rock,Anglosajón,David Bowie,,The Rise and Fall of Ziggy Stardust and the Spiders from Mars,1972,,2.619,False,Glam rock,inglés,Starman / Ziggy Stardust / Five Years,,,pendiente
+acbc5465d8,46,18,Rock,Rock,Anglosajón,Talking Heads,,Remain in Light,1980,,2.618,False,"New wave, art funk",inglés,Once in a Lifetime / Born Under Punches / Crosseyed and Painless,,,pendiente
+5645602e36,47,19,Rock,Rock,Anglosajón,Radiohead,,OK Computer,1997,,2.6168,False,Rock alternativo,inglés,Paranoid Android / Karma Police / No Surprises,,,pendiente
+8c1b3fb22e,48,6,Soul/R&B,Soul,Anglosajón,Amy Winehouse,,Back to Black,2006,,2.615,False,"Soul, R&B retro",inglés,Rehab / Back to Black / You Know I'm No Good,,,pendiente
+c7d43a3af1,49,20,Rock,Rock,Anglosajón,The Rolling Stones,,Let It Bleed,1969,,2.6132,False,"Rock, blues rock",inglés,Gimme Shelter / You Can't Always Get What You Want / Midnight Rambler,,,pendiente
+266fa04df7,50,4,Pop global,Pop,Anglosajón,Michael Jackson,,Off the Wall,1979,,2.613,False,"Disco, funk",inglés,Don't Stop 'Til You Get Enough / Rock with You / Off the Wall,,,pendiente
+6d95f587af,51,7,Hip-hop,Hip-hop,Anglosajón,Dr. Dre,,The Chronic,1992,,2.608,False,G-funk,inglés,Nuthin' but a 'G' Thang / Let Me Ride / Fuck wit Dre Day,,,pendiente
+1ee12a478a,52,21,Rock,Rock,Anglosajón,Prince,,Sign 'O' the Times,1987,,2.6072,False,"Funk, pop",inglés,Sign o' the Times / If I Was Your Girlfriend / The Cross,,,pendiente
+93e972b6ee,53,6,Metal/punk,Punk,Anglosajón,Ramones,,Ramones,1976,,2.6013,False,Punk rock,inglés,Blitzkrieg Bop / Judy Is a Punk / I Wanna Be Your Boyfriend,,,pendiente
+3ec8b6d478,54,7,Soul/R&B,R&B,Anglosajón,Beyoncé,,Lemonade,2016,,2.5986,False,"R&B, pop",inglés,Formation / Hold Up / Freedom,,,pendiente
+81224492ea,55,5,Pop global,Pop,Anglosajón,Paul Simon,,Graceland,1986,,2.5983,False,"Pop, músicas del mundo",inglés,Graceland / Diamonds on the Soles of Her Shoes / You Can Call Me Al,,,pendiente
+b593afb8f8,56,22,Rock,Rock,Anglosajón,The Jimi Hendrix Experience,,Electric Ladyland,1968,,2.591,False,"Rock psicodélico, blues",inglés,All Along the Watchtower / Voodoo Child (Slight Return) / 1983... (A Merman I Should Turn to Be),,,pendiente
+9ec464f770,57,23,Rock,Rock,Anglosajón,Pink Floyd,,The Dark Side of the Moon,1973,,2.5887,False,Rock progresivo,inglés,Time / Money / The Great Gig in the Sky,,,pendiente
+780a0cef9a,58,8,Hip-hop,Hip-hop,Anglosajón,Nas,,Illmatic,1994,,2.586,False,Hip hop East Coast,inglés,N.Y. State of Mind / The World Is Yours / It Ain't Hard to Tell,,,pendiente
+bca4cf8878,59,9,Hip-hop,Hip-hop,Anglosajón,Jay-Z,,The Blueprint,2001,,2.5815,False,Hip hop,inglés,Izzo (H.O.V.A.) / Takeover / Song Cry,,,pendiente
+52db905362,60,24,Rock,Rock,Anglosajón,Van Morrison,,Astral Weeks,1968,,2.5797,False,"Folk, jazz",inglés,Astral Weeks / Madame George / Sweet Thing,,,pendiente
+cc1ec640f0,61,25,Rock,Rock,Anglosajón,The Band,,The Band,1969,,2.5787,False,"Americana, roots rock",inglés,The Night They Drove Old Dixie Down / Up on Cripple Creek / King Harvest (Has Surely Come),,,pendiente
+035e6397ae,62,7,Metal/punk,Metal,Anglosajón,Guns N' Roses,,Appetite for Destruction,1987,,2.5677,False,Hard rock,inglés,Welcome to the Jungle / Sweet Child o' Mine / Paradise City,,,pendiente
+2a58723cf7,63,10,Hip-hop,Hip-hop,Anglosajón,OutKast,,Stankonia,2000,,2.556,False,Hip hop sureño,inglés,"B.O.B. / Ms. Jackson / So Fresh, So Clean",,,pendiente
+ba3d43b495,64,26,Rock,Rock,Anglosajón,My Bloody Valentine,,Loveless,1991,,2.5472,False,Shoegaze,inglés,Only Shallow / When You Sleep / Soon,,,pendiente
+cf482edb3a,65,11,Hip-hop,Hip-hop,Anglosajón,N.W.A,,Straight Outta Compton,1988,,2.546,False,Gangsta rap,inglés,Straight Outta Compton / Fuck tha Police / Express Yourself,,,pendiente
+fce8c1d90f,66,27,Rock,Rock,Anglosajón,David Bowie,,Station to Station,1976,,2.5423,False,"Art rock, funk",inglés,Station to Station / Golden Years / Word on a Wing,,,pendiente
+855c050d10,67,28,Rock,Rock,Anglosajón,The Who,,Who's Next,1971,,2.5418,False,Hard rock,inglés,Baba O'Riley / Won't Get Fooled Again / Behind Blue Eyes,,,pendiente
+2e51fdacd8,68,29,Rock,Rock,Anglosajón,Neil Young,,Harvest,1972,,2.5412,False,"Folk rock, country rock",inglés,Heart of Gold / Old Man / The Needle and the Damage Done,,,pendiente
+656b7aebf3,69,8,Metal/punk,Punk,Anglosajón,Sex Pistols,,Never Mind the Bollocks - Here's the Sex Pistols,1977,,2.5402,False,Punk rock,inglés,Anarchy in the U.K. / God Save the Queen / Holidays in the Sun,,,pendiente
+b9f49b5a68,70,6,Pop global,Pop,Anglosajón,Kate Bush,,Hounds of Love,1985,,2.539,False,Art pop,inglés,Running Up That Hill (A Deal with God) / Cloudbusting / Hounds of Love,,,pendiente
+d859b5f4b1,71,8,Soul/R&B,Soul,Anglosajón,Aretha Franklin,,Lady Soul,1968,,2.5283,False,Soul,inglés,(You Make Me Feel Like) A Natural Woman / Chain of Fools / Ain't No Way,,,pendiente
+a93880e247,72,30,Rock,Rock,Anglosajón,The Doors,,The Doors,1967,,2.5242,False,Rock psicodélico,inglés,Light My Fire / Break On Through (To the Other Side) / The End,,,pendiente
+1a5ceba276,73,7,Pop global,Pop,Anglosajón,Dusty Springfield,,Dusty in Memphis,1969,,2.5198,False,"Soul blanco, pop",inglés,Son of a Preacher Man / Breakfast in Bed / The Windmills of Your Mind,,,pendiente
+d9ed5edfc8,74,31,Rock,Rock,Anglosajón,John Lennon,,John Lennon/Plastic Ono Band,1970,,2.5193,False,Rock,inglés,Mother / Working Class Hero / God,,,pendiente
+78d515b1ad,75,12,Hip-hop,Hip-hop,Anglosajón,Kanye West,,The College Dropout,2004,,2.5177,False,Hip hop,inglés,Jesus Walks / Through the Wire / All Falls Down,,,pendiente
+7213717c1e,76,32,Rock,Rock,Anglosajón,AC/DC,,Back in Black,1980,,2.5148,False,Hard rock,inglés,Back in Black / You Shook Me All Night Long / Hells Bells,,,pendiente
+6f299dada6,77,33,Rock,Rock,Anglosajón,David Bowie,,Hunky Dory,1971,,2.5137,False,"Art pop, glam",inglés,Life on Mars? / Changes / Oh! You Pretty Things,,,pendiente
+5cfea70d54,78,1,Latinoamérica,Rock,Latinoamérica,Os Mutantes,,Os Mutantes,1968,Brasil,2.5137,False,"Tropicália, psicodelia",portugués,Panis et Circenses / A Minha Menina / Bat Macumba,,,pendiente
+4af43485db,79,34,Rock,Rock,Anglosajón,Neil Young,,After the Gold Rush,1970,,2.5122,False,Folk rock,inglés,After the Gold Rush / Southern Man / Only Love Can Break Your Heart,,,pendiente
+c37812f38e,80,35,Rock,Rock,Anglosajón,R.E.M.,,Automatic for the People,1992,,2.5025,False,Rock alternativo,inglés,Everybody Hurts / Nightswimming / Man on the Moon,,,pendiente
+e30070bfb8,81,36,Rock,Rock,Anglosajón,Bruce Springsteen,,Darkness on the Edge of Town,1978,,2.5005,False,Heartland rock,inglés,Badlands / The Promised Land / Racing in the Street,,,pendiente
+49464c4e91,82,37,Rock,Rock,Anglosajón,The Stooges,,Fun House,1970,,2.4968,False,Proto-punk,inglés,Down on the Street / Loose / 1970,,,pendiente
+68424d6d1a,83,1,Electrónica,Electrónica,Anglosajón,Suicide,,Suicide,1977,,2.4907,False,"Synth punk, electrónica",inglés,Ghost Rider / Cheree / Frankie Teardrop,,,pendiente
+a84046c527,84,9,Metal/punk,Punk,Anglosajón,The Clash,,The Clash,1977,,2.4868,False,Punk rock,inglés,White Riot / London's Burning / Police and Thieves,,,pendiente
+5c54858e3f,85,38,Rock,Rock,Anglosajón,The Rolling Stones,,Sticky Fingers,1971,,2.4853,False,"Rock, blues rock",inglés,Brown Sugar / Wild Horses / Can't You Hear Me Knocking,,,pendiente
+9d5e7c5691,86,13,Hip-hop,Hip-hop,Anglosajón,De La Soul,,3 Feet High and Rising,1989,,2.484,False,Hip hop alternativo,inglés,Me Myself and I / Eye Know / The Magic Number,,,pendiente
+2fa0a0477b,87,14,Hip-hop,R&B,Anglosajón,Solange,,A Seat at the Table,2016,,2.4838,False,R&B alternativo,inglés,Cranes in the Sky / Don't Touch My Hair / F.U.B.U.,,,pendiente
+10eaab3703,88,39,Rock,Rock,Anglosajón,Television,,Marquee Moon,1977,,2.4835,False,"Post-punk, art rock",inglés,Marquee Moon / See No Evil / Venus,,,pendiente
+669db09578,89,40,Rock,Rock,Anglosajón,The Smiths,,The Queen Is Dead,1986,,2.4717,False,Indie rock,inglés,There Is a Light That Never Goes Out / The Queen Is Dead / Bigmouth Strikes Again,,,pendiente
+4aee264861,90,41,Rock,Rock,Anglosajón,The Strokes,,Is This It,2001,,2.4685,False,Garage rock revival,inglés,Last Nite / Someday / Hard to Explain,,,pendiente
+0fc240a0d8,91,42,Rock,Rock,Anglosajón,Lou Reed,,Transformer,1972,,2.4677,False,Glam rock,inglés,Walk on the Wild Side / Perfect Day / Satellite of Love,,,pendiente
+b686b26f43,92,9,Soul/R&B,Soul,Anglosajón,Curtis Mayfield,,Superfly,1972,,2.4568,False,"Funk, soul",inglés,Superfly / Freddie's Dead / Pusherman,,,pendiente
+7ad1ea4e05,93,15,Hip-hop,Hip-hop,Anglosajón,Kendrick Lamar,,"good kid, m.A.A.d. city",2012,,2.4508,False,Hip hop West Coast,inglés,"m.A.A.d city / Swimming Pools (Drank) / Sing About Me, I'm Dying of Thirst",,,pendiente
+096c62297b,94,43,Rock,Rock,Anglosajón,Hole,,Live Through This,1994,,2.4508,False,"Rock alternativo, grunge",inglés,Violet / Doll Parts / Miss World,,,pendiente
+44b2ba8de6,95,44,Rock,Rock,Anglosajón,Elvis Costello,,This Year's Model,1978,,2.4448,False,New wave,inglés,Pump It Up / (I Don't Want to Go to) Chelsea / Radio Radio,,,pendiente
+d929d60a99,96,10,Soul/R&B,R&B,Anglosajón,Frank Ocean,,Blonde,2016,,2.4409,False,R&B alternativo,inglés,Nikes / Ivy / Self Control,,,pendiente
+4aa0e933a5,97,16,Hip-hop,Hip-hop,Anglosajón,Beastie Boys,,Paul's Boutique,1989,,2.4372,False,Hip hop,inglés,Shake Your Rump / Hey Ladies / B-Boy Bouillabaisse,,,pendiente
+11606b1b5d,98,5,Blues/folk/country,Country,Anglosajón,Willie Nelson,,Red Headed Stranger,1975,,2.4303,False,Outlaw country,inglés,Blue Eyes Crying in the Rain / Time of the Preacher / Red Headed Stranger,,,pendiente
+36034492b8,99,2,Electrónica,Electrónica,Anglosajón,Portishead,,Dummy,1994,,2.4298,False,Trip hop,inglés,Glory Box / Sour Times / Roads,,,pendiente
+2050107ed9,100,45,Rock,Rock,Anglosajón,The Cure,,Disintegration,1989,,2.4265,False,"Gótico, dream pop",inglés,Pictures of You / Lovesong / Lullaby,,,pendiente
+245ad92ca5,101,46,Rock,Rock,Anglosajón,U2,,The Joshua Tree,1987,,2.4255,False,Rock,inglés,Where the Streets Have No Name / With or Without You / I Still Haven't Found What I'm Looking For,,,pendiente
+881da56c5d,102,47,Rock,Rock,Anglosajón,Pixies,,Doolittle,1989,,2.4117,False,Rock alternativo,inglés,Debaser / Here Comes Your Man / Monkey Gone to Heaven,,,pendiente
+e41a8bdcc8,103,10,Metal/punk,Metal,Anglosajón,Slayer,,Reign in Blood,1986,,2.4063,False,Thrash metal,inglés,Angel of Death / Raining Blood / Postmortem,,,pendiente
+63e040d341,104,48,Rock,Rock,Anglosajón,Jeff Buckley,,Grace,1994,,2.3985,False,Rock alternativo,inglés,Hallelujah / Grace / Last Goodbye,,,pendiente
+f84f1c8df4,105,49,Rock,Rock,Anglosajón,Bruce Springsteen,,Born in the U.S.A.,1984,,2.3957,False,Heartland rock,inglés,Born in the U.S.A. / Dancing in the Dark / I'm on Fire,,,pendiente
+c72c23f8f5,106,11,Metal/punk,Punk,Anglosajón,Blondie,,Parallel Lines,1978,,2.3915,False,"New wave, pop punk",inglés,Heart of Glass / One Way or Another / Hanging on the Telephone,,,pendiente
+bd22832c11,107,17,Hip-hop,Hip-hop,Anglosajón,Eminem,,The Marshall Mathers LP,2000,,2.3802,False,Hip hop,inglés,Stan / The Real Slim Shady / The Way I Am,,,pendiente
+36864e7bdb,108,50,Rock,Rock,Anglosajón,Bruce Springsteen,,Nebraska,1982,,2.379,False,Folk,inglés,Atlantic City / Nebraska / State Trooper,,,pendiente
+89853476ad,109,51,Rock,Rock,Anglosajón,Oasis,,(What's the Story) Morning Glory?,1995,,2.3743,False,Britpop,inglés,Wonderwall / Don't Look Back in Anger / Champagne Supernova,,,pendiente
+dd94aeae07,110,52,Rock,Rock,Anglosajón,R.E.M.,,Murmur,1983,,2.3605,False,"Jangle pop, rock alternativo",inglés,Radio Free Europe / Talk About the Passion / Perfect Circle,,,pendiente
+7b3362cc1c,111,53,Rock,Rock,Anglosajón,Pearl Jam,,Ten,1991,,2.3585,False,Grunge,inglés,Alive / Even Flow / Jeremy,,,pendiente
+3ab7f78782,112,54,Rock,Rock,Anglosajón,Pulp,,Different Class,1995,,2.3567,False,Britpop,inglés,Common People / Disco 2000 / Mis-Shapes,,,pendiente
+864f0dff8b,113,55,Rock,Rock,Anglosajón,Sonic Youth,,Daydream Nation,1988,,2.3495,False,"Noise rock, rock alternativo",inglés,Teen Age Riot / Silver Rocket / The Sprawl,,,pendiente
+e708081b56,114,56,Rock,Rock,Anglosajón,PJ Harvey,,Rid of Me,1993,,2.3412,False,Rock alternativo,inglés,Rid of Me / 50ft Queenie / Man-Size,,,pendiente
+09cee6cc26,115,57,Rock,Rock,Anglosajón,Nirvana,,In Utero,1993,,2.3395,False,"Grunge, noise rock",inglés,Heart-Shaped Box / All Apologies / Rape Me,,,pendiente
+a83b04235c,116,58,Rock,Rock,Anglosajón,Simon & Garfunkel,,Bridge Over Troubled Water,1970,,2.3352,False,Folk rock,inglés,Bridge Over Troubled Water / The Boxer / Cecilia,,,pendiente
+9deb809b4f,117,11,Soul/R&B,Soul,Anglosajón,Otis Redding,,Otis Blue: Otis Redding Sings Soul,1965,,2.3338,False,Soul sureño,inglés,Respect / I've Been Loving You Too Long / Satisfaction,,,pendiente
+36132afea4,118,59,Rock,Rock,Anglosajón,Love,,Forever Changes,1967,,2.3328,False,Folk rock psicodélico,inglés,Alone Again Or / A House Is Not a Motel / You Set the Scene,,,pendiente
+102f7c1061,119,18,Hip-hop,Hip-hop,Anglosajón,Public Enemy,,Fear of a Black Planet,1990,,2.3285,False,Hip hop político,inglés,Fight the Power / 911 Is a Joke / Welcome to the Terrordome,,,pendiente
+92114ba9d9,120,60,Rock,Rock,Anglosajón,Bob Dylan,,Bringing It All Back Home,1965,,2.326,False,Folk rock,inglés,"Subterranean Homesick Blues / Mr. Tambourine Man / It's Alright, Ma (I'm Only Bleeding)",,,pendiente
+f990a53459,121,61,Rock,Rock,Anglosajón,The Rolling Stones,,Beggars Banquet,1968,,2.3257,False,"Rock, blues rock",inglés,Sympathy for the Devil / Street Fighting Man / No Expectations,,,pendiente
+3311e8ea0f,122,62,Rock,Rock,Anglosajón,Rod Stewart,,Every Picture Tells a Story,1971,,2.3138,False,"Rock, folk rock",inglés,Maggie May / Every Picture Tells a Story / Mandolin Wind,,,pendiente
+83c79b2d40,123,8,Pop global,Pop,Anglosajón,Depeche Mode,,Violator,1990,,2.3032,False,Synth-pop,inglés,Enjoy the Silence / Personal Jesus / Policy of Truth,,,pendiente
+2519616e55,124,63,Rock,Rock,Anglosajón,T. Rex,,Electric Warrior,1971,,2.2978,False,Glam rock,inglés,Get It On / Jeepster / Cosmic Dancer,,,pendiente
+84e67ee91b,125,6,Blues/folk/country,Country,Anglosajón,Dolly Parton,,Coat of Many Colors,1971,,2.2895,False,Country,inglés,Coat of Many Colors / Traveling Man / My Blue Tears,,,pendiente
+f631984888,126,64,Rock,Rock,Anglosajón,Pavement,,Slanted and Enchanted,1992,,2.2885,False,"Indie rock, lo-fi",inglés,Summer Babe (Winter Version) / Trigger Cut / Here,,,pendiente
+8a9a08a23e,127,4,Jazz,Funk,Anglosajón,Herbie Hancock,,Head Hunters,1973,,2.2838,False,Jazz funk,instrumental,Chameleon / Watermelon Man / Sly,,,pendiente
+75cfa9f276,128,65,Rock,Rock,Anglosajón,David Bowie,,Low,1977,,2.2698,False,"Art rock, electrónica",inglés,Sound and Vision / Speed of Life / Warszawa,,,pendiente
+3f9aa94c09,129,66,Rock,Rock,Anglosajón,Joy Division,,Unknown Pleasures,1979,,2.2672,False,Post-punk,inglés,Disorder / She's Lost Control / New Dawn Fades,,,pendiente
+eff480b546,130,67,Rock,Rock,Anglosajón,Oasis,,Definitely Maybe,1994,,2.2497,False,Britpop,inglés,Live Forever / Supersonic / Cigarettes & Alcohol,,,pendiente
+a76192b48c,131,68,Rock,Rock,Anglosajón,Wilco,,Yankee Hotel Foxtrot,2002,,2.2413,False,"Rock alternativo, americana",inglés,"Jesus, Etc. / I Am Trying to Break Your Heart / Heavy Metal Drummer",,,pendiente
+5993bab934,132,69,Rock,Rock,Anglosajón,John Lennon,,Imagine,1971,,2.2385,False,"Rock, pop",inglés,Imagine / Jealous Guy / Gimme Some Truth,,,pendiente
+682af18a97,133,70,Rock,Rock,Anglosajón,Leonard Cohen,,Songs of Love and Hate,1971,,2.2342,False,"Cantautor, folk",inglés,Famous Blue Raincoat / Avalanche / Joan of Arc,,,pendiente
+e269f72d3b,134,71,Rock,Rock,Anglosajón,The B-52's,,The B-52's,1979,,2.2327,False,New wave,inglés,Rock Lobster / Planet Claire / 52 Girls,,,pendiente
+b4d122b523,135,5,Jazz,Jazz,Anglosajón,Charles Mingus,,Mingus Ah Um,1959,,2.2285,False,Hard bop,instrumental,Better Git It in Your Soul / Goodbye Pork Pie Hat / Fables of Faubus,,,pendiente
+6f18797030,136,72,Rock,Rock,Anglosajón,Elliott Smith,,Either/Or,1997,,2.228,False,Indie folk,inglés,Say Yes / Between the Bars / Ballad of Big Nothing,,,pendiente
+b7e620fc64,137,2,Europa no anglosajona,Electrónica,Europa no anglosajona,Björk,,Debut,1993,,2.2017,False,"Pop electrónico, house",inglés,Human Behaviour / Venus as a Boy / Big Time Sensuality,,,pendiente
+e276954c58,138,3,Electrónica,Electrónica,Anglosajón,Aphex Twin,,Selected Ambient Works 85-92,1992,,2.1967,False,Ambient techno,instrumental,Xtal / Ageispolis / Heliosphan,,,pendiente
+e21cb4d7ec,139,2,Caribe,Reggae,Caribe,Bob Marley & The Wailers,,Catch a Fire,1973,,2.1962,False,Reggae,inglés,Concrete Jungle / Stir It Up / Slave Driver,,,pendiente
+42719a9c1e,140,4,Electrónica,Electrónica,Anglosajón,Madonna,,Ray of Light,1998,,2.1873,False,Electropop,inglés,Ray of Light / Frozen / The Power of Good-Bye,,,pendiente
+4a7dcbb032,141,9,Pop global,Pop,Anglosajón,Michael Jackson,,Bad,1987,,2.181,False,"Pop, R&B",inglés,Bad / Smooth Criminal / Man in the Mirror,,,pendiente
+0c1a633998,142,12,Metal/punk,Metal,Anglosajón,Black Sabbath,,Black Sabbath,1970,,2.1773,False,Heavy metal,inglés,Black Sabbath / N.I.B. / The Wizard,,,pendiente
+c72491e3ae,143,73,Rock,Rock,Anglosajón,Pink Floyd,,The Piper at the Gates of Dawn,1967,,2.1728,False,Rock psicodélico,inglés,Astronomy Domine / Interstellar Overdrive / Bike,,,pendiente
+470cf59aec,144,74,Rock,Rock,Anglosajón,The Zombies,,Odessey & Oracle,1968,,2.1682,False,"Pop barroco, psicodelia",inglés,Time of the Season / Care of Cell 44 / A Rose for Emily,,,pendiente
+6fac61ba9e,145,7,Blues/folk/country,Folk,Anglosajón,Bob Dylan,,The Freewheelin' Bob Dylan,1963,,2.1627,False,Folk,inglés,"Blowin' in the Wind / A Hard Rain's A-Gonna Fall / Don't Think Twice, It's All Right",,,pendiente
+88f99d9713,146,75,Rock,Rock,Anglosajón,Janis Joplin,,Pearl,1971,,2.1505,False,"Blues rock, soul",inglés,Me and Bobby McGee / Cry Baby / Mercedes Benz,,,pendiente
+318b35e5af,147,2,Latinoamérica,Rock,Latinoamérica,Santana,,Abraxas,1970,US,2.1382,False,Rock latino,instrumental / español,Oye Como Va / Black Magic Woman / Gypsy Queen / Samba Pa Ti,,,pendiente
+6d451a900c,148,76,Rock,Rock,Anglosajón,Radiohead,,The Bends,1995,,2.1362,False,Rock alternativo,inglés,Fake Plastic Trees / Street Spirit (Fade Out) / Just,,,pendiente
+26abf2de4d,149,77,Rock,Rock,Anglosajón,Gang of Four,,Entertainment!,1979,,2.1277,False,Post-punk,inglés,Damaged Goods / At Home He's a Tourist / Natural's Not in It,,,pendiente
+21c903f326,150,78,Rock,Rock,Anglosajón,The Velvet Underground,,White Light/White Heat,1968,,2.125,False,"Noise rock, proto-punk",inglés,White Light/White Heat / Sister Ray / I Heard Her Call My Name,,,pendiente
+6972df877d,151,8,Blues/folk/country,Country,Anglosajón,The Byrds,,Sweetheart of the Rodeo,1968,,2.1225,False,Country rock,inglés,You Ain't Going Nowhere / Hickory Wind / One Hundred Years from Now,,,pendiente
+0051ae6384,152,5,Electrónica,Electrónica,Anglosajón,The Prodigy,,Music for the Jilted Generation,1994,,2.1188,False,"Breakbeat, rave",inglés,Voodoo People / Poison / No Good (Start the Dance),,,pendiente
+186c134356,153,3,Latinoamérica,MPB,Latinoamérica,Milton Nascimento & Lô Borges,,Clube da Esquina,1972,Brasil,2.104,False,"MPB, rock",portugués,Tudo o Que Você Podia Ser / Cais / O Trem Azul,,,pendiente
+10da737aed,154,79,Rock,Rock,Anglosajón,Nirvana,,MTV Unplugged in New York,1994,,2.099,False,Rock acústico,inglés,Where Did You Sleep Last Night / The Man Who Sold the World / About a Girl,,,pendiente
+f310c43cf1,155,12,Soul/R&B,Soul,Anglosajón,Sam Cooke,,"Live at the Harlem Square Club, 1963",1985,,2.0978,False,Soul,inglés,Bring It On Home to Me / Chain Gang / Twistin' the Night Away,,,pendiente
+90869528b8,156,6,Jazz,Jazz,Anglosajón,Joni Mitchell,,The Hissing of Summer Lawns,1975,,2.093,False,"Cantautora, jazz",inglés,Edith and the Kingpin / The Jungle Line / The Hissing of Summer Lawns,,,pendiente
+bae8a5aeb6,157,19,Hip-hop,Hip-hop,Anglosajón,Kendrick Lamar,,DAMN.,2017,,2.0929,False,Hip hop,inglés,HUMBLE. / DNA. / LOVE.,,,pendiente
+067a18245a,158,7,Jazz,Jazz,Anglosajón,Frank Sinatra,,In the Wee Small Hours,1955,,2.0893,False,Pop vocal tradicional,inglés,In the Wee Small Hours of the Morning / Mood Indigo / When Your Lover Has Gone,,,pendiente
+00d995cd6c,159,80,Rock,Rock,Anglosajón,Joy Division,,Closer,1980,,2.075,False,Post-punk,inglés,Isolation / Twenty Four Hours / Decades,,,pendiente
+f19544eecb,160,13,Metal/punk,Punk,Anglosajón,The Slits,,Cut,1979,,2.0732,False,"Post-punk, dub",inglés,Typical Girls / Shoplifting / Instant Hit,,,pendiente
+bc086c8bb3,161,20,Hip-hop,Hip-hop,Anglosajón,OutKast,,Speakerboxxx/The Love Below,2003,,2.0725,False,"Hip hop, funk",inglés,Hey Ya! / The Way You Move / Roses,,,pendiente
+5cafcdee59,162,21,Hip-hop,Electrónica,Anglosajón,DJ Shadow,,Endtroducing.....,1996,,2.071,False,Hip hop instrumental,instrumental,Midnight in a Perfect World / Building Steam with a Grain of Salt / Organ Donor,,,pendiente
+30c373613a,163,14,Metal/punk,Punk,Anglosajón,New York Dolls,,New York Dolls,1973,,2.0702,False,"Proto-punk, glam",inglés,Personality Crisis / Trash / Jet Boy,,,pendiente
+3d6ec5efdd,164,22,Hip-hop,Hip-hop,Anglosajón,Kendrick Lamar,,To Pimp a Butterfly,2015,,2.0613,False,"Hip hop, jazz",inglés,Alright / King Kunta / The Blacker the Berry,,,pendiente
+713bf3bea7,165,81,Rock,Rock,Anglosajón,The Stone Roses,,The Stone Roses,1989,,2.053,False,"Madchester, indie rock",inglés,I Wanna Be Adored / She Bangs the Drums / I Am the Resurrection,,,pendiente
+b14cc2542f,166,15,Metal/punk,Punk,Anglosajón,Wire,,Pink Flag,1977,,2.0335,False,"Punk, post-punk",inglés,Three Girl Rhumba / Ex Lion Tamer / Mannequin,,,pendiente
+425e794ac1,167,82,Rock,Rock,Anglosajón,PJ Harvey,,"Stories from the City, Stories from the Sea",2000,,2.0305,False,Rock alternativo,inglés,Good Fortune / This Mess We're In / A Place Called Home,,,pendiente
+8ccad04045,168,23,Hip-hop,Hip-hop,Anglosajón,Eric B. & Rakim,,Paid in Full,1987,,2.029,False,Hip hop de la era dorada,inglés,Paid in Full / I Know You Got Soul / Eric B. Is President,,,pendiente
+f2d97ab8f9,169,3,Europa no anglosajona,Electrónica,Europa no anglosajona,Daft Punk,,Homework,1997,,2.0247,False,French house,inglés,Around the World / Da Funk / Revolution 909,,,pendiente
+4f468c3a96,170,83,Rock,Rock,Anglosajón,Elvis Presley,,Elvis Presley,1956,,2.016,False,"Rock and roll, rockabilly",inglés,Blue Suede Shoes / I Got a Woman / Tutti Frutti,,,pendiente
+c9f1fda1db,171,6,Electrónica,Electrónica,Anglosajón,The Chemical Brothers,,Dig Your Own Hole,1997,,1.9975,False,Big beat,inglés,Block Rockin' Beats / Setting Sun / The Private Psychedelic Reel,,,pendiente
+3f6176a29d,172,84,Rock,Rock,Anglosajón,Smashing Pumpkins,,Siamese Dream,1993,,1.9967,False,Rock alternativo,inglés,Today / Disarm / Cherub Rock,,,pendiente
+1bb8222ffe,173,85,Rock,Rock,Anglosajón,The Who,,Live at Leeds,1970,,1.9963,False,Hard rock,inglés,Young Man Blues / Summertime Blues / My Generation,,,pendiente
+3159ff5798,174,86,Rock,Rock,Anglosajón,Coldplay,,A Rush of Blood to the Head,2002,,1.9948,False,"Rock alternativo, pop rock",inglés,Clocks / The Scientist / In My Place,,,pendiente
+66f91db1b3,175,87,Rock,Rock,Anglosajón,Neil Young,,On the Beach,1974,,1.9943,False,Folk rock,inglés,On the Beach / Ambulance Blues / Walk On,,,pendiente
+d2834dde35,176,24,Hip-hop,Hip-hop,Anglosajón,A Tribe Called Quest,,The Low End Theory,1991,,1.9838,False,Hip hop jazz,inglés,Scenario / Check the Rhime / Jazz (We've Got),,,pendiente
+fbadd0d54a,177,88,Rock,Rock,Anglosajón,Roxy Music,,For Your Pleasure,1973,,1.9773,False,"Art rock, glam",inglés,Do the Strand / In Every Dream Home a Heartache / Editions of You,,,pendiente
+7c30e56a06,178,89,Rock,Rock,Anglosajón,Tom Waits,,Rain Dogs,1985,,1.9707,False,"Rock experimental, cabaret",inglés,Downtown Train / Jockey Full of Bourbon / Time,,,pendiente
+10fbdd7246,179,25,Hip-hop,Hip-hop,Anglosajón,Jay-Z,,Reasonable Doubt,1996,,1.9698,False,Hip hop mafioso,inglés,Dead Presidents II / Can't Knock the Hustle / Brooklyn's Finest,,,pendiente
+6b239cebf8,180,90,Rock,Rock,Anglosajón,MC5,,Kick Out the Jams,1969,,1.9662,False,"Proto-punk, hard rock",inglés,Kick Out the Jams / Rocket Reducer No. 62 / Starship,,,pendiente
+cba9403a37,181,8,Jazz,Jazz,Anglosajón,Billie Holiday,,Lady in Satin,1958,,1.9657,False,Jazz vocal,inglés,I'm a Fool to Want You / You Don't Know What Love Is / For All We Know,,,pendiente
+a72296c4f7,182,4,Europa no anglosajona,Electrónica,Europa no anglosajona,Air,,Moon Safari,1998,,1.963,False,"Downtempo, pop electrónico",inglés / francés,Sexy Boy / La femme d'argent / Kelly Watch the Stars,,,pendiente
+5800477c96,183,13,Soul/R&B,Soul,Anglosajón,Stevie Wonder,,Talking Book,1972,,1.9598,False,"Soul, funk",inglés,Superstition / You Are the Sunshine of My Life / You and I,,,pendiente
+2c99c1e8d7,184,91,Rock,Rock,Anglosajón,Liz Phair,,Exile in Guyville,1993,,1.9568,False,Indie rock,inglés,Never Said / Fuck and Run / Divorce Song,,,pendiente
+953097063d,185,10,Pop global,Pop,Anglosajón,Lorde,,Melodrama,2017,,1.9562,False,Electropop,inglés,Green Light / Liability / Supercut,,,pendiente
+7c9fbd6943,186,9,Jazz,Bossa nova,Anglosajón,Stan Getz & João Gilberto,,Getz/Gilberto,1964,Brasil,1.9515,False,Bossa nova,portugués / inglés,The Girl from Ipanema / Corcovado / Desafinado,,,pendiente
+d4fae24470,187,9,Blues/folk/country,Blues,Anglosajón,B.B. King,,Live at the Regal,1965,,1.9438,False,Blues eléctrico,inglés,Every Day I Have the Blues / Sweet Little Angel / How Blue Can You Get?,,,pendiente
+bba1330a0b,188,14,Soul/R&B,Funk,Anglosajón,Funkadelic,,One Nation Under a Groove,1978,,1.939,False,P-funk,inglés,One Nation Under a Groove / Groovallegiance / Who Says a Funk Band Can't Play Rock?!,,,pendiente
+36b66743de,189,26,Hip-hop,Hip-hop,Anglosajón,Eminem,,The Slim Shady LP,1999,,1.938,False,Hip hop,inglés,My Name Is / Guilty Conscience / Role Model,,,pendiente
+030f30387b,190,7,Electrónica,Electrónica,Anglosajón,Boards of Canada,,Music Has the Right to Children,1998,,1.9378,False,"IDM, ambient",instrumental,Roygbiv / Aquarius / Turquoise Hexagon Sun,,,pendiente
+8348e9ea9d,191,15,Soul/R&B,Soul,Anglosajón,Sly and the Family Stone,,There's a Riot Goin' On,1971,,1.928,False,Funk,inglés,Family Affair / Runnin' Away / (You Caught Me) Smilin',,,pendiente
+706a715624,192,92,Rock,Rock,Anglosajón,Steely Dan,,Aja,1977,,1.9232,False,"Jazz rock, soft rock",inglés,Peg / Deacon Blues / Aja,,,pendiente
+14377cee0b,193,93,Rock,Rock,Anglosajón,Big Brother and the Holding Company,,Cheap Thrills,1968,,1.919,False,"Blues rock, psicodelia",inglés,Piece of My Heart / Summertime / Ball and Chain,,,pendiente
+c2016077d2,194,94,Rock,Rock,Anglosajón,Sonic Youth,,Goo,1990,,1.9135,False,"Noise rock, rock alternativo",inglés,Kool Thing / Dirty Boots / Tunic (Song for Karen),,,pendiente
+0825fe1bf5,195,95,Rock,Rock,Anglosajón,Radiohead,,In Rainbows,2007,,1.913,False,Rock alternativo,inglés,Reckoner / Nude / Weird Fishes/Arpeggi,,,pendiente
+fb357bc555,196,96,Rock,Rock,Anglosajón,Alanis Morissette,,Jagged Little Pill,1995,,1.9062,False,"Rock alternativo, pop rock",inglés,You Oughta Know / Ironic / Hand in My Pocket,,,pendiente
+c5efa2e080,197,97,Rock,Rock,Anglosajón,The Kinks,,The Kinks Are the Village Green Preservation Society,1968,,1.9033,False,Pop barroco,inglés,The Village Green Preservation Society / Picture Book / Days,,,pendiente
+d69a52d859,198,10,Jazz,Jazz,Anglosajón,John Coltrane,,Giant Steps,1960,,1.903,False,Hard bop,instrumental,Giant Steps / Naima / Mr. P.C.,,,pendiente
+7f00d5cfab,199,98,Rock,Rock,Anglosajón,Pixies,,Surfer Rosa,1988,,1.9017,False,Rock alternativo,inglés,Where Is My Mind? / Gigantic / Bone Machine,,,pendiente
+9dc7177186,200,16,Soul/R&B,Soul,Anglosajón,Isaac Hayes,,Hot Buttered Soul,1969,,1.8988,False,Soul,inglés,Walk On By / By the Time I Get to Phoenix / Hyperbolicsyllabicsesquedalymistic,,,pendiente
+1f5072a342,201,16,Metal/punk,Punk,Anglosajón,Green Day,,Dookie,1994,,1.8988,False,Pop punk,inglés,Basket Case / When I Come Around / Longview,,,pendiente
+3a782d7ff8,202,99,Rock,Rock,Anglosajón,The Band,,Music from Big Pink,1968,,1.8867,False,"Americana, roots rock",inglés,The Weight / Tears of Rage / I Shall Be Released,,,pendiente
+94210f9d26,203,27,Hip-hop,Hip-hop,Anglosajón,GZA,,Liquid Swords,1995,,1.8855,False,Hip hop East Coast,inglés,Liquid Swords / Shadowboxin' / 4th Chamber,,,pendiente
+01ef541ab6,204,17,Soul/R&B,R&B,Anglosajón,Beyoncé,,Beyoncé,2013,,1.8812,False,"R&B, pop",inglés,Drunk in Love / Partition / XO,,,pendiente
+88cce27544,205,100,Rock,Rock,Anglosajón,The Jimi Hendrix Experience,,Axis: Bold As Love,1967,,1.8793,False,Rock psicodélico,inglés,Little Wing / Castles Made of Sand / Bold as Love,,,pendiente
+aabef5c51d,206,28,Hip-hop,Hip-hop,Anglosajón,Dizzee Rascal,,Boy in da Corner,2003,,1.8787,False,,,,,,pendiente
+9ba143a40a,207,101,Rock,Rock,Anglosajón,Led Zeppelin,,Led Zeppelin,1969,,1.8755,False,"Hard rock, blues rock",inglés,Dazed and Confused / Good Times Bad Times / Communication Breakdown,,,pendiente
+50afb47a60,208,102,Rock,Rock,Anglosajón,Yeah Yeah Yeahs,,Fever to Tell,2003,,1.8687,False,"Garage rock, art punk",inglés,Maps / Y Control / Date with the Night,,,pendiente
+2d99d524d0,209,17,Metal/punk,Punk,Anglosajón,X-Ray Spex,,Germfree Adolescents,1978,,1.8682,False,Punk rock,inglés,Oh Bondage Up Yours! / The Day the World Turned Day-Glo / Identity,,,pendiente
+a7a4789982,210,18,Soul/R&B,R&B,Anglosajón,SZA,,Ctrl,2017,,1.8574,False,,,,,,pendiente
+a1311992f5,211,103,Rock,Rock,Anglosajón,Elton John,,Goodbye Yellow Brick Road,1973,,1.8532,False,"Pop rock, glam",inglés,Goodbye Yellow Brick Road / Candle in the Wind / Bennie and the Jets,,,pendiente
+60628a4ee7,212,104,Rock,Rock,Anglosajón,The Magnetic Fields,,69 Love Songs,1999,,1.8505,False,Indie pop,inglés,The Book of Love / Papa Was a Rodeo / Busby Berkeley Dreams,,,pendiente
+395b58bce9,213,11,Pop global,Pop,Anglosajón,Joni Mitchell,,Court and Spark,1974,,1.8497,False,"Pop, jazz",inglés,Help Me / Free Man in Paris / Court and Spark,,,pendiente
+7b06c978e9,214,105,Rock,Rock,Anglosajón,Neil Young with Crazy Horse,,Everybody Knows This Is Nowhere,1969,,1.8483,False,"Rock, folk rock",inglés,Cinnamon Girl / Down by the River / Cowgirl in the Sand,,,pendiente
+8a58cc7274,215,106,Rock,Rock,Anglosajón,Eagles,,Hotel California,1976,,1.8482,False,"Soft rock, country rock",inglés,Hotel California / Life in the Fast Lane / New Kid in Town,,,pendiente
+4b80f204c5,216,107,Rock,Rock,Anglosajón,Beck,,Odelay,1996,,1.8458,False,,,,,,pendiente
+9d79829c75,217,108,Rock,Rock,Anglosajón,Van Morrison,,Moondance,1970,,1.8453,False,,,,,,pendiente
+03a188b436,218,109,Rock,Rock,Anglosajón,Led Zeppelin,,Led Zeppelin II,1969,,1.8415,False,,,,,,pendiente
+c419eca1ac,219,29,Hip-hop,Hip-hop,Anglosajón,Missy Misdemeanor Elliott,,Supa Dupa Fly,1997,,1.8415,False,,,,,,pendiente
+98a46470d4,220,110,Rock,Rock,Anglosajón,U2,,Achtung Baby,1991,,1.8405,False,,,,,,pendiente
+915b7e15df,221,19,Soul/R&B,Funk,Anglosajón,Sly and the Family Stone,,Stand!,1969,,1.832,False,,,,,,pendiente
+477fe12a10,222,111,Rock,Rock,Anglosajón,Nine Inch Nails,,The Downward Spiral,1994,,1.8312,False,,,,,,pendiente
+876e4bb1f4,223,112,Rock,Rock,Anglosajón,Queen,,A Night at the Opera,1975,,1.8217,False,,,,,,pendiente
+aaeb4a48af,224,113,Rock,Rock,Anglosajón,Elvis Costello,,My Aim Is True,1977,,1.8203,False,,,,,,pendiente
+189f07eb86,225,114,Rock,Rock,Anglosajón,Pink Floyd,,The Wall,1979,,1.8165,False,,,,,,pendiente
+40a0c7516f,226,115,Rock,Rock,Anglosajón,LCD Soundsystem,,Sound of Silver,2007,,1.8163,False,,,,,,pendiente
+e27b5777f5,227,20,Soul/R&B,R&B,Anglosajón,Rihanna,,Anti,2016,,1.812,False,,,,,,pendiente
+e47c2c81c3,228,116,Rock,Rock,Anglosajón,Primal Scream,,Screamadelica,1991,,1.8103,False,,,,,,pendiente
+725d14e017,229,117,Rock,Rock,Anglosajón,Prince & The Revolution,,1999,1982,,1.8077,False,,,,,,pendiente
+bc05dba2b3,230,118,Rock,Rock,Anglosajón,Brian Wilson,,SMiLE,2004,,1.8053,False,,,,,,pendiente
+83a120be72,231,18,Metal/punk,Metal,Anglosajón,Iron Maiden,,The Number of the Beast,1982,,1.8047,False,,,,,,pendiente
+e18c5ccbbc,232,119,Rock,Rock,Anglosajón,Pavement,,"Crooked Rain, Crooked Rain",1994,,1.8037,False,,,,,,pendiente
+cc2ff3a95e,233,120,Rock,Rock,Anglosajón,Blur,,Parklife,1994,,1.7988,False,,,,,,pendiente
+948175dd04,234,21,Soul/R&B,R&B,Anglosajón,Frank Ocean,,Channel Orange,2012,,1.7952,False,,,,,,pendiente
+c5960f84b2,235,11,Jazz,Jazz,Anglosajón,Bill Evans,,Sunday at the Village Vanguard,1961,,1.7937,False,,,,,,pendiente
+d7119e25ad,236,121,Rock,Rock,Anglosajón,Led Zeppelin,,Physical Graffiti,1975,,1.7915,False,,,,,,pendiente
+8c91d8165c,237,122,Rock,Rock,Anglosajón,The White Stripes,,Elephant,2003,,1.7907,False,,,,,,pendiente
+38f5b6c1f3,238,30,Hip-hop,Hip-hop,Anglosajón,Fugees,,The Score,1996,,1.7888,False,,,,,,pendiente
+52c867d3b3,239,22,Soul/R&B,Disco,Anglosajón,Chic,,Risqué,1979,,1.7887,False,,,,,,pendiente
+db15560f10,240,123,Rock,Rock,Anglosajón,The Velvet Underground,,The Velvet Underground,1969,,1.7848,False,,,,,,pendiente
+0df7fb6b1c,241,31,Hip-hop,Hip-hop,Anglosajón,Jay-Z,,The Black Album,2003,,1.7842,False,,,,,,pendiente
+651661e6ea,242,124,Rock,Rock,Anglosajón,Pretenders,,Pretenders,1980,,1.7727,False,,,,,,pendiente
+b821706314,243,12,Jazz,Jazz,Anglosajón,Thelonious Monk,,Brilliant Corners,1957,,1.7717,False,,,,,,pendiente
+b87c649c33,244,5,Europa no anglosajona,Electrónica,Europa no anglosajona,Björk,,Homogenic,1997,,1.7667,False,,,,,,pendiente
+de3cd02fdc,245,19,Metal/punk,Punk,Anglosajón,The Replacements,,Let It Be,1984,,1.756,False,,,,,,pendiente
+81cd17a552,246,125,Rock,Rock,Anglosajón,Funkadelic,,Maggot Brain,1971,,1.7532,False,,,,,,pendiente
+4a2e499b1a,247,126,Rock,Rock,Anglosajón,Joni Mitchell,,Hejira,1976,,1.7395,False,,,,,,pendiente
+0a0379f614,248,127,Rock,Rock,Anglosajón,The Police,,Synchronicity,1983,,1.7377,False,,,,,,pendiente
+431ea5c5d1,249,12,Pop global,Pop,Anglosajón,Pet Shop Boys,,Actually,1987,,1.73,False,,,,,,pendiente
+09d2610771,250,13,Jazz,Jazz,Anglosajón,Keith Jarrett,,The Köln Concert,1975,,1.7268,False,,,,,,pendiente
+738211909d,251,128,Rock,Rock,Anglosajón,Cream,,Disraeli Gears,1967,,1.7253,False,,,,,,pendiente
+c4e9f9ae88,252,1,Bandas sonoras,Bandas sonoras,Anglosajón,The Original Soundtrack,,Saturday Night Fever,1977,,1.7216,False,,,,,,pendiente
+8769917ccb,253,23,Soul/R&B,R&B,Anglosajón,Adele,,21,2011,,1.7207,False,,,,,,pendiente
+981de98d27,254,6,Europa no anglosajona,Electrónica,Europa no anglosajona,Tangerine Dream,,Phaedra,1974,,1.7177,False,,,,,,pendiente
+d7f82c65d0,255,14,Jazz,Jazz,Anglosajón,Dave Brubeck Quartet,,Time Out,1959,,1.7098,False,,,,,,pendiente
+5b9e3283d7,256,129,Rock,Rock,Anglosajón,"Crosby, Stills & Nash",,"Crosby, Stills & Nash",1969,,1.7068,False,,,,,,pendiente
+59cbd0f8f3,257,130,Rock,Rock,Anglosajón,Belle and Sebastian,,If You're Feeling Sinister,1996,,1.7067,False,,,,,,pendiente
+960e31a8ad,258,13,Pop global,Pop,Anglosajón,George Michael,,Faith,1987,,1.7017,False,,,,,,pendiente
+bbf801bc27,259,131,Rock,Rock,Anglosajón,The Who,,Tommy,1969,,1.7002,False,,,,,,pendiente
+7f3e39dcc4,260,132,Rock,Rock,Anglosajón,Arcade Fire,,Funeral,2004,,1.6982,False,,,,,,pendiente
+20860044cd,261,133,Rock,Rock,Anglosajón,Red Hot Chili Peppers,,Blood Sugar Sex Magik,1991,,1.694,False,,,,,,pendiente
+e480a4508d,262,7,Europa no anglosajona,Electrónica,Europa no anglosajona,Daft Punk,,Discovery,2001,,1.6938,False,,,,,,pendiente
+82ec105305,263,134,Rock,Rock,Anglosajón,David Bowie,,★ (Blackstar),2016,,1.6924,False,,,,,,pendiente
+d5f4eb6ad9,264,10,Blues/folk/country,Country,Anglosajón,Kacey Musgraves,,Golden Hour,2018,,1.6899,False,,,,,,pendiente
+6cdd135cd3,265,32,Hip-hop,Hip-hop,Anglosajón,Beastie Boys,,Licensed to Ill,1986,,1.6872,False,,,,,,pendiente
+b6c3bf9717,266,20,Metal/punk,Metal,Anglosajón,Pantera,,Vulgar Display of Power,1992,,1.6783,False,,,,,,pendiente
+38a3b7eb7c,267,15,Jazz,Jazz,Anglosajón,Frank Sinatra,,Songs for Swingin' Lovers!,1956,,1.6757,False,,,,,,pendiente
+b786105397,268,14,Pop global,Pop,Anglosajón,Billy Joel,,The Stranger,1977,,1.674,False,,,,,,pendiente
+efb928a60e,269,135,Rock,Rock,Anglosajón,The Velvet Underground,,Loaded,1970,,1.6735,False,,,,,,pendiente
+21cb65acb8,270,136,Rock,Rock,Anglosajón,Steely Dan,,Can't Buy a Thrill,1972,,1.6733,False,,,,,,pendiente
+ae6cfebae0,271,11,Blues/folk/country,Country,Anglosajón,John Prine,,John Prine,1971,,1.669,False,,,,,,pendiente
+490baea45f,272,21,Metal/punk,Punk,Anglosajón,Black Flag,,Damaged,1981,,1.6652,False,,,,,,pendiente
+260fa8e34b,273,8,Electrónica,Electrónica,Anglosajón,Brian Eno,,Ambient 1: Music for Airports,1978,,1.6602,False,,,,,,pendiente
+dd92bdbcd8,274,22,Metal/punk,Metal,Anglosajón,Judas Priest,,British Steel,1980,,1.6593,False,,,,,,pendiente
+ae84cda69f,275,137,Rock,Rock,Anglosajón,James Taylor,,Sweet Baby James,1970,,1.6567,False,,,,,,pendiente
+69b91c5a92,276,23,Metal/punk,Punk,Anglosajón,Sleater-Kinney,,Dig Me Out,1997,,1.6513,False,,,,,,pendiente
+af8343790a,277,33,Hip-hop,Hip-hop,Anglosajón,Kanye West,,Graduation,2007,,1.6475,False,,,,,,pendiente
+7807d7afe8,278,34,Hip-hop,Hip-hop,Anglosajón,Run-D.M.C.,,Raising Hell,1986,,1.6467,False,,,,,,pendiente
+8787c07170,279,12,Blues/folk/country,Folk,Anglosajón,Nick Drake,,Pink Moon,1972,,1.646,False,,,,,,pendiente
+36d2995fe6,280,24,Metal/punk,Metal,Anglosajón,Black Sabbath,,Master of Reality,1971,,1.6395,False,,,,,,pendiente
+17f434d63d,281,4,Latinoamérica,Salsa,Latinoamérica,Willie Colón & Rubén Blades,,Siembra,1978,,1.6395,False,,,,,,pendiente
+1552c8502d,282,138,Rock,Rock,Anglosajón,"Crosby, Stills, Nash & Young",,Déjà Vu,1970,,1.636,False,,,,,,pendiente
+befb0cf423,283,139,Rock,Rock,Anglosajón,Derek and the Dominos,,Layla and Other Assorted Love Songs,1970,,1.6353,False,,,,,,pendiente
+abb89782ef,284,35,Hip-hop,R&B,Anglosajón,D'Angelo,,Brown Sugar,1995,,1.6263,False,,,,,,pendiente
+7ac009af37,285,15,Pop global,Pop,Anglosajón,Cyndi Lauper,,She's So Unusual,1983,,1.6257,False,,,,,,pendiente
+c1ba1020bb,286,36,Hip-hop,Hip-hop,Anglosajón,Boogie Down Productions,,Criminal Minded,1987,,1.6243,False,,,,,,pendiente
+b5a2562ee9,287,140,Rock,Rock,Anglosajón,New Order,,"Power, Corruption & Lies",1983,,1.6185,False,,,,,,pendiente
+775e9f08f3,288,16,Jazz,Jazz,Anglosajón,Weather Report,,Heavy Weather,1977,,1.61,False,,,,,,pendiente
+366fafef6a,289,141,Rock,Rock,Anglosajón,Grateful Dead,,American Beauty,1970,,1.6053,False,,,,,,pendiente
+a1a3a68587,290,25,Metal/punk,Metal,Anglosajón,Alice in Chains,,Dirt,1992,,1.6027,False,,,,,,pendiente
+d6bd076818,291,17,Jazz,Jazz,Anglosajón,Ornette Coleman,,The Shape of Jazz to Come,1959,,1.6017,False,,,,,,pendiente
+fe2a6c7564,292,1,Clásica,Clásica,Anglosajón,,Wagner,Wagner: Der Ring des Nibelungen,1958,,1.6,False,Drama musical,alemán,Das Rheingold: preludio / Die Walküre: Cabalgata de las valquirias / Götterdämmerung: Marcha fúnebre de Siegfried,,,pendiente
+32def71765,293,142,Rock,Rock,Anglosajón,The Modern Lovers,,The Modern Lovers,1976,,1.5915,False,,,,,,pendiente
+efa571af97,294,13,Blues/folk/country,Country,Anglosajón,Shania Twain,,Come On Over,1997,,1.5902,False,,,,,,pendiente
+cc7d5de7f9,295,143,Rock,Rock,Anglosajón,Captain Beefheart & His Magic Band,,Trout Mask Replica,1969,,1.5875,False,,,,,,pendiente
+85f0d2f39c,296,24,Soul/R&B,R&B,Anglosajón,TLC,,CrazySexyCool,1994,,1.586,False,,,,,,pendiente
+0970933d19,297,144,Rock,Rock,Anglosajón,The Jesus and Mary Chain,,Psychocandy,1985,,1.5858,False,,,,,,pendiente
+5b5b85104f,298,145,Rock,Rock,Anglosajón,Sufjan Stevens,,Illinois,2005,,1.5843,False,,,,,,pendiente
+8a43a1238c,299,146,Rock,Rock,Anglosajón,Little Richard,,Here's Little Richard,1957,,1.5827,False,,,,,,pendiente
+9056596d20,300,147,Rock,Rock,Anglosajón,The Flaming Lips,,The Soft Bulletin,1999,,1.5818,False,,,,,,pendiente
+cb9ceec8d1,301,148,Rock,Rock,Anglosajón,Tom Waits,,Swordfishtrombones,1983,,1.5762,False,,,,,,pendiente
+b22d5366cc,302,14,Blues/folk/country,Folk,Anglosajón,Leonard Cohen,,Songs of Leonard Cohen,1967,,1.5753,False,,,,,,pendiente
+59c4e9f5ce,303,3,Caribe,Reggae,Caribe,Burning Spear,,Marcus Garvey,1975,,1.575,False,,,,,,pendiente
+ecacba9028,304,149,Rock,Rock,Anglosajón,Arctic Monkeys,,"Whatever People Say I Am, That's What I'm Not",2006,,1.5722,False,,,,,,pendiente
+de0ce73e97,305,9,Electrónica,Electrónica,Anglosajón,Tricky,,Maxinquaye,1995,,1.5715,False,,,,,,pendiente
+82fc66a25e,306,150,Rock,Rock,Anglosajón,The White Stripes,,White Blood Cells,2001,,1.5713,False,,,,,,pendiente
+10d951c057,307,15,Blues/folk/country,Folk,Anglosajón,Nick Drake,,Five Leaves Left,1969,,1.5705,False,,,,,,pendiente
+25cb807341,308,4,Caribe,Reggae,Caribe,Bob Marley & The Wailers,,Natty Dread,1974,,1.5683,False,,,,,,pendiente
+0834e35a6f,309,151,Rock,Rock,Anglosajón,Weezer,,Weezer (The Blue Album),1994,,1.5678,False,,,,,,pendiente
+68cb13bd9f,310,152,Rock,Reggae,Anglosajón,The Specials,,Specials,1979,,1.5672,False,,,,,,pendiente
+f098d80981,311,10,Electrónica,Rock,Anglosajón,Animal Collective,,Merriweather Post Pavilion,2009,,1.565,False,,,,,,pendiente
+f4cf4536a8,312,153,Rock,Rock,Anglosajón,PJ Harvey,,Let England Shake,2011,,1.5645,False,,,,,,pendiente
+45c4d9d067,313,16,Pop global,Pop,Anglosajón,Lana Del Rey,,Norman Fucking Rockwell!,2019,,1.5645,False,,,,,,pendiente
+e9af50851c,314,5,Latinoamérica,Rock,Latinoamérica,Charly García,,Clics modernos,1983,Argentina,1.564,False,,,,,,pendiente
+17fca28f57,315,154,Rock,Rock,Anglosajón,Cat Stevens,,Tea for the Tillerman,1970,,1.5637,False,,,,,,pendiente
+14bf3963d8,316,155,Rock,Rock,Anglosajón,Gram Parsons,,Grievous Angel,1974,,1.5628,False,,,,,,pendiente
+8b030ed06f,317,11,Electrónica,Electrónica,Anglosajón,Portishead,,Third,2008,,1.5625,False,,,,,,pendiente
+74c547ea84,318,156,Rock,Rock,Anglosajón,Spiritualized,,Ladies and Gentlemen We Are Floating in Space,1997,,1.56,False,,,,,,pendiente
+1318e659c2,319,37,Hip-hop,Hip-hop,Anglosajón,Raekwon,,Only Built 4 Cuban Linx...,1995,,1.5593,False,,,,,,pendiente
+2e9ded810d,320,17,Pop global,Pop,Anglosajón,The xx,,xx,2009,,1.5592,False,,,,,,pendiente
+e769bebf09,321,157,Rock,Rock,Anglosajón,Franz Ferdinand,,Franz Ferdinand,2004,,1.559,False,,,,,,pendiente
+c31fb0774c,322,38,Hip-hop,Hip-hop,Anglosajón,M.I.A.,,Kala,2007,,1.5588,False,,,,,,pendiente
+979f968ed3,323,158,Rock,Rock,Anglosajón,The Flaming Lips,,Yoshimi Battles the Pink Robots,2002,,1.5583,False,,,,,,pendiente
+7370c18913,324,8,Europa no anglosajona,Electrónica,Europa no anglosajona,Kraftwerk,,Die Mensch·Maschine,1978,,1.5582,False,,,,,,pendiente
+e723705791,325,9,Europa no anglosajona,Electrónica,Europa no anglosajona,Daft Punk,,Random Access Memories,2013,,1.558,False,,,,,,pendiente
+bac6b84ae6,326,159,Rock,Rock,Anglosajón,Robert Wyatt,,Rock Bottom,1974,,1.5578,False,,,,,,pendiente
+9c0aa2f84c,327,160,Rock,Rock,Anglosajón,Tori Amos,,Little Earthquakes,1992,,1.5578,False,,,,,,pendiente
+c577b3fc1a,328,161,Rock,Rock,Anglosajón,Lou Reed,,Berlin,1973,,1.5577,False,,,,,,pendiente
+e38e462a35,329,18,Pop global,Pop,Anglosajón,Beach House,,Teen Dream,2010,,1.5575,False,,,,,,pendiente
+390b9e5bac,330,26,Metal/punk,Metal,Anglosajón,Iron Maiden,,Iron Maiden,1980,,1.5567,False,,,,,,pendiente
+2a0c2bff69,331,10,Europa no anglosajona,Rock,Europa no anglosajona,Can,,Tago Mago,1971,,1.5567,False,,,,,,pendiente
+1b58be63ba,332,162,Rock,Rock,Anglosajón,The Smashing Pumpkins,,Mellon Collie and the Infinite Sadness,1995,,1.5558,False,,,,,,pendiente
+90319f9bc6,333,19,Pop global,Pop,Anglosajón,The Human League,,Dare!,1981,,1.5552,False,,,,,,pendiente
+69d867e7a0,334,163,Rock,Rock,Anglosajón,The Verve,,Urban Hymns,1997,,1.5543,False,,,,,,pendiente
+22d0f1a22d,335,16,Blues/folk/country,Folk,Anglosajón,Nick Drake,,Bryter Layter,1971,,1.5542,False,,,,,,pendiente
+9837afbe75,336,164,Rock,Rock,Anglosajón,Roxy Music,,Roxy Music,1972,,1.554,False,,,,,,pendiente
+3e952eaee7,337,165,Rock,Rock,Anglosajón,Talking Heads,,Fear of Music,1979,,1.553,False,,,,,,pendiente
+80964f0d45,338,166,Rock,Rock,Anglosajón,The Mothers of Invention,,We're Only in It for the Money,1968,,1.5512,False,,,,,,pendiente
+fc73525c97,339,167,Rock,Rock,Anglosajón,The Byrds,,Younger Than Yesterday,1967,,1.5498,False,,,,,,pendiente
+745f1f52f8,340,168,Rock,Rock,Anglosajón,Slint,,Spiderland,1991,,1.5488,False,,,,,,pendiente
+cdb7609836,341,39,Hip-hop,Hip-hop,Anglosajón,Beastie Boys,,Ill Communication,1994,,1.5487,False,,,,,,pendiente
+74d6d23b61,342,169,Rock,Rock,Anglosajón,Elvis Costello & The Attractions,,Imperial Bedroom,1982,,1.548,False,,,,,,pendiente
+4823542ede,343,11,Europa no anglosajona,Pop,Europa no anglosajona,Serge Gainsbourg,,Histoire de Melody Nelson,1971,,1.5467,False,,,,,,pendiente
+f3766cde80,344,20,Pop global,Pop,Anglosajón,Prefab Sprout,,Steve McQueen,1985,,1.5465,False,,,,,,pendiente
+93dd208c4d,345,170,Rock,Rock,Anglosajón,Devo,,Q: Are We Not Men? A: We Are Devo!,1978,,1.5458,False,,,,,,pendiente
+4a89e5db20,346,18,Jazz,Jazz,Anglosajón,Charles Mingus,,The Black Saint and the Sinner Lady,1963,,1.5435,False,,,,,,pendiente
+df852bcf3f,347,27,Metal/punk,Punk,Anglosajón,The Jam,,All Mod Cons,1978,,1.5433,False,,,,,,pendiente
+7f830535e8,348,171,Rock,Rock,Anglosajón,Beck,,Sea Change,2002,,1.5413,False,,,,,,pendiente
+6888aff2b2,349,2,Clásica,Clásica,Anglosajón,,Bach,Bach: Goldberg Variations,1955,,1.54,False,Obra para teclado,instrumental,Aria / Variación 25 / Variación 30 (Quodlibet),,,pendiente
+ba3917a5cd,350,172,Rock,Rock,Anglosajón,Mercury Rev,,Deserter's Songs,1998,,1.5397,False,,,,,,pendiente
+ebc941d613,351,173,Rock,Rock,Anglosajón,Pink Floyd,,Wish You Were Here,1975,,1.5388,False,,,,,,pendiente
+27389b9fa9,352,40,Hip-hop,Electrónica,Anglosajón,The Avalanches,,Since I Left You,2000,,1.5378,False,,,,,,pendiente
+9db7008961,353,28,Metal/punk,Punk,Anglosajón,Iggy Pop,,Lust for Life,1977,,1.5377,False,,,,,,pendiente
+1956c415da,354,174,Rock,Rock,Anglosajón,Happy Mondays,,Pills 'n' Thrills and Bellyaches,1990,,1.5373,False,,,,,,pendiente
+d91c811538,355,175,Rock,Rock,Anglosajón,The Breeders,,Last Splash,1993,,1.5365,False,,,,,,pendiente
+3988405feb,356,5,Caribe,Reggae,Caribe,Toots & The Maytals,,Funky Kingston,1973,,1.536,False,,,,,,pendiente
+137e85871c,357,19,Jazz,Jazz,Anglosajón,Duke Ellington,,Ellington at Newport,1956,,1.5348,False,,,,,,pendiente
+36d4013b73,358,21,Pop global,Pop,Anglosajón,ABC,,The Lexicon of Love,1982,,1.5337,False,,,,,,pendiente
+8a33ef7d18,359,41,Hip-hop,Hip-hop,Anglosajón,Kanye West,,Yeezus,2013,,1.533,False,,,,,,pendiente
+5c33c52ac7,360,29,Metal/punk,Punk,Anglosajón,Green Day,,American Idiot,2004,,1.5322,False,,,,,,pendiente
+76b9c0fb7f,361,176,Rock,Rock,Anglosajón,The National,,High Violet,2010,,1.5317,False,,,,,,pendiente
+9d55c2ca51,362,177,Rock,Rock,Anglosajón,Dexys Midnight Runners,,Searching for the Young Soul Rebels,1980,,1.5302,False,,,,,,pendiente
+3633728e1e,363,30,Metal/punk,Punk,Anglosajón,Dead Kennedys,,Fresh Fruit for Rotting Vegetables,1980,,1.53,False,,,,,,pendiente
+347de4575b,364,178,Rock,Rock,Anglosajón,TV on the Radio,,Dear Science,2008,,1.5285,False,,,,,,pendiente
+f38ab0162b,365,179,Rock,Rock,Anglosajón,New Order,,Technique,1989,,1.5277,False,,,,,,pendiente
+5cd4001d1b,366,42,Hip-hop,Hip-hop,Anglosajón,Ice Cube,,AmeriKKKa's Most Wanted,1990,,1.5267,False,,,,,,pendiente
+cc1ae1253d,367,12,Europa no anglosajona,Electrónica,Europa no anglosajona,Björk,,Vespertine,2001,,1.5252,False,,,,,,pendiente
+fe66ad542a,368,180,Rock,Rock,Anglosajón,Fairport Convention,,Liege and Lief,1969,,1.5242,False,,,,,,pendiente
+86b74dfdf3,369,181,Rock,Rock,Anglosajón,Led Zeppelin,,Led Zeppelin III,1970,,1.5217,False,,,,,,pendiente
+ceb781e598,370,182,Rock,Rock,Anglosajón,PJ Harvey,,Dry,1992,,1.5198,False,,,,,,pendiente
+4c087caee1,371,183,Rock,Rock,Anglosajón,Echo and the Bunnymen,,Ocean Rain,1984,,1.5185,False,,,,,,pendiente
+5646da3587,372,31,Metal/punk,Punk,Anglosajón,Minutemen,,Double Nickels on the Dime,1984,,1.5173,False,,,,,,pendiente
+b5a7eea971,373,12,Electrónica,Rock,Anglosajón,The Prodigy,,The Fat of the Land,1997,,1.5168,False,,,,,,pendiente
+5338387d2f,374,184,Rock,Rock,Anglosajón,Arcade Fire,,Neon Bible,2007,,1.5162,False,,,,,,pendiente
+e0235c339f,375,17,Blues/folk/country,Folk,Anglosajón,Scott Walker,,Scott 4,1969,,1.5153,False,,,,,,pendiente
+33cf6b6ff2,376,32,Metal/punk,Punk,Anglosajón,Ian Dury,,New Boots and Panties!!,1977,,1.5133,False,,,,,,pendiente
+d348613466,377,185,Rock,Rock,Anglosajón,Suede,,Suede,1993,,1.5115,False,,,,,,pendiente
+831d38b1d7,378,186,Rock,Rock,Anglosajón,MGMT,,Oracular Spectacular,2007,,1.5108,False,,,,,,pendiente
+eaba155ab2,379,187,Rock,Rock,Anglosajón,Nick Cave & The Bad Seeds,,The Boatman's Call,1997,,1.5095,False,,,,,,pendiente
+041c1d193c,380,188,Rock,Rock,Anglosajón,New Order,,Low-Life,1985,,1.5087,False,,,,,,pendiente
+433b036f67,381,33,Metal/punk,Punk,Anglosajón,The Fall,,This Nation's Saving Grace,1985,,1.5083,False,,,,,,pendiente
+85c1ef0f48,382,6,Latinoamérica,Rock,Latinoamérica,Pescado Rabioso,,Artaud,1973,Argentina,1.508,False,,,,,,pendiente
+4453ed7ffa,383,22,Pop global,Pop,Anglosajón,Pet Shop Boys,,Behaviour,1990,,1.5075,False,,,,,,pendiente
+2c47e45b63,384,189,Rock,Rock,Anglosajón,My Bloody Valentine,,Isn't Anything,1988,,1.5048,False,,,,,,pendiente
+bc97d3f37d,385,34,Metal/punk,Metal,Anglosajón,Megadeth,,Peace Sells... But Who's Buying?,1986,,1.4983,False,,,,,,pendiente
+6f681a32ea,386,23,Pop global,Pop,Anglosajón,Randy Newman,,Sail Away,1972,,1.497,False,,,,,,pendiente
+2022ab5f3a,387,43,Hip-hop,Hip-hop,Anglosajón,M.I.A.,,Arular,2005,,1.4962,False,,,,,,pendiente
+be731ec113,388,13,Electrónica,Hip-hop,Anglosajón,The Streets,,A Grand Don't Come for Free,2004,,1.4897,False,,,,,,pendiente
+f64ccf3a8f,389,44,Hip-hop,R&B,Anglosajón,Erykah Badu,,Mama's Gun,2000,,1.489,False,,,,,,pendiente
+b1c5ba8a31,390,13,Europa no anglosajona,Flamenco,Europa no anglosajona,Rosalía,,El mal querer,2018,,1.4837,False,,,,,,pendiente
+de9d15ed58,391,14,Electrónica,Rock,Anglosajón,Prince,,Dirty Mind,1980,,1.4803,False,,,,,,pendiente
+66855bb7db,392,3,Clásica,Clásica,Anglosajón,,Wagner,Wagner: Tristan und Isolde,1952,,1.48,False,Drama musical,alemán,Preludio / Acto II: dúo de amor / Liebestod,,,pendiente
+c05dd88eb0,393,35,Metal/punk,Metal,Anglosajón,Van Halen,,Van Halen,1978,,1.4765,False,,,,,,pendiente
+77ad9fd5b5,394,4,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphony No. 3,2018,,1.4729,False,Sinfonía,alemán (movimientos IV y V),I. Kräftig. Entschieden / IV. O Mensch! Gib Acht! / VI. Langsam. Ruhevoll. Empfunden,,,pendiente
+00a0cbdb6d,395,45,Hip-hop,R&B,Anglosajón,D'Angelo,,Voodoo,2000,,1.4717,False,,,,,,pendiente
+2960a0a49a,396,25,Soul/R&B,Funk,Anglosajón,James Brown,,'Live' at the Apollo,1963,,1.4648,False,,,,,,pendiente
+0bb64eb7fa,397,14,Europa no anglosajona,Pop,Europa no anglosajona,ABBA,,Arrival,1976,,1.4582,False,,,,,,pendiente
+5c4fb35b6c,398,18,Blues/folk/country,Country,Anglosajón,Miranda Lambert,,The Weight of These Wings,2016,,1.4489,False,,,,,,pendiente
+bd22e0b87d,399,46,Hip-hop,Hip-hop,Anglosajón,OutKast,,Aquemini,1998,,1.443,False,,,,,,pendiente
+fed9b041dd,400,47,Hip-hop,Hip-hop,Anglosajón,A Tribe Called Quest,,People's Instinctive Travels and the Paths of Rhythm,1990,,1.4407,False,,,,,,pendiente
+22ea7b09af,401,48,Hip-hop,Hip-hop,Anglosajón,LL Cool J,,Mama Said Knock You Out,1990,,1.4407,False,,,,,,pendiente
+673c0a0d15,402,49,Hip-hop,Hip-hop,Anglosajón,Snoop Doggy Dogg,,Doggystyle,1993,,1.4347,False,,,,,,pendiente
+9897c861a4,403,19,Blues/folk/country,Country,Anglosajón,The Chicks,,Fly,1999,,1.422,False,,,,,,pendiente
+8bc80c71bf,404,50,Hip-hop,Hip-hop,Anglosajón,The Streets,,Original Pirate Material,2002,,1.412,False,,,,,,pendiente
+7ac94b5093,405,20,Jazz,Soul,Anglosajón,Isaac Hayes,,Shaft,1971,,1.4119,False,,,,,,pendiente
+1c89e5918f,406,7,Latinoamérica,Rock,Latinoamérica,Soda Stereo,,Canción animal,1990,Argentina,1.396,False,,,,,,pendiente
+0601571fa2,407,36,Metal/punk,Metal,Anglosajón,Anthrax,,Among the Living,1987,,1.395,False,,,,,,pendiente
+89849b56c7,408,15,Europa no anglosajona,Rock,Europa no anglosajona,Neu!,,Neu! 75,1975,,1.3945,False,,,,,,pendiente
+de9bce4b82,409,37,Metal/punk,Metal,Anglosajón,Megadeth,,Rust in Peace,1990,,1.3897,False,,,,,,pendiente
+abf60a7ad4,410,15,Electrónica,Electrónica,Anglosajón,Massive Attack,,Mezzanine,1998,,1.3855,False,,,,,,pendiente
+8a55ff1020,411,24,Pop global,Pop,Anglosajón,Madonna,,Like a Prayer,1989,,1.3848,False,,,,,,pendiente
+1b9b04294b,412,5,Clásica,Clásica,Anglosajón,,Bach,Bach: Cello Suites,1936,,1.38,False,Música para instrumento solo,instrumental,Suite n.º 1: Preludio / Suite n.º 5: Sarabanda / Suite n.º 6: Gavotas,,,pendiente
+c3db148d33,413,6,Caribe,Reggae,Caribe,Jimmy Cliff,,The Harder They Come,1972,,1.3797,False,,,,,,pendiente
+56bf20bb4a,414,6,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Late String Quartets,1930,,1.36,False,Música de cámara,instrumental,Op. 130: Cavatina / Op. 132: Heiliger Dankgesang / Op. 133: Grosse Fuge,,,pendiente
+c13db8941a,415,8,Latinoamérica,MPB,Latinoamérica,Caetano Veloso,,Caetano Veloso,1968,Brasil,1.3585,False,,,,,,pendiente
+cf9e44d1d4,416,26,Soul/R&B,R&B,Anglosajón,Erykah Badu,,Baduizm,1997,,1.3443,False,,,,,,pendiente
+61076dad75,417,21,Jazz,Soul,Anglosajón,Nina Simone,,Wild Is the Wind,1966,,1.3402,False,,,,,,pendiente
+0fd5a49675,418,9,Latinoamérica,Rock,Latinoamérica,Moris,,Treinta minutos de vida,1970,Argentina,1.34,False,,,,,,pendiente
+9a3271928e,419,7,Caribe,Reggae,Caribe,Peter Tosh,,Legalize It,1976,,1.338,False,,,,,,pendiente
+8439793164,420,27,Soul/R&B,Funk,Anglosajón,Parliament,,Mothership Connection,1975,,1.3292,False,,,,,,pendiente
+f70c176e41,421,38,Metal/punk,Metal,Anglosajón,Def Leppard,,Pyromania,1983,,1.327,False,,,,,,pendiente
+abc472ffb5,422,51,Hip-hop,Hip-hop,Anglosajón,Drake,,Take Care,2011,,1.3178,False,,,,,,pendiente
+990d48cbcd,423,28,Soul/R&B,Disco,Anglosajón,Sister Sledge,,We Are Family,1979,,1.3078,False,,,,,,pendiente
+24899e383c,424,52,Hip-hop,Hip-hop,Anglosajón,Kanye West,,Late Registration,2005,,1.3063,False,,,,,,pendiente
+e3c2af440d,425,53,Hip-hop,Hip-hop,Anglosajón,Ice-T,,O.G. Original Gangster,1991,,1.3062,False,,,,,,pendiente
+0ad776df4e,426,22,Jazz,Jazz,Anglosajón,Sonny Rollins,,Saxophone Colossus,1957,,1.3043,False,,,,,,pendiente
+e9fe66f0be,427,7,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Piano Sonatas,1932,,1.3,False,Sonata para piano,instrumental,"Sonata n.º 14 «Claro de luna» / Sonata n.º 23 «Appassionata» / Sonata n.º 32, op. 111",,,pendiente
+0f0be0ac88,428,23,Jazz,Soul,Anglosajón,Stevie Wonder,,Music of My Mind,1972,,1.2957,False,,,,,,pendiente
+859d863459,429,24,Jazz,Jazz,Anglosajón,Count Basie,,The Atomic Mr. Basie,1958,,1.2903,False,,,,,,pendiente
+0b11637a2e,430,29,Soul/R&B,R&B,Anglosajón,Janet Jackson,,Rhythm Nation 1814,1989,,1.2812,False,,,,,,pendiente
+d1e674241e,431,39,Metal/punk,Metal,Anglosajón,Sepultura,,Chaos A.D.,1993,Brasil,1.279,False,,,,,,pendiente
+d9df8998eb,432,30,Soul/R&B,Soul,Anglosajón,Curtis Mayfield,,There's No Place Like America Today,1975,,1.2738,False,,,,,,pendiente
+df2be2b804,433,8,Caribe,Reggae,Caribe,Augustus Pablo,,King Tubbys Meets Rockers Uptown,1977,,1.2725,False,,,,,,pendiente
+a7dddd72a8,434,54,Hip-hop,Hip-hop,Anglosajón,50 Cent,,Get Rich or Die Tryin',2003,,1.2707,False,,,,,,pendiente
+5937f73d16,435,31,Soul/R&B,R&B,Anglosajón,Janet Jackson,,Control,1986,,1.2695,False,,,,,,pendiente
+1c564e9f6f,436,32,Soul/R&B,Funk,Anglosajón,Dr. John,,Gris-Gris,1968,,1.258,False,,,,,,pendiente
+df4a3f3aab,437,55,Hip-hop,Funk,Anglosajón,Thundercat,,Drunk,2017,,1.2566,False,,,,,,pendiente
+2c11b78a72,438,16,Electrónica,Electrónica,Anglosajón,Arthur Russell,,World of Echo,1986,,1.256,False,,,,,,pendiente
+6d54e3c37b,439,25,Jazz,Jazz,Anglosajón,Eric Dolphy,,Out to Lunch!,1964,,1.255,False,,,,,,pendiente
+3afcde9c91,440,25,Pop global,Pop,Anglosajón,Billie Eilish,,"When We All Fall Asleep, Where Do We Go?",2019,,1.2396,False,,,,,,pendiente
+465490b1e0,441,56,Hip-hop,Hip-hop,Anglosajón,Run-D.M.C.,,Run-D.M.C.,1984,,1.2343,False,,,,,,pendiente
+628f8855bc,442,17,Electrónica,R&B,Anglosajón,Kelela,,Take Me Apart,2017,,1.23,False,,,,,,pendiente
+ec79f3aaad,443,9,Caribe,Reggae,Caribe,The Congos,,Heart of the Congos,1977,,1.223,False,,,,,,pendiente
+bca26a3f51,444,33,Soul/R&B,Soul,Anglosajón,Marvin Gaye,,Let's Get It On,1973,,1.2223,False,,,,,,pendiente
+ac88b14862,445,26,Pop global,Pop,Anglosajón,Taylor Swift,,1989,2014,,1.2067,False,,,,,,pendiente
+d818346ba7,446,26,Jazz,Jazz,Anglosajón,Albert Ayler,,Spiritual Unity,1965,,1.2053,False,,,,,,pendiente
+3dbde2fb35,447,40,Metal/punk,Metal,Anglosajón,Black Sabbath,,Vol. 4,1972,,1.196,False,,,,,,pendiente
+91c1223348,448,34,Soul/R&B,R&B,Anglosajón,Destiny's Child,,The Writing's on the Wall,1999,,1.1942,False,,,,,,pendiente
+b31e6d00a4,449,16,Europa no anglosajona,Rock,Europa no anglosajona,Can,,Ege Bamyasi,1972,,1.1868,False,,,,,,pendiente
+36f4026112,450,1,África,Músicas del mundo,África,Youssou N'Dour,,Immigrés,1984,Senegal,1.1835,False,,,,,,pendiente
+1b0cc617b1,451,57,Hip-hop,R&B,Anglosajón,Mary J. Blige,,My Life,1994,,1.1817,False,,,,,,pendiente
+7e3940db01,452,41,Metal/punk,Metal,Anglosajón,Motörhead,,Ace of Spades,1980,,1.1725,False,,,,,,pendiente
+fc20d8163f,453,27,Jazz,Jazz,Anglosajón,Ornette Coleman,,Free Jazz,1961,,1.1683,False,,,,,,pendiente
+5f9c6f3611,454,28,Jazz,Jazz,Anglosajón,The Mahavishnu Orchestra,,The Inner Mounting Flame,1971,,1.167,False,,,,,,pendiente
+4a7c0cbb7c,455,8,Clásica,Clásica,Anglosajón,,Bach,Bach: keyboard works (Johann Sebastian Bach),2018,,1.1646,False,Obra para teclado (selección),instrumental,"Preludio en mi menor, BWV 855a (arr. Siloti) / Siciliano de la Sonata BWV 1031 (arr. Kempff) / Ich ruf zu dir, Herr Jesu Christ, BWV 639 (arr. Busoni)",,,pendiente
+a78580cbd2,456,17,Europa no anglosajona,Pop,Europa no anglosajona,Robyn,,Body Talk,2010,,1.1608,False,,,,,,pendiente
+60dd418453,457,29,Jazz,Soul,Anglosajón,Anita Baker,,Rapture,1986,,1.1548,False,,,,,,pendiente
+97e3f2f590,458,58,Hip-hop,Hip-hop,Anglosajón,Skepta,,Konnichiwa,2016,,1.1531,False,,,,,,pendiente
+9c98e35b63,459,42,Metal/punk,Metal,Anglosajón,Ozzy Osbourne,,Blizzard of Ozz,1980,,1.1495,False,,,,,,pendiente
+690f4bba78,460,43,Metal/punk,Metal,Anglosajón,Metallica,,Ride the Lightning,1984,,1.1422,False,,,,,,pendiente
+5a959b249d,461,44,Metal/punk,Metal,Anglosajón,Metallica,,...And Justice for All,1988,,1.14,False,,,,,,pendiente
+9361fd8717,462,35,Soul/R&B,Soul,Anglosajón,Aretha Franklin,,Amazing Grace,1972,,1.1343,False,,,,,,pendiente
+607427e44d,463,10,Latinoamérica,Rock,Latinoamérica,Gustavo Cerati,,Bocanada,1999,Argentina,1.134,False,,,,,,pendiente
+7f4a300c60,464,59,Hip-hop,Hip-hop,Anglosajón,The Notorious B.I.G.,,Life After Death,1997,,1.1202,False,,,,,,pendiente
+8db79d6ca4,465,18,Electrónica,Electrónica,Anglosajón,The Orb,,The Orb's Adventures Beyond the Ultraworld,1991,,1.1153,False,,,,,,pendiente
+f68d5b1756,466,18,Europa no anglosajona,Rock,Europa no anglosajona,Einstürzende Neubauten,,Kollaps,1981,Alemania,1.1152,False,,,,,,pendiente
+2066eb69e5,467,36,Soul/R&B,R&B,Anglosajón,Sade,,Diamond Life,1984,,1.102,False,,,,,,pendiente
+4aba9b15e7,468,9,Clásica,Clásica,Anglosajón,,R. Strauss,R. Strauss: Der Rosenkavalier,1956,,1.1,False,Ópera,alemán,Acto I: monólogo de la Mariscala / Acto II: presentación de la rosa / Acto III: trío final,,,pendiente
+9d3f0f6d79,469,60,Hip-hop,Hip-hop,Anglosajón,A Tribe Called Quest,,Midnight Marauders,1993,,1.0967,False,,,,,,pendiente
+7dd103edfd,470,11,Latinoamérica,Bossa nova,Latinoamérica,João Gilberto,,Chega de Saudade,1959,Brasil,1.0908,False,,,,,,pendiente
+de499d8121,471,12,Latinoamérica,Rock,Latinoamérica,Los Fabulosos Cadillacs,,Fabulosos Calavera,1997,Argentina,1.086,False,,,,,,pendiente
+664e9c73cd,472,19,Europa no anglosajona,Rock,Europa no anglosajona,Manu Chao,,Clandestino,1998,,1.0832,False,,,,,,pendiente
+44e9fa96f0,473,30,Jazz,Jazz,Anglosajón,Herbie Hancock,,Maiden Voyage,1966,,1.081,False,,,,,,pendiente
+835a3866ac,474,45,Metal/punk,Metal,Anglosajón,System of a Down,,Toxicity,2001,,1.08,False,,,,,,pendiente
+e3fc602d24,475,20,Blues/folk/country,Blues,Anglosajón,Bo Diddley,,Bo Diddley,1958,,1.0748,False,,,,,,pendiente
+071088cb66,476,31,Jazz,Jazz,Anglosajón,Wes Montgomery,,The Incredible Jazz Guitar of Wes Montgomery,1960,,1.0733,False,,,,,,pendiente
+42c31d328f,477,19,Electrónica,Electrónica,Anglosajón,Parliament,,Funkentelechy vs. the Placebo Syndrome,1977,,1.0725,False,,,,,,pendiente
+ee4dfc164b,478,10,Caribe,Reggae,Caribe,Upsetters,,Blackboard Jungle Dub,1973,,1.0707,False,,,,,,pendiente
+0b544d4003,479,32,Jazz,Jazz,Anglosajón,Art Blakey & The Jazz Messengers,,Moanin',1959,,1.0613,False,,,,,,pendiente
+67a4a6d917,480,13,Latinoamérica,Rock,Latinoamérica,Babasónicos,,Jessico,2001,Argentina,1.054,False,,,,,,pendiente
+44f24e23f3,481,37,Soul/R&B,Soul,Anglosajón,Etta James,,At Last!,1960,,1.0533,False,,,,,,pendiente
+1348fc0588,482,61,Hip-hop,Hip-hop,Anglosajón,Lil Wayne,,Tha Carter III,2008,,1.045,False,,,,,,pendiente
+3cc4f0c603,483,10,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Die Zauberflöte,1964,,1.04,False,Singspiel,alemán,Obertura / Der Hölle Rache (Reina de la Noche) / Dúo Papageno–Papagena,,,pendiente
+54cdf5a5dc,484,11,Caribe,Reggae,Caribe,Bob Marley & The Wailers,,Live!,1975,,1.036,False,,,,,,pendiente
+cfee4978f6,485,21,Blues/folk/country,Blues,Anglosajón,Howlin' Wolf,,Moanin' in the Moonlight,1959,,1.0352,False,,,,,,pendiente
+1584ba2b84,486,20,Electrónica,Rock,Anglosajón,Grimes,,Visions,2012,,1.0295,False,,,,,,pendiente
+7cd88c1047,487,20,Europa no anglosajona,Electrónica,Europa no anglosajona,Kraftwerk,,Computerwelt,1981,,1.028,False,,,,,,pendiente
+f0c30c9a25,488,14,Latinoamérica,Samba,Latinoamérica,Jorge Ben,,África Brasil,1976,Brasil,1.0187,False,,,,,,pendiente
+9ccb6ef702,489,21,Electrónica,Electrónica,Anglosajón,LFO,,Frequencies,1991,,1.0168,False,,,,,,pendiente
+dcbf6f66c0,490,62,Hip-hop,Hip-hop,Anglosajón,Beastie Boys,,Check Your Head,1992,,1.0142,False,,,,,,pendiente
+57dcf58bd5,491,27,Pop global,Pop,Anglosajón,Kate Bush,,The Kick Inside,1978,,1.0102,False,,,,,,pendiente
+26034a0aa5,492,46,Metal/punk,Punk,Anglosajón,Metallica,,Kill 'Em All,1983,,1.0093,False,,,,,,pendiente
+eeb70892dd,493,15,Latinoamérica,MPB,Latinoamérica,Chico Buarque,,Construção,1971,Brasil,1.0087,False,,,,,,pendiente
+e59c930180,494,16,Latinoamérica,Samba,Latinoamérica,Jorge Ben,,Samba Esquema Novo,1963,Brasil,1.0038,False,,,,,,pendiente
+79ce11a99e,495,38,Soul/R&B,Funk,Anglosajón,The Isley Brothers,,3+3,1973,,1.0033,False,,,,,,pendiente
+22163a1414,496,33,Jazz,Jazz,Anglosajón,Ella Fitzgerald,,Ella Fitzgerald Sings the Cole Porter Songbook,1956,,1.003,False,,,,,,pendiente
+6ffe2b5407,497,34,Jazz,Jazz,Anglosajón,Miles Davis,,Sketches of Spain,1960,,1.001,False,,,,,,pendiente
+49010b9883,498,47,Metal/punk,Punk,Anglosajón,The Stooges,,Raw Power,1973,,1.0,False,,,,,,pendiente
+4eeebaf1e7,499,39,Soul/R&B,Soul,Anglosajón,James Brown,,The James Brown Show (Live At The Apollo),1963,,1.0,False,,,,,,pendiente
+29c8ba049e,500,48,Metal/punk,Punk,Anglosajón,The Stranglers,,Stranglers IV (Rattus Norvegicus),1977,,1.0,False,,,,,,pendiente
+3fe2e995ff,501,63,Hip-hop,Hip-hop,Anglosajón,Malcolm McLaren,,Duck Rock,1983,,1.0,False,,,,,,pendiente
+fbbc1cef53,502,64,Hip-hop,Hip-hop,Anglosajón,Neneh Cherry,,Raw Like Sushi,1989,,1.0,False,,,,,,pendiente
+7293248839,503,65,Hip-hop,Hip-hop,Anglosajón,De La Soul,,De La Soul Is Dead,1991,,0.9947,False,,,,,,pendiente
+23272bd768,504,1,Asia del Sur,Músicas del mundo,Asia del Sur,"Shivkumar Sharma, Brijbhushan Kabra & Hariprasad Chaurasia",,Call of the Valley,1968,India,0.9935,False,,,,,,pendiente
+8494b2389c,505,21,Europa no anglosajona,Rock,Europa no anglosajona,Björk,,Post,1995,,0.9913,False,,,,,,pendiente
+c3ec48ecbd,506,35,Jazz,Jazz,Anglosajón,Cannonball Adderley,,Somethin' Else,1958,,0.9878,False,,,,,,pendiente
+0d3db96b76,507,40,Soul/R&B,Soul,Anglosajón,Marvin Gaye,,"Here, My Dear",1978,,0.9848,False,,,,,,pendiente
+2bf4e9520f,508,22,Europa no anglosajona,Electrónica,Europa no anglosajona,Fever Ray,,Fever Ray,2009,,0.9815,False,,,,,,pendiente
+bd0c2f45bd,509,11,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Symphonies 5 & 7,1975,,0.98,False,Sinfonía,instrumental,Quinta: I. Allegro con brio / Séptima: II. Allegretto / Séptima: IV. Allegro con brio,,,pendiente
+9c8668744d,510,36,Jazz,Jazz,Anglosajón,The Modern Jazz Quartet,,Fontessa,1956,,0.9778,False,,,,,,pendiente
+66400d0edc,511,66,Hip-hop,Hip-hop,Anglosajón,Public Enemy,,Yo! Bum Rush the Show,1987,,0.976,False,,,,,,pendiente
+bf69f71bc5,512,41,Soul/R&B,Soul,Anglosajón,"Earth, Wind & Fire",,That's the Way of the World,1975,,0.973,False,,,,,,pendiente
+8b7355c2a1,513,22,Electrónica,Reggae,Anglosajón,Grace Jones,,Nightclubbing,1981,,0.9687,False,,,,,,pendiente
+39c57953c6,514,67,Hip-hop,Hip-hop,Anglosajón,Beck,,Midnite Vultures,1999,,0.9623,False,,,,,,pendiente
+f72f7dabb5,515,23,Europa no anglosajona,Rock,Europa no anglosajona,Sigur Rós,,Agætis byrjun,1999,,0.9617,False,,,,,,pendiente
+a8e8abf585,516,42,Soul/R&B,Soul,Anglosajón,Curtis Mayfield,,Curtis,1970,,0.9608,False,,,,,,pendiente
+ce34cd780a,517,12,Clásica,Clásica,Anglosajón,,Britten,Britten: War Requiem,1962,,0.96,False,"Réquiem, música coral",latín / inglés,Requiem aeternam / Dies irae / Let us sleep now,,,pendiente
+4bbf96b2e6,518,68,Hip-hop,Hip-hop,Anglosajón,Missy Elliott,,Miss E... So Addictive,2001,,0.9575,False,,,,,,pendiente
+257623f208,519,28,Pop global,Pop,Anglosajón,Hot Chip,,The Warning,2006,,0.957,False,,,,,,pendiente
+c45376c10b,520,17,Latinoamérica,MPB,Latinoamérica,Caetano Veloso,,Transa,1972,Brasil,0.9525,False,,,,,,pendiente
+a9017f353c,521,49,Metal/punk,Metal,Anglosajón,Korn,,Korn,1994,,0.9513,False,,,,,,pendiente
+32d4589088,522,50,Metal/punk,Metal,Anglosajón,Dio,,Holy Diver,1983,,0.9513,False,,,,,,pendiente
+a5ffb2b753,523,51,Metal/punk,Punk,Anglosajón,Pere Ubu,,The Modern Dance,1978,,0.9475,False,,,,,,pendiente
+ae76cb6931,524,52,Metal/punk,Punk,Anglosajón,The Pogues,,"Rum, Sodomy & the Lash",1985,,0.9473,False,,,,,,pendiente
+ae2d16cbfb,525,23,Electrónica,Rock,Anglosajón,FKA twigs,,LP1,2014,,0.9457,False,,,,,,pendiente
+080c86d70f,526,24,Europa no anglosajona,Rock,Europa no anglosajona,Kraftwerk,,Autobahn,1974,,0.9455,False,,,,,,pendiente
+f24a583273,527,22,Blues/folk/country,Folk,Anglosajón,Joanna Newsom,,Ys,2006,,0.9453,False,,,,,,pendiente
+6f8ddcd2ae,528,24,Electrónica,Electrónica,Anglosajón,Moby,,Play,1999,,0.9435,False,,,,,,pendiente
+483da7488e,529,25,Electrónica,Electrónica,Anglosajón,Brian Eno - David Byrne,,My Life in the Bush of Ghosts,1981,,0.9425,False,,,,,,pendiente
+6c8c446c48,530,18,Latinoamérica,Samba,Latinoamérica,Jorge Ben,,A Tábua de Esmeralda,1974,Brasil,0.9418,False,,,,,,pendiente
+aa7168fafb,531,19,Latinoamérica,Rock,Latinoamérica,Rita Lee & Tutti Frutti,,Fruto proibido,1975,Brasil,0.94,False,,,,,,pendiente
+ffea9807ae,532,20,Latinoamérica,Rock,Latinoamérica,Raul Seixas,,"Krig-ha, Bandolo!",1973,Brasil,0.94,False,,,,,,pendiente
+a7d23dc404,533,29,Pop global,Pop,Anglosajón,Harry Nilsson,,Nilsson Schmilsson,1971,,0.94,False,,,,,,pendiente
+fb51ae688c,534,37,Jazz,Jazz,Anglosajón,Miles Davis,,In a Silent Way,1969,,0.9385,False,,,,,,pendiente
+cd5f20a475,535,12,Caribe,Reggae,Caribe,Culture,,Two Sevens Clash,1977,,0.937,False,,,,,,pendiente
+6868da250e,536,21,Latinoamérica,Salsa,Latinoamérica,Buena Vista Social Club,,Buena Vista Social Club,1997,,0.9318,False,,,,,,pendiente
+a3cdd34f3a,537,69,Hip-hop,Hip-hop,Anglosajón,The Pharcyde,,Bizarre Ride II the Pharcyde,1992,,0.928,False,,,,,,pendiente
+ef63b0d463,538,23,Blues/folk/country,Blues,Anglosajón,John Mayall,,Blues Breakers with Eric Clapton,1966,,0.9248,False,,,,,,pendiente
+4b352bf1dd,539,26,Electrónica,Electrónica,Anglosajón,Fuck Buttons,,Tarot Sport,2009,,0.9237,False,,,,,,pendiente
+3139792e4d,540,27,Electrónica,Reggae,Anglosajón,Leftfield,,Leftism,1995,,0.923,False,,,,,,pendiente
+0bc90573fc,541,22,Latinoamérica,Samba,Latinoamérica,Novos Baianos,,Acabou Chorare,1972,Brasil,0.9213,False,,,,,,pendiente
+fac82d9238,542,28,Electrónica,Rock,Anglosajón,Fatboy Slim,,"You've Come a Long Way, Baby",1998,,0.921,False,,,,,,pendiente
+3e98f20e28,543,38,Jazz,Jazz,Anglosajón,Ahmad Jamal,,At the Pershing: But Not for Me,1958,,0.9202,False,,,,,,pendiente
+95b68fa9d0,544,13,Clásica,Clásica,Anglosajón,,Puccini,Puccini: Tosca,1953,,0.92,False,Ópera,italiano,Recondita armonia / Vissi d'arte / E lucevan le stelle,,,pendiente
+be6ae88797,545,24,Blues/folk/country,Blues,Anglosajón,Howlin' Wolf,,Howlin' Wolf,1962,,0.9165,False,,,,,,pendiente
+8df1b6adec,546,70,Hip-hop,Hip-hop,Anglosajón,Danger Mouse,,The Grey Album,2004,,0.9157,False,,,,,,pendiente
+18bcb73c95,547,71,Hip-hop,Rock,Anglosajón,Janelle Monáe,,The ArchAndroid,2010,,0.9118,False,,,,,,pendiente
+2393219e6e,548,29,Electrónica,Electrónica,Anglosajón,Throbbing Gristle,,20 Jazz Funk Greats,1979,,0.9093,False,,,,,,pendiente
+2364731356,549,13,Caribe,Reggae,Caribe,Bob Marley,,Legend: The Best of Bob Marley and The Wailers,1984,,0.906,False,,,,,,pendiente
+23647c74d7,550,30,Pop global,Rock,Anglosajón,Tom Waits,,Bone Machine,1992,,0.9047,False,,,,,,pendiente
+3b0f9dec9d,551,25,Europa no anglosajona,Electrónica,Europa no anglosajona,Björk,,Vulnicura,2015,,0.9037,False,,,,,,pendiente
+03d549a1be,552,23,Latinoamérica,Bossa nova,Latinoamérica,Elis Regina & Antonio Carlos Jobim,,Elis & Tom,1974,Brasil,0.903,False,,,,,,pendiente
+74c959b6a7,553,31,Pop global,Pop,Anglosajón,Randy Newman,,Good Old Boys,1974,,0.9023,False,,,,,,pendiente
+aa7182179d,554,14,Caribe,Reggae,Caribe,Big Youth,,Screaming Target,1972,,0.9013,False,,,,,,pendiente
+5727772834,555,14,Clásica,Clásica,Anglosajón,,Elgar,Elgar: Cello Concerto,1965,,0.9,False,Concierto,instrumental,"I. Adagio – Moderato / III. Adagio / IV. Allegro – Moderato – Allegro, ma non troppo",,,pendiente
+78bd1cf513,556,30,Electrónica,Rock,Anglosajón,The Chemical Brothers,,Exit Planet Dust,1995,,0.8997,False,,,,,,pendiente
+1759778e05,557,32,Pop global,Pop,Anglosajón,Various Artists,,A Christmas Gift for You from Philles Records/Phil Spector,1963,,0.8993,False,,,,,,pendiente
+70c23fbf2f,558,1,Asia del Este,Electrónica,Asia del Este,Yellow Magic Orchestra,,Solid State Survivor,1979,Japón,0.8967,False,,,,,,pendiente
+24060af028,559,25,Blues/folk/country,Country,Anglosajón,Loretta Lynn,,Coal Miner's Daughter,1970,,0.894,False,,,,,,pendiente
+d1c7ee6b73,560,43,Soul/R&B,Funk,Anglosajón,James Brown,,Star Time,1991,,0.894,False,,,,,,pendiente
+f2d6b01fe3,561,26,Europa no anglosajona,Rock,Europa no anglosajona,Stereolab,,Emperor Tomato Ketchup,1996,,0.8933,False,,,,,,pendiente
+cc03f22bb2,562,31,Electrónica,Electrónica,Anglosajón,Goldie,,Timeless,1995,,0.8923,False,,,,,,pendiente
+24ea0f3b0d,563,32,Electrónica,Electrónica,Anglosajón,Soul II Soul,,Club Classics Vol. One,1989,,0.8918,False,,,,,,pendiente
+d40c28c1e8,564,44,Soul/R&B,R&B,Anglosajón,Whitney Houston,,Whitney Houston,1985,,0.891,False,,,,,,pendiente
+985c4a2f67,565,72,Hip-hop,Hip-hop,Anglosajón,Dr. Dre,,2001,1999,,0.8907,False,,,,,,pendiente
+10143bc2ea,566,26,Blues/folk/country,Country,Anglosajón,The Nitty Gritty Dirt Band,,Will the Circle Be Unbroken,1972,,0.8905,False,,,,,,pendiente
+f0f1cf4191,567,2,Bandas sonoras,Bandas sonoras,Anglosajón,Ennio Morricone,,Once Upon a Time in the West,1968,,0.8901,False,,,,,,pendiente
+80b13f3534,568,45,Soul/R&B,Soul,Anglosajón,Marvin Gaye,,Midnight Love,1982,,0.8895,False,,,,,,pendiente
+3e3a345bfb,569,33,Electrónica,Electrónica,Anglosajón,Basement Jaxx,,Remedy,1999,,0.8868,False,,,,,,pendiente
+a0088f96dd,570,46,Soul/R&B,Soul,Anglosajón,Al Green,,Let's Stay Together,1972,,0.8853,False,,,,,,pendiente
+156da8f59b,571,27,Blues/folk/country,Blues,Anglosajón,Muddy Waters,,Muddy Waters at Newport 1960,1960,,0.884,False,,,,,,pendiente
+4420a829e7,572,34,Electrónica,Reggae,Anglosajón,Massive Attack,,Protection,1994,,0.8833,False,,,,,,pendiente
+ec34f1b14b,573,35,Electrónica,Rock,Anglosajón,Burial,,Burial,2006,,0.8817,False,,,,,,pendiente
+5b07dcb82d,574,47,Soul/R&B,Soul,Anglosajón,Al Green,,I'm Still in Love with You,1972,,0.8802,False,,,,,,pendiente
+7013d2f7b0,575,36,Electrónica,Electrónica,Anglosajón,Roni Size & Reprazent,,New Forms,1997,,0.8795,False,,,,,,pendiente
+f9344b42a7,576,39,Jazz,Jazz,Anglosajón,Andrew Hill,,Point of Departure,1965,,0.8773,False,,,,,,pendiente
+050d859cf6,577,27,Europa no anglosajona,Electrónica,Europa no anglosajona,Justice,,†,2007,,0.8738,False,,,,,,pendiente
+4687919598,578,24,Latinoamérica,Rock,Latinoamérica,Secos & Molhados,,Secos & Molhados,1973,Brasil,0.8735,False,,,,,,pendiente
+311100be6a,579,37,Electrónica,Electrónica,Anglosajón,The KLF,,The White Room,1991,,0.8713,False,,,,,,pendiente
+187cbfcba5,580,33,Pop global,Pop,Anglosajón,Depeche Mode,,Music for the Masses,1987,,0.871,False,,,,,,pendiente
+c079a1e16d,581,48,Soul/R&B,Disco,Anglosajón,Donna Summer,,Bad Girls,1979,,0.8702,False,,,,,,pendiente
+14cafbbb66,582,28,Europa no anglosajona,Rock,Europa no anglosajona,Can,,Future Days,1973,,0.8698,False,,,,,,pendiente
+0a46c40c59,583,25,Latinoamérica,Rock,Latinoamérica,Os Paralamas do Sucesso,,Selvagem?,1986,Brasil,0.868,False,,,,,,pendiente
+9c0f873f8c,584,34,Pop global,Pop,Anglosajón,Duran Duran,,Rio,1982,,0.8672,False,,,,,,pendiente
+a918b4b0b4,585,28,Blues/folk/country,Blues,Anglosajón,Albert King,,Born Under a Bad Sign,1967,,0.8662,False,,,,,,pendiente
+5c14ce564b,586,38,Electrónica,Electrónica,Anglosajón,Orbital,,Orbital (The Brown Album),1993,,0.8637,False,,,,,,pendiente
+c2ddfce87f,587,49,Soul/R&B,Disco,Anglosajón,Chic,,C'Est Chic,1978,,0.8635,False,,,,,,pendiente
+fe8c54284a,588,26,Latinoamérica,Rock,Latinoamérica,Sumo,,Llegando los monos,1986,Argentina,0.862,False,,,,,,pendiente
+9f59783e5e,589,35,Pop global,Pop,Anglosajón,Fiona Apple,,Tidal,1996,,0.8602,False,,,,,,pendiente
+73207c26d4,590,40,Jazz,Jazz,Anglosajón,Chick Corea,,Return to Forever,1972,,0.8557,False,,,,,,pendiente
+5c4f1c2842,591,27,Latinoamérica,Salsa,Latinoamérica,Tito Puente,,Dance Mania,1958,,0.8493,False,,,,,,pendiente
+f9c1fcd749,592,36,Pop global,Pop,Anglosajón,Frankie Goes to Hollywood,,Welcome to the Pleasuredome,1984,,0.849,False,,,,,,pendiente
+0beb96f5f6,593,73,Hip-hop,Hip-hop,Anglosajón,Ghostface Killah,,Fishscale,2006,,0.8473,False,,,,,,pendiente
+dcc0085263,594,39,Electrónica,Rock,Anglosajón,Soft Cell,,Non-Stop Erotic Cabaret,1981,,0.847,False,,,,,,pendiente
+d13c834d60,595,41,Jazz,Jazz,Anglosajón,Sun Ra,,The Heliocentric Worlds of Sun Ra,1965,,0.8413,False,,,,,,pendiente
+49c37c2a62,596,15,Clásica,Clásica,Anglosajón,,Ravel,Ravel: Shéhérazade / Berlioz: Les nuits d'été,1963,,0.84,False,Canciones con orquesta,francés,Ravel: Asie / Ravel: L'indifférent / Berlioz: Le spectre de la rose,,,pendiente
+eb587ef166,597,50,Soul/R&B,Soul,Anglosajón,Sam Cooke,,Night Beat,1963,,0.8397,False,,,,,,pendiente
+f21d57a58a,598,42,Jazz,Jazz,Anglosajón,Sonny Rollins,,The Bridge,1962,,0.8383,False,,,,,,pendiente
+16c2b37195,599,29,Blues/folk/country,Country,Anglosajón,Willie Nelson,,Stardust,1978,,0.8378,False,,,,,,pendiente
+a527c1caf3,600,40,Electrónica,Electrónica,Anglosajón,Arca,,Arca,2017,,0.8363,False,,,,,,pendiente
+5294b9292f,601,51,Soul/R&B,Soul,Anglosajón,Stevie Wonder,,Fulfillingness' First Finale,1974,,0.8358,False,,,,,,pendiente
+06f38bec58,602,41,Electrónica,Reggae,Anglosajón,The Orb,,U.F.Orb,1992,,0.8355,False,,,,,,pendiente
+7081bbb7a9,603,37,Pop global,Pop,Anglosajón,Pet Shop Boys,,Very,1993,,0.8347,False,,,,,,pendiente
+ee10e35494,604,74,Hip-hop,Hip-hop,Anglosajón,Arrested Development,,"3 Years, 5 Months and 2 Days in the Life of...",1992,,0.8338,False,,,,,,pendiente
+506b02302b,605,30,Blues/folk/country,Country,Anglosajón,Steve Earle,,Guitar Town,1986,,0.826,False,,,,,,pendiente
+29dfc96f7f,606,28,Latinoamérica,Metal,Latinoamérica,Sepultura,,Roots,1996,Brasil,0.8238,False,,,,,,pendiente
+5de9df7f1b,607,75,Hip-hop,Hip-hop,Anglosajón,Cypress Hill,,Cypress Hill,1991,,0.8227,False,,,,,,pendiente
+30360f8352,608,43,Jazz,Jazz,Anglosajón,Miles Davis,,Birth of the Cool,1957,,0.82,False,,,,,,pendiente
+93b14b76a7,609,16,Clásica,Clásica,Anglosajón,,Tchaikovsky,Tchaikovsky: Symphonies 4-6,1960,,0.82,False,Sinfonía,instrumental,Cuarta: IV. Finale / Quinta: II. Andante cantabile / Sexta: IV. Adagio lamentoso,,,pendiente
+88ede169b4,610,38,Pop global,Pop,Anglosajón,Eurythmics,,Sweet Dreams (Are Made of This),1983,,0.818,False,,,,,,pendiente
+b4f0883a02,611,39,Pop global,Pop,Anglosajón,Simple Minds,,New Gold Dream (81-82-83-84),1982,,0.8167,False,,,,,,pendiente
+c4b9d7c332,612,2,África,Afrobeat,África,Fela Kuti,,Zombie,1976,,0.815,False,,,,,,pendiente
+b915945890,613,29,Latinoamérica,Rock,Latinoamérica,Fito Páez,,El amor después del amor,1992,Argentina,0.814,False,,,,,,pendiente
+3348b417f4,614,52,Soul/R&B,Soul,Anglosajón,Mary J. Blige,,What's the 411?,1992,,0.814,False,,,,,,pendiente
+62ef3f0207,615,53,Soul/R&B,Soul,Anglosajón,Ray Charles,,The Genius of Ray Charles,1959,,0.811,False,,,,,,pendiente
+373e8408ad,616,31,Blues/folk/country,Blues,Anglosajón,Muddy Waters,,Hard Again,1977,,0.8103,False,,,,,,pendiente
+b76baa6a72,617,30,Latinoamérica,Bossa nova,Latinoamérica,Stan Getz & Charlie Byrd,,Jazz Samba,1962,,0.8098,False,,,,,,pendiente
+59aad11b81,618,42,Electrónica,Reggae,Anglosajón,The Bug,,London Zoo,2008,,0.8052,False,,,,,,pendiente
+5748752b47,619,76,Hip-hop,Hip-hop,Anglosajón,Madvillain,,Madvillainy,2004,,0.8048,False,,,,,,pendiente
+0d670dd27e,620,32,Blues/folk/country,Country,Anglosajón,Marty Robbins,,Gunfighter Ballads and Trail Songs,1959,,0.8047,False,,,,,,pendiente
+cd733ecd09,621,44,Jazz,Jazz,Anglosajón,Horace Silver,,Song for My Father,1965,,0.804,False,,,,,,pendiente
+a5d356c085,622,40,Pop global,Pop,Anglosajón,Taylor Swift,,Red,2012,,0.804,False,,,,,,pendiente
+d0defd7f27,623,43,Electrónica,Electrónica,Anglosajón,Autechre,,Tri Repetae,1995,,0.8023,False,,,,,,pendiente
+1e1f923cf1,624,77,Hip-hop,Hip-hop,Anglosajón,Grandmaster Flash & The Furious Five,,The Message,1982,,0.801,False,,,,,,pendiente
+f8d1c4b249,625,45,Jazz,Jazz,Anglosajón,The Tony Williams Lifetime,,Emergency!,1969,,0.8,False,,,,,,pendiente
+d28d992ce8,626,44,Electrónica,Electrónica,Anglosajón,White Noise,,An Electric Storm,1969,,0.8,False,,,,,,pendiente
+d1d780aaf7,627,31,Latinoamérica,Rock,Latinoamérica,Café Tacvba,,Re,1994,México,0.8,False,,,,,,pendiente
+2e513ae524,628,2,Asia del Este,Rock,Asia del Este,Happy End,,Kazemachi Roman,1971,Japón,0.8,False,,,,,,pendiente
+ec05ac31fe,629,3,Asia del Este,Pop,Asia del Este,Yoo Jae-ha (유재하),,Because I Love You (사랑하기 때문에),1987,Corea del Sur,0.8,False,,,,,,pendiente
+aa512d4821,630,3,Bandas sonoras,Bandas sonoras,Anglosajón,Vangelis,,Blade Runner,1982,,0.8,False,,,,,,pendiente
+e52b2ec077,631,17,Clásica,Clásica,Anglosajón,,Gershwin,Gershwin: Porgy and Bess,1988,,0.8,False,Ópera,inglés,Summertime / I Got Plenty o' Nuttin' / It Ain't Necessarily So,,,pendiente
+aacdf1c285,632,45,Electrónica,Electrónica,Anglosajón,808 State,,90,1989,,0.7988,False,,,,,,pendiente
+5fea720b05,633,4,Bandas sonoras,Bandas sonoras,Anglosajón,Ennio Morricone,,"The Good, the Bad and the Ugly",1966,,0.7921,False,,,,,,pendiente
+737c0505b1,634,33,Blues/folk/country,Country,Anglosajón,Waylon Jennings,,Dreaming My Dreams,1975,,0.792,False,,,,,,pendiente
+6dd314bd95,635,32,Latinoamérica,Rock,Latinoamérica,"Vários (Caetano, Gil, Gal, Mutantes, Tom Zé, Nara Leão)",,Tropicália ou Panis et Circencis,1968,Brasil,0.792,False,,,,,,pendiente
+ba4cb829b5,636,4,Asia del Este,Rock,Asia del Este,RC Succession,,Rhapsody,1980,Japón,0.792,False,,,,,,pendiente
+a8a5323b1c,637,5,Asia del Este,Rock,Asia del Este,Deulgukhwa (들국화),,Deulgukhwa (들국화 1집),1985,Corea del Sur,0.792,False,,,,,,pendiente
+6420ada88b,638,46,Electrónica,Electrónica,Anglosajón,Röyksopp,,Melody A.M.,2001,,0.7917,False,,,,,,pendiente
+c7d10126e2,639,78,Hip-hop,Hip-hop,Anglosajón,The Roots,,Phrenology,2002,,0.7908,False,,,,,,pendiente
+2483507e37,640,34,Blues/folk/country,Blues,Anglosajón,The Paul Butterfield Blues Band,,The Paul Butterfield Blues Band,1965,,0.7875,False,,,,,,pendiente
+080146077c,641,46,Jazz,Jazz,Anglosajón,Norah Jones,,Come Away with Me,2002,,0.7853,False,,,,,,pendiente
+0b0b889720,642,35,Blues/folk/country,Folk,Anglosajón,Joan Baez,,Joan Baez,1960,,0.785,False,,,,,,pendiente
+5c1af32769,643,5,Bandas sonoras,Bandas sonoras,Anglosajón,John Williams,,Star Wars,1977,,0.7842,False,,,,,,pendiente
+1a7ae378ac,644,33,Latinoamérica,Rock,Latinoamérica,Manal,,Manal,1970,Argentina,0.784,False,,,,,,pendiente
+e7dba4935d,645,34,Latinoamérica,Salsa,Latinoamérica,Eddie Palmieri,,Azúcar pa' ti,1965,,0.784,False,,,,,,pendiente
+ab51a105e6,646,6,Asia del Este,Punk,Asia del Este,The Blue Hearts,,The Blue Hearts,1987,Japón,0.784,False,,,,,,pendiente
+0e2184eef7,647,7,Asia del Este,Rock,Asia del Este,Shin Joong-hyun & Yeopjeondeul (신중현과 엽전들),,Shin Joong-hyun & Yeopjeondeul 1,1974,Corea del Sur,0.784,False,,,,,,pendiente
+c9f08131da,648,47,Jazz,Jazz,Anglosajón,Pharoah Sanders,,Karma,1969,,0.782,False,,,,,,pendiente
+ba731152d3,649,54,Soul/R&B,R&B,Anglosajón,Janet Jackson,,The Velvet Rope,1997,,0.7782,False,,,,,,pendiente
+dcce191acb,650,6,Bandas sonoras,Bandas sonoras,Anglosajón,Bernard Herrmann,,Vertigo,1958,,0.7762,False,,,,,,pendiente
+587d55fd83,651,35,Latinoamérica,Rock,Latinoamérica,Patricio Rey y sus Redonditos de Ricota,,Oktubre,1986,Argentina,0.776,False,,,,,,pendiente
+187f1a4f65,652,8,Asia del Este,Folk,Asia del Este,Kim Min-ki (김민기),,Kim Min-ki,1971,Corea del Sur,0.776,False,,,,,,pendiente
+5792c6c2aa,653,47,Electrónica,Electrónica,Anglosajón,Jean Michel Jarre,,Oxygène,1976,,0.7722,False,,,,,,pendiente
+745be38bfb,654,15,Caribe,Reggae,Caribe,Max Romeo & The Upsetters,,War ina Babylon,1976,,0.772,False,,,,,,pendiente
+61997cf87a,655,7,Bandas sonoras,Bandas sonoras,Anglosajón,Erich Wolfgang Korngold,,The Adventures of Robin Hood,1938,,0.7683,False,,,,,,pendiente
+cb062c2dd3,656,55,Soul/R&B,R&B,Anglosajón,D'Angelo & The Vanguard,,Black Messiah,2014,,0.7682,False,,,,,,pendiente
+86d1f233fd,657,36,Latinoamérica,Rock,Latinoamérica,Sumo,,Divididos por la felicidad,1985,Argentina,0.768,False,,,,,,pendiente
+38b3e1e780,658,56,Soul/R&B,Disco,Anglosajón,Donna Summer,,Love to Love You Baby,1975,,0.768,False,,,,,,pendiente
+ba0de45c97,659,37,Latinoamérica,Rock,Latinoamérica,Aterciopelados,,La pipa de la paz,1996,Colombia,0.768,False,,,,,,pendiente
+eee9a3faae,660,38,Latinoamérica,Salsa,Latinoamérica,Héctor Lavoe,,Comedia,1978,,0.768,False,,,,,,pendiente
+f8ccebd76f,661,16,Caribe,Reggae,Caribe,Various Artists,,The Harder They Come,1972,,0.768,False,,,,,,pendiente
+c05c821ef7,662,9,Asia del Este,Rock,Asia del Este,Eikichi Yazawa,,Gold Rush,1978,Japón,0.768,False,,,,,,pendiente
+5154e4a199,663,10,Asia del Este,Rock,Asia del Este,Sanullim (산울림),,Sanullim's New Songs,1977,Corea del Sur,0.768,False,,,,,,pendiente
+604c1f2c13,664,57,Soul/R&B,Soul,Anglosajón,Terence Trent D'Arby,,Introducing the Hardline According to Terence Trent D'Arby,1987,,0.7645,False,,,,,,pendiente
+a0fe7f6f1c,665,8,Bandas sonoras,Bandas sonoras,Anglosajón,Anton Karas,,The Third Man,1949,,0.7604,False,,,,,,pendiente
+bb237a06c9,666,39,Latinoamérica,Rock,Latinoamérica,Almendra,,Almendra,1969,Argentina,0.76,False,,,,,,pendiente
+e27c13f5fe,667,11,Asia del Este,Rock,Asia del Este,Shoukichi Kina & Champloose,,Shoukichi Kina & Champloose,1977,Japón,0.76,False,,,,,,pendiente
+daeed6d21d,668,12,Asia del Este,Pop,Asia del Este,Eoddeonnal (어떤날),,Eoddeonnal I 1960 · 1965,1986,Corea del Sur,0.76,False,,,,,,pendiente
+ed92093d42,669,36,Blues/folk/country,Blues,Anglosajón,Robert Johnson,,King of the Delta Blues Singers,1961,,0.754,False,,,,,,pendiente
+bf480092d1,670,3,África,Músicas del mundo,África,Ali Farka Touré with Ry Cooder,,Talking Timbuktu,1994,,0.7535,False,,,,,,pendiente
+fdb0c9a19e,671,48,Jazz,Jazz,Anglosajón,Clifford Brown & Max Roach,,Clifford Brown & Max Roach,1954,,0.7527,False,,,,,,pendiente
+826a3b382e,672,9,Bandas sonoras,Bandas sonoras,Anglosajón,Various Artists,,Singin' in the Rain,1952,,0.7525,False,,,,,,pendiente
+de6bdf1153,673,40,Latinoamérica,Rock,Latinoamérica,Divididos,,La era de la boludez,1993,Argentina,0.752,False,,,,,,pendiente
+a229a224a9,674,37,Blues/folk/country,Country,Anglosajón,Merle Haggard,,Serving 190 Proof,1979,,0.752,False,,,,,,pendiente
+85daf64a7a,675,49,Jazz,Jazz,Anglosajón,John Coltrane,,Ascension,1966,,0.752,False,,,,,,pendiente
+0f9c8e1ee3,676,41,Latinoamérica,Salsa,Latinoamérica,Cheo Feliciano,,Cheo,1971,,0.752,False,,,,,,pendiente
+b5d6cacac2,677,17,Caribe,Reggae,Caribe,The Skatalites,,Ska Boo-Da-Ba,1965,,0.752,False,,,,,,pendiente
+1765ed36dc,678,13,Asia del Este,Pop,Asia del Este,Eiichi Ohtaki,,A Long Vacation,1981,Japón,0.752,False,,,,,,pendiente
+08322bd042,679,14,Asia del Este,Rock,Asia del Este,Sanullim (산울림),,Sanullim 2,1978,Corea del Sur,0.752,False,,,,,,pendiente
+89b9efe388,680,2,Asia del Sur,Músicas del mundo,Asia del Sur,Ananda Shankar,,Ananda Shankar,1970,India,0.75,False,,,,,,pendiente
+230c0acd25,681,58,Soul/R&B,Soul,Anglosajón,Booker T. & The MG's,,Green Onions,1962,,0.7495,False,,,,,,pendiente
+778cbdbbcb,682,38,Blues/folk/country,Blues,Anglosajón,Magic Sam,,West Side Soul,1968,,0.748,False,,,,,,pendiente
+c6c3e3beae,683,50,Jazz,Jazz,Anglosajón,Thelonious Monk,,Genius of Modern Music (Volume One),1951,,0.7458,False,,,,,,pendiente
+70f28bff38,684,51,Jazz,Jazz,Anglosajón,Peter Brötzmann,,Machine Gun,1968,,0.7457,False,,,,,,pendiente
+a0a13831c3,685,15,Asia del Este,Folk,Asia del Este,Han Dae-soo (한대수),,Long Long Road (멀고 먼 길),1974,Corea del Sur,0.744,False,,,,,,pendiente
+bd149ca2b7,686,52,Jazz,Jazz,Anglosajón,Charlie Parker,,The Complete Savoy Master Takes,1945,,0.744,False,,,,,,pendiente
+d365a6ab78,687,42,Latinoamérica,Samba,Latinoamérica,Cartola,,Cartola,1976,Brasil,0.744,False,,,,,,pendiente
+1bfba02d84,688,16,Asia del Este,Rock,Asia del Este,Fishmans,,Kuchu Camp,1996,Japón,0.744,False,,,,,,pendiente
+fa3b85c78c,689,48,Electrónica,Electrónica,Anglosajón,Underworld,,Second Toughest in the Infants,1996,,0.7417,False,,,,,,pendiente
+e2ca1aed54,690,43,Latinoamérica,Samba,Latinoamérica,Tom Zé,,Estudando o samba,1976,Brasil,0.7412,False,,,,,,pendiente
+a010ec47ee,691,18,Clásica,Clásica,Anglosajón,,Janáček,Janáček: Káťa Kabanová,1977,,0.74,False,Ópera,checo,Preludio / Acto II: escena del jardín / Acto III: monólogo final de Katia,,,pendiente
+bcecd6d8fb,692,39,Blues/folk/country,Country,Anglosajón,Hank Williams,,40 Greatest Hits,1984,,0.738,False,,,,,,pendiente
+5c1a5fe4f6,693,10,Bandas sonoras,Bandas sonoras,Anglosajón,James Horner,,Aliens,1986,,0.7366,False,,,,,,pendiente
+b034363c16,694,40,Blues/folk/country,Country,Anglosajón,Randy Travis,,Storms of Life,1986,,0.736,False,,,,,,pendiente
+e8e8b10bc1,695,44,Latinoamérica,Salsa,Latinoamérica,Johnny Pacheco & Celia Cruz,,Celia & Johnny,1974,,0.736,False,,,,,,pendiente
+863995ffad,696,17,Asia del Este,Rock,Asia del Este,Sadistic Mika Band,,Kurofune,1974,Japón,0.736,False,,,,,,pendiente
+f82ad2370a,697,18,Asia del Este,Rock,Asia del Este,N.EX.T,,The Return of N.EX.T Part 1: The Being,1994,Corea del Sur,0.736,False,,,,,,pendiente
+2ac29bcdc4,698,53,Jazz,Jazz,Anglosajón,Stan Getz,,Focus,1961,,0.7355,False,,,,,,pendiente
+8b4e4861db,699,54,Jazz,Jazz,Anglosajón,George Russell,,The Jazz Workshop,1957,,0.7353,False,,,,,,pendiente
+9f04d64065,700,49,Electrónica,Electrónica,Anglosajón,Deee-Lite,,World Clique,1990,,0.7352,False,,,,,,pendiente
+354b0524f4,701,41,Blues/folk/country,Blues,Anglosajón,Robert Cray,,Strong Persuader,1986,,0.7303,False,,,,,,pendiente
+8024ac0fdb,702,55,Jazz,Jazz,Anglosajón,John Zorn,,Naked City,1990,,0.729,False,,,,,,pendiente
+ffe7963e4d,703,45,Latinoamérica,Rock,Latinoamérica,Andrés Calamaro,,Alta suciedad,1997,Argentina,0.728,False,,,,,,pendiente
+4484faf8ef,704,42,Blues/folk/country,Country,Anglosajón,Taylor Swift,,Fearless,2008,,0.728,False,,,,,,pendiente
+75f5a62a5a,705,19,Asia del Este,Pop,Asia del Este,Cornelius,,Fantasma,1997,Japón,0.728,False,,,,,,pendiente
+c89b5cf162,706,20,Asia del Este,Pop,Asia del Este,Lee Sang-eun (이상은),,Gongmudohaga (공무도하가),1995,Corea del Sur,0.728,False,,,,,,pendiente
+0b15311c7c,707,43,Blues/folk/country,Blues,Anglosajón,Big Joe Turner,,The Boss of the Blues,1956,,0.7267,False,,,,,,pendiente
+380d6e35b7,708,41,Pop global,Pop,Anglosajón,Madonna,,The Immaculate Collection,1990,,0.726,False,,,,,,pendiente
+20d29e10cf,709,59,Soul/R&B,R&B,Anglosajón,Maxwell,,Maxwell's Urban Hang Suite,1996,,0.7257,False,,,,,,pendiente
+57ff23ba94,710,60,Soul/R&B,Soul,Anglosajón,Etta James,,Tell Mama,1968,,0.7223,False,,,,,,pendiente
+f91671ab6e,711,11,Bandas sonoras,Bandas sonoras,Anglosajón,John Williams,,Jaws,1975,,0.7208,False,,,,,,pendiente
+58b750bdb4,712,21,Asia del Este,Folk,Asia del Este,Jang Pil-soon (장필순),,When My Loneliness Calls You,1997,Corea del Sur,0.72,False,,,,,,pendiente
+0853eee42d,713,46,Latinoamérica,Salsa,Latinoamérica,Oscar D'León,,Oscar D'León y su Salsa Mayor,1978,,0.72,False,,,,,,pendiente
+5a141f3a17,714,22,Asia del Este,Rock,Asia del Este,Motoharu Sano,,Someday,1982,Japón,0.72,False,,,,,,pendiente
+0e8d2dd772,715,19,Clásica,Clásica,Anglosajón,,The Art of the Prima Donna,The Art of the Prima Donna,1960,,0.72,False,Recital de arias,italiano / francés / inglés,Händel: Let the bright Seraphim / Bellini: Casta diva (Norma) / Verdi: Caro nome (Rigoletto),,,pendiente
+fc38493128,716,47,Latinoamérica,Rock,Latinoamérica,Los Hermanos,,Ventura,2003,Brasil,0.716,False,,,,,,pendiente
+6df779154b,717,50,Electrónica,Electrónica,Anglosajón,Burial,,Untrue,2007,,0.7143,False,,,,,,pendiente
+8b023afcc8,718,42,Pop global,Pop,Anglosajón,FKA twigs,,Magdalene,2019,,0.7142,False,,,,,,pendiente
+6710ffdd33,719,56,Jazz,Jazz,Anglosajón,Wayne Shorter,,Speak No Evil,1966,,0.7135,False,,,,,,pendiente
+98e98337f3,720,12,Bandas sonoras,Bandas sonoras,Anglosajón,Max Steiner,,King Kong,1933,,0.7129,False,,,,,,pendiente
+03cabf30e6,721,44,Blues/folk/country,Country,Anglosajón,The Judds,,Why Not Me,1984,,0.712,False,,,,,,pendiente
+ec8706f32b,722,23,Asia del Este,Pop,Asia del Este,Yumi Arai,,Hikoki-gumo,1973,Japón,0.712,False,,,,,,pendiente
+83e0585471,723,24,Asia del Este,Pop,Asia del Este,Kim Hyun-chul (김현철),,Kim Hyun-chul Vol. 1,1989,Corea del Sur,0.712,False,,,,,,pendiente
+32d18af80e,724,45,Blues/folk/country,Folk,Anglosajón,Mount Eerie,,A Crow Looked at Me,2017,,0.706,False,,,,,,pendiente
+7d772482ba,725,57,Jazz,Jazz,Anglosajón,Louis Armstrong,,The Complete Hot Five and Hot Seven Recordings,1925,,0.704,False,,,,,,pendiente
+c98d1434af,726,48,Latinoamérica,Rock,Latinoamérica,Chico Science & Nação Zumbi,,Da Lama ao Caos,1994,Brasil,0.704,False,,,,,,pendiente
+81e4869012,727,49,Latinoamérica,Salsa,Latinoamérica,La Sonora Ponceña,,Musical Conquest,1976,,0.704,False,,,,,,pendiente
+a58346f25a,728,25,Asia del Este,Rock,Asia del Este,The Jacks,,Jacks no Sekai,1968,Japón,0.704,False,,,,,,pendiente
+741be3a22e,729,26,Asia del Este,Pop,Asia del Este,Lee Moon-sae (이문세),,Lee Moon-sae 4,1987,Corea del Sur,0.704,False,,,,,,pendiente
+e14ee12cc4,730,61,Soul/R&B,Soul,Anglosajón,Bill Withers,,Just As I Am,1971,,0.7037,False,,,,,,pendiente
+c385826111,731,62,Soul/R&B,R&B,Anglosajón,Janelle Monáe,,Dirty Computer,2018,,0.7008,False,,,,,,pendiente
+04fafef209,732,50,Latinoamérica,MPB,Latinoamérica,Gilberto Gil,,Expresso 2222,1972,Brasil,0.7005,False,,,,,,pendiente
+4abb845bb8,733,51,Electrónica,Electrónica,Anglosajón,LCD Soundsystem,,LCD Soundsystem,2005,,0.698,False,,,,,,pendiente
+8347ede90e,734,13,Bandas sonoras,Bandas sonoras,Anglosajón,Jerry Goldsmith,,Planet of the Apes,1968,,0.697,False,,,,,,pendiente
+c4c61599f6,735,46,Blues/folk/country,Country,Anglosajón,George Jones,,I Am What I Am,1980,,0.696,False,,,,,,pendiente
+f07f4c0888,736,58,Jazz,Jazz,Anglosajón,Duke Ellington,,The Blanton-Webster Band,1940,,0.696,False,,,,,,pendiente
+4161cd133e,737,51,Latinoamérica,Hip-hop,Latinoamérica,Racionais MC's,,Sobrevivendo no Inferno,1997,Brasil,0.696,False,,,,,,pendiente
+61ef832c56,738,27,Asia del Este,Rock,Asia del Este,Tatsuro Yamashita,,Spacy,1977,Japón,0.696,False,,,,,,pendiente
+b1d73f08dd,739,28,Asia del Este,Pop,Asia del Este,Siingwa Chonjang (시인과 촌장),,Blue Sail (푸른 돛),1986,Corea del Sur,0.696,False,,,,,,pendiente
+694e877cee,740,52,Latinoamérica,Bossa nova,Latinoamérica,João Gilberto,,João Gilberto,1973,Brasil,0.6952,False,,,,,,pendiente
+5bf0228141,741,63,Soul/R&B,Soul,Anglosajón,The Temptations,,All Directions,1972,,0.6948,False,,,,,,pendiente
+a6aa7590b4,742,64,Soul/R&B,Soul,Anglosajón,Al Green,,Call Me,1973,,0.6918,False,,,,,,pendiente
+2345ab4bb5,743,4,África,Músicas del mundo,África,Salif Keita,,Soro,1987,Malí,0.6902,False,,,,,,pendiente
+338219748b,744,14,Bandas sonoras,Bandas sonoras,Anglosajón,Elmer Bernstein,,The Magnificent Seven,1960,,0.6891,False,,,,,,pendiente
+69aa7d9ea5,745,5,África,Músicas del mundo,África,Baaba Maal & Mansour Seck,,Djam Leelii,1983,,0.6885,False,,,,,,pendiente
+ba85cddc5f,746,52,Electrónica,Electrónica,Anglosajón,Patrick Cowley,,Menergy,1981,,0.688,False,,,,,,pendiente
+6761cbbafe,747,47,Blues/folk/country,Country,Anglosajón,Patsy Cline,,Showcase,1961,,0.688,False,,,,,,pendiente
+d1433fffdb,748,53,Latinoamérica,Rock,Latinoamérica,Maldita Vecindad y los Hijos del Quinto Patio,,El circo,1991,México,0.688,False,,,,,,pendiente
+5d85721279,749,54,Latinoamérica,Salsa,Latinoamérica,Ray Barretto,,Indestructible,1973,,0.688,False,,,,,,pendiente
+8a0f4e5624,750,18,Caribe,Reggae,Caribe,Joe Gibbs & The Professionals,,African Dub All-Mighty Chapter 3,1977,,0.688,False,,,,,,pendiente
+680fd62c83,751,29,Asia del Este,Rock,Asia del Este,X,,Blue Blood,1989,Japón,0.688,False,,,,,,pendiente
+e81e683943,752,30,Asia del Este,Pop,Asia del Este,Love and Peace (사랑과 평화),,It's Been a Long Time (한동안 뜸했었지),1978,Corea del Sur,0.688,False,,,,,,pendiente
+7084431b87,753,15,Bandas sonoras,Bandas sonoras,Anglosajón,Angelo Badalamenti,,Twin Peaks: Fire Walk with Me,1992,,0.6812,False,,,,,,pendiente
+1862c59bc1,754,48,Blues/folk/country,Country,Anglosajón,Tom T. Hall,,In Search of a Song,1971,,0.68,False,,,,,,pendiente
+2797f5ac12,755,31,Asia del Este,Rock,Asia del Este,Anarchy,,Anarchy,1980,Japón,0.68,False,,,,,,pendiente
+e6981f82b8,756,32,Asia del Este,Pop,Asia del Este,Kim Hyun-sik (김현식),,Kim Hyun-sik III,1986,Corea del Sur,0.68,False,,,,,,pendiente
+5c82304058,757,49,Blues/folk/country,Blues,Anglosajón,Albert Collins,,Ice Pickin',1978,,0.6773,False,,,,,,pendiente
+160d36641d,758,55,Latinoamérica,Bossa nova,Latinoamérica,Frank Sinatra and Antonio Carlos Jobim,,Francis Albert Sinatra & Antonio Carlos Jobim,1967,,0.6747,False,,,,,,pendiente
+9b79b15bd9,759,16,Bandas sonoras,Bandas sonoras,Anglosajón,Maurice Jarre,,Lawrence of Arabia,1962,,0.6733,False,,,,,,pendiente
+a824a6fff4,760,53,Electrónica,Electrónica,Anglosajón,ESG,,Come Away with ESG,1983,,0.672,False,,,,,,pendiente
+12f002c17a,761,56,Latinoamérica,Soul,Latinoamérica,Tim Maia,,Racional,1975,Brasil,0.672,False,,,,,,pendiente
+e94cf38cd3,762,57,Latinoamérica,Salsa,Latinoamérica,El Gran Combo,,¡Aquí no se sienta nadie!,1979,,0.672,False,,,,,,pendiente
+4f87a6b7c8,763,19,Caribe,Reggae,Caribe,Prince Buster,,Fabulous Greatest Hits,1968,,0.672,False,,,,,,pendiente
+27e887b332,764,33,Asia del Este,Rock,Asia del Este,Carol,,Moetsukiru: Last Live,1975,Japón,0.672,False,,,,,,pendiente
+05d1123962,765,34,Asia del Este,Pop,Asia del Este,Han Young-ae (한영애),,Baraboonda (바라본다),1988,Corea del Sur,0.672,False,,,,,,pendiente
+2da6b322ac,766,50,Blues/folk/country,Blues,Anglosajón,B.B. King,,Live in Cook County Jail,1971,,0.6697,False,,,,,,pendiente
+e9a5ff338b,767,59,Jazz,Jazz,Anglosajón,Oliver Nelson,,The Blues and the Abstract Truth,1961,,0.6692,False,,,,,,pendiente
+3d1ca4f583,768,17,Bandas sonoras,Bandas sonoras,Anglosajón,John Williams,,Jurassic Park,1993,,0.6653,False,,,,,,pendiente
+b0787cc744,769,65,Soul/R&B,Funk,Anglosajón,War,,The World Is a Ghetto,1972,,0.6652,False,,,,,,pendiente
+411cda0c69,770,51,Blues/folk/country,Country,Anglosajón,Gary Stewart,,Out of Hand,1975,,0.664,False,,,,,,pendiente
+65eb7c6b53,771,58,Latinoamérica,Rock,Latinoamérica,Chico Science & Nação Zumbi,,Afrociberdelia,1996,Brasil,0.664,False,,,,,,pendiente
+3b795da053,772,35,Asia del Este,Rock,Asia del Este,Jun Togawa,,Tamahime-sama,1984,Japón,0.664,False,,,,,,pendiente
+2df728925f,773,36,Asia del Este,Pop,Asia del Este,Deli Spice (델리스파이스),,Deli Spice,1997,Corea del Sur,0.664,False,,,,,,pendiente
+03809bff43,774,20,Clásica,Clásica,Anglosajón,,Hildegard von Bingen,Hildegard von Bingen: A Feather on the Breath of God,1981,,0.66,False,Canto monódico medieval,latín,Columba aspexit / O Ecclesia / O viridissima virga,,,pendiente
+785d630334,775,18,Bandas sonoras,Bandas sonoras,Anglosajón,Tan Dun,,"Crouching Tiger, Hidden Dragon",2000,,0.6574,False,,,,,,pendiente
+efc3d15a73,776,52,Blues/folk/country,Country,Anglosajón,George Strait,,Strait from the Heart,1982,,0.656,False,,,,,,pendiente
+ab30ee8a11,777,59,Latinoamérica,Pop,Latinoamérica,Julieta Venegas,,Bueninvento,2000,México,0.656,False,,,,,,pendiente
+372c370ec0,778,60,Latinoamérica,Rock,Latinoamérica,Titãs,,Cabeça Dinossauro,1986,Brasil,0.656,False,,,,,,pendiente
+4929b44ed1,779,61,Latinoamérica,Salsa,Latinoamérica,Fruko y sus Tesos,,El grande,1975,,0.656,False,,,,,,pendiente
+f9be8cb5bd,780,37,Asia del Este,Rock,Asia del Este,Plastics,,Welcome Plastics,1980,Japón,0.656,False,,,,,,pendiente
+5e1baafef5,781,38,Asia del Este,Pop,Asia del Este,Deux (듀스),,Force Deux,1995,Corea del Sur,0.656,False,,,,,,pendiente
+c2ad87db59,782,19,Bandas sonoras,Bandas sonoras,Anglosajón,Hans Zimmer,,Interstellar,2014,,0.6495,False,,,,,,pendiente
+e5b49adf5a,783,53,Blues/folk/country,Country,Anglosajón,Rosanne Cash,,Seven Year Ache,1981,,0.648,False,,,,,,pendiente
+09d930fddf,784,62,Latinoamérica,MPB,Latinoamérica,Gal Costa,,Fa-Tal - Gal a Todo Vapor,1971,Brasil,0.648,False,,,,,,pendiente
+8565bd1bbb,785,39,Asia del Este,Rock,Asia del Este,Murahachibu,,Live,1973,Japón,0.648,False,,,,,,pendiente
+fea5ee2831,786,66,Soul/R&B,Funk,Anglosajón,James Brown,,Sex Machine,1970,,0.6473,False,,,,,,pendiente
+166821b7aa,787,20,Bandas sonoras,Bandas sonoras,Anglosajón,Nino Rota,,The Godfather,1972,,0.6416,False,,,,,,pendiente
+0a039143e9,788,63,Latinoamérica,Bossa nova,Latinoamérica,João Gilberto,,Amoroso,1977,Brasil,0.6403,False,,,,,,pendiente
+a949ba69d8,789,54,Electrónica,Electrónica,Anglosajón,Mr. Fingers,,Amnesia,1988,,0.64,False,,,,,,pendiente
+e95f5cebdd,790,64,Latinoamérica,Rock,Latinoamérica,Legião Urbana,,Dois,1986,Brasil,0.64,False,,,,,,pendiente
+3d74f1aefd,791,65,Latinoamérica,Salsa,Latinoamérica,Rafael Cortijo & Ismael Rivera,,Con todos los hierros,1967,,0.64,False,,,,,,pendiente
+353a011ef3,792,21,Clásica,Clásica,Anglosajón,,Monteverdi,Monteverdi: Vespers of 1610,1989,,0.64,False,Música sacra,latín,Deus in adiutorium / Nigra sum / Duo Seraphim,,,pendiente
+4ef272e137,793,6,África,Folk,África,Cesária Évora,,Miss Perfumado,1992,Cabo Verde,0.6388,False,,,,,,pendiente
+6df14f17c6,794,66,Latinoamérica,Tango,Latinoamérica,Gotan Project,,La Revancha del Tango,2001,,0.6378,False,,,,,,pendiente
+4ce5e6fa81,795,55,Electrónica,Electrónica,Anglosajón,SOPHIE,,Oil of Every Pearl's Un-Insides,2018,,0.6345,False,,,,,,pendiente
+6415c210fd,796,21,Bandas sonoras,Bandas sonoras,Anglosajón,Philip Glass,,Mishima,1985,,0.6337,False,,,,,,pendiente
+3c13d15340,797,60,Jazz,Jazz,Anglosajón,Jelly Roll Morton,,Volume 1,1926,,0.632,False,,,,,,pendiente
+6d3d61bd29,798,67,Latinoamérica,Rock,Latinoamérica,Os Mutantes,,A Divina Comédia ou Ando Meio Desligado,1970,Brasil,0.632,False,,,,,,pendiente
+8ba565083d,799,54,Blues/folk/country,Country,Anglosajón,Joe Ely,,Honky Tonk Masquerade,1978,,0.624,False,,,,,,pendiente
+df58313851,800,68,Latinoamérica,Rock,Latinoamérica,Caifanes,,El silencio,1992,México,0.624,False,,,,,,pendiente
+72f0c6a65a,801,69,Latinoamérica,Jazz,Latinoamérica,Moacir Santos,,Coisas,1965,Brasil,0.624,False,,,,,,pendiente
+5dab5650eb,802,70,Latinoamérica,Salsa,Latinoamérica,Roberto Roena y su Apollo Sound,,6,1974,,0.624,False,,,,,,pendiente
+b3fbc8dd32,803,20,Caribe,Reggae,Caribe,"Lee ""Scratch"" Perry & The Upsetters",,Super Ape,1976,,0.624,False,,,,,,pendiente
+d6468006a9,804,56,Electrónica,Electrónica,Anglosajón,James Blake,,James Blake,2011,,0.6232,False,,,,,,pendiente
+793e491901,805,67,Soul/R&B,Disco,Anglosajón,Diana Ross,,Diana,1980,,0.622,False,,,,,,pendiente
+a3cc1451b5,806,22,Clásica,Clásica,Anglosajón,,Rachmaninov,Rachmaninov: Piano Concerto No. 4 / Ravel: Piano Concerto in G,1957,,0.62,False,Concierto para piano,instrumental,Ravel: I. Allegramente / Ravel: II. Adagio assai / Rachmaninov: III. Allegro vivace,,,pendiente
+fac2aeb984,807,3,Asia del Sur,Músicas del mundo,Asia del Sur,Nusrat Fateh Ali Khan,,Mustt Mustt,1990,Pakistán,0.6182,False,,,,,,pendiente
+0ec532cd09,808,22,Bandas sonoras,Bandas sonoras,Anglosajón,John Williams,,E.T. the Extra-Terrestrial,1982,,0.6178,False,,,,,,pendiente
+aa4e32e858,809,71,Latinoamérica,Pop,Latinoamérica,Roberto Carlos,,Roberto Carlos em Ritmo de Aventura,1967,Brasil,0.616,False,,,,,,pendiente
+2e23b7736e,810,68,Soul/R&B,R&B,Anglosajón,Justin Timberlake,,Justified,2002,,0.614,False,,,,,,pendiente
+2c92e45e57,811,72,Latinoamérica,Tango,Latinoamérica,Astor Piazzolla,,Tango: Zero Hour,1986,Argentina,0.6113,False,,,,,,pendiente
+d6a0de92da,812,23,Bandas sonoras,Bandas sonoras,Anglosajón,Bernard Herrmann,,Psycho,1960,,0.6099,False,,,,,,pendiente
+cc79df2e95,813,73,Latinoamérica,Soul,Latinoamérica,Tim Maia,,Tim Maia,1970,Brasil,0.608,False,,,,,,pendiente
+97e427ca5e,814,74,Latinoamérica,Salsa,Latinoamérica,Willie Colón & Héctor Lavoe,,Cosa nuestra,1969,,0.608,False,,,,,,pendiente
+8abe1772f6,815,21,Caribe,Reggae,Caribe,Don Drummond,,The Best of Don Drummond,1969,,0.608,False,,,,,,pendiente
+4e06365126,816,24,Bandas sonoras,Bandas sonoras,Anglosajón,Popol Vuh,,Aguirre,1975,,0.602,False,,,,,,pendiente
+43d42af965,817,61,Jazz,Jazz,Anglosajón,Bud Powell,,The Genius of Bud Powell,1956,,0.6,False,,,,,,pendiente
+4e2a58138d,818,7,África,Músicas del mundo,África,Khaled,,Sahra,1996,Argelia,0.6,False,,,,,,pendiente
+e5674f8ed3,819,23,Clásica,Clásica,Anglosajón,,Chopin,Chopin: Piano Sonata No. 3 etc.,1965,,0.6,False,Sonata para piano,instrumental,Sonata n.º 3: I. Allegro maestoso / Sonata n.º 3: III. Largo / Sonata n.º 3: IV. Presto non tanto,,,pendiente
+d4d28cfc53,820,43,Pop global,Pop,Anglosajón,St. Vincent,,MASSEDUCTION,2017,,0.5989,False,,,,,,pendiente
+02b5b05ca1,821,69,Soul/R&B,Soul,Anglosajón,Smokey Robinson & The Miracles,,Going to a Go-Go,1965,,0.5982,False,,,,,,pendiente
+99fa6931e4,822,8,África,Músicas del mundo,África,Ali Farka Touré,,Savane,2006,,0.5968,False,,,,,,pendiente
+2de0be6340,823,25,Bandas sonoras,Bandas sonoras,Anglosajón,Sergei Prokofiev,,Alexander Nevsky,1938,,0.5941,False,,,,,,pendiente
+faef4472be,824,75,Latinoamérica,Funk,Latinoamérica,Los Amigos Invisibles,,The New Sound of the Venezuelan Gozadera,1998,Venezuela,0.592,False,,,,,,pendiente
+217ca5f7dd,825,62,Jazz,Jazz,Anglosajón,Cecil Taylor,,At the Café Montmartre,1962,,0.592,False,,,,,,pendiente
+57c5c7c7d4,826,76,Latinoamérica,Rock,Latinoamérica,Ultraje a Rigor,,Nós Vamos Invadir sua Praia,1985,Brasil,0.592,False,,,,,,pendiente
+4ff480ff22,827,77,Latinoamérica,Salsa,Latinoamérica,Grupo Niche,,No hay quinto malo,1984,,0.592,False,,,,,,pendiente
+2fcaff48a8,828,55,Blues/folk/country,Country,Anglosajón,Lucinda Williams,,Lucinda Williams,1988,,0.5895,False,,,,,,pendiente
+ebee93fc21,829,26,Bandas sonoras,Bandas sonoras,Anglosajón,Various Artists,,2001: A Space Odyssey,1968,,0.5861,False,,,,,,pendiente
+6b92ec0c7c,830,78,Latinoamérica,Pop,Latinoamérica,Roberto Carlos,,Roberto Carlos,1971,Brasil,0.584,False,,,,,,pendiente
+a052f21b74,831,29,Europa no anglosajona,Pop,Europa no anglosajona,Robyn,,Honey,2018,,0.582,False,,,,,,pendiente
+a1d38ed003,832,70,Soul/R&B,Soul,Anglosajón,Ray Charles,,The Birth of Soul,1991,,0.582,False,,,,,,pendiente
+62f8768446,833,71,Soul/R&B,R&B,Anglosajón,Solange,,When I Get Home,2019,,0.5809,False,,,,,,pendiente
+902e2037df,834,24,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Piano Concertos,1967,,0.58,False,Concierto para piano,instrumental,n.º 20 en re menor: I. Allegro / n.º 21 en do mayor: II. Andante / n.º 23 en la mayor: II. Adagio,,,pendiente
+b1f44cbb86,835,22,Caribe,Reggae,Caribe,Augustus Pablo,,East of the River Nile,1977,,0.5793,False,,,,,,pendiente
+d5afb78365,836,72,Soul/R&B,Soul,Anglosajón,Solomon Burke,,Rock 'n Soul,1964,,0.5782,False,,,,,,pendiente
+884f1a2911,837,56,Blues/folk/country,Country,Anglosajón,The Louvin Brothers,,Tragic Songs of Life,1956,,0.5767,False,,,,,,pendiente
+7f71fec0ad,838,57,Electrónica,Electrónica,Anglosajón,Jeff Mills,,Waveform Transmission Vol. 1,1992,,0.576,False,,,,,,pendiente
+bc463b64c3,839,79,Latinoamérica,Folk,Latinoamérica,Natalia Lafourcade,,Hasta la raíz,2015,México,0.576,False,,,,,,pendiente
+0a9de0a78d,840,80,Latinoamérica,Bossa nova,Latinoamérica,Baden Powell & Vinicius de Moraes,,Os Afro-Sambas,1966,Brasil,0.576,False,,,,,,pendiente
+bf16308386,841,81,Latinoamérica,Salsa,Latinoamérica,Larry Harlow,,Brujería,1971,,0.576,False,,,,,,pendiente
+3349bd6658,842,73,Soul/R&B,Soul,Anglosajón,Bill Withers,,Still Bill,1972,,0.569,False,,,,,,pendiente
+2681f1794c,843,82,Latinoamérica,Samba,Latinoamérica,Paulinho da Viola,,A Dança da Solidão,1972,Brasil,0.568,False,,,,,,pendiente
+04aabc9276,844,57,Blues/folk/country,Blues,Anglosajón,Champion Jack Dupree,,Blues from the Gutter,1959,,0.5667,False,,,,,,pendiente
+435ad3530e,845,58,Blues/folk/country,Blues,Anglosajón,Willie Dixon,,I Am the Blues,1970,,0.566,False,,,,,,pendiente
+65628ae4cb,846,1,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Khaled,,Khaled,1992,Argelia,0.5628,False,,,,,,pendiente
+220b0ad372,847,9,África,Músicas del mundo,África,Orchestra Baobab,,Pirates Choice,1982,Senegal,0.5627,False,,,,,,pendiente
+e81cbd4022,848,63,Jazz,Jazz,Anglosajón,Pat Metheny,,Bright Size Life,1976,,0.56,False,,,,,,pendiente
+3794346d86,849,83,Latinoamérica,Rock,Latinoamérica,Erasmo Carlos,,"Carlos, Erasmo",1971,Brasil,0.56,False,,,,,,pendiente
+2d0ae55cdb,850,84,Latinoamérica,Salsa,Latinoamérica,Fania All-Stars,,"Live at the Cheetah, Vol. 1",1972,,0.56,False,,,,,,pendiente
+72cf3ce40e,851,25,Clásica,Clásica,Anglosajón,,Britten,Britten: Peter Grimes,1958,,0.56,False,Ópera,inglés,Interludio I: Dawn / Interludio IV: Storm / Acto III: escena de la locura de Grimes,,,pendiente
+35dc535c0c,852,64,Jazz,Jazz,Anglosajón,Jimmy Smith,,A New Sound... A New Star...,1956,,0.552,False,,,,,,pendiente
+7ee343c143,853,85,Latinoamérica,MPB,Latinoamérica,Luiz Melodia,,Pérola Negra,1973,Brasil,0.552,False,,,,,,pendiente
+b6337958b3,854,74,Soul/R&B,Soul,Anglosajón,Otis Redding,,Complete & Unbelievable: The Otis Redding Dictionary of Soul,1966,,0.5503,False,,,,,,pendiente
+a13fe4053b,855,30,Europa no anglosajona,Electrónica,Europa no anglosajona,Fever Ray,,Plunge,2017,,0.5475,False,,,,,,pendiente
+03afe83f7a,856,58,Electrónica,Electrónica,Anglosajón,Plastikman,,Sheet One,1993,,0.544,False,,,,,,pendiente
+d6315cb0db,857,65,Jazz,Jazz,Anglosajón,Jan Garbarek,,Afric Pepperbird,1970,,0.544,False,,,,,,pendiente
+d4247fb6fb,858,86,Latinoamérica,MPB,Latinoamérica,Karnak,,Karnak,1995,Brasil,0.544,False,,,,,,pendiente
+57c10f7d47,859,87,Latinoamérica,Samba,Latinoamérica,Dorival Caymmi,,Caymmi e Seu Violão,1959,Brasil,0.544,False,,,,,,pendiente
+0b85b46a48,860,88,Latinoamérica,Salsa,Latinoamérica,Tito Puente,,Para los rumberos,1972,,0.544,False,,,,,,pendiente
+c5e6ce412c,861,23,Caribe,Reggae,Caribe,Dr. Alimantado,,Best Dressed Chicken in Town,1978,,0.544,False,,,,,,pendiente
+49d386a0c6,862,26,Clásica,Clásica,Anglosajón,,Reich,Reich: Music for 18 Musicians,1978,,0.54,False,Minimalismo,instrumental,Pulses / Section III / Section VI,,,pendiente
+8796cbb1d9,863,59,Blues/folk/country,Blues,Anglosajón,Sonny Boy Williamson II,,Down and Out Blues,1959,,0.5395,False,,,,,,pendiente
+908e8ebebd,864,31,Europa no anglosajona,Electrónica,Europa no anglosajona,Ricardo Villalobos,,Alcachofa,2003,,0.5377,False,,,,,,pendiente
+806e36468b,865,66,Jazz,Jazz,Anglosajón,Woody Herman,,The Thundering Herds,1945,,0.536,False,,,,,,pendiente
+c5cb3839f1,866,89,Latinoamérica,Rock,Latinoamérica,Arnaldo Baptista,,Lóki?,1974,Brasil,0.536,False,,,,,,pendiente
+ac71939eff,867,67,Jazz,Jazz,Anglosajón,Betty Carter,,The Audience with Betty Carter,1979,,0.5328,False,,,,,,pendiente
+0bf5ae0137,868,24,Caribe,Reggae,Caribe,The Mighty Diamonds,,Right Time,1976,,0.5312,False,,,,,,pendiente
+fd132ff154,869,90,Latinoamérica,Pop,Latinoamérica,Roberto Carlos,,Em ritmo de aventura,1967,Brasil,0.528,False,,,,,,pendiente
+7ae0639163,870,91,Latinoamérica,Salsa,Latinoamérica,Joe Arroyo y La Verdad,,Musa original,1986,,0.528,False,,,,,,pendiente
+5716051fb3,871,25,Caribe,Reggae,Caribe,U-Roy,,Version Galore,1971,,0.528,False,,,,,,pendiente
+b35497894d,872,75,Soul/R&B,Soul,Anglosajón,Aretha Franklin,,"Young, Gifted and Black",1972,,0.5265,False,,,,,,pendiente
+7bb5f6ae67,873,92,Latinoamérica,MPB,Latinoamérica,Elis Regina,,Elis,1972,Brasil,0.524,False,,,,,,pendiente
+d6db0f712b,874,59,Electrónica,Electrónica,Anglosajón,Disclosure,,Settle,2013,,0.5227,False,,,,,,pendiente
+1f780373fc,875,32,Europa no anglosajona,Folk,Europa no anglosajona,Jacques Brel,,Brel,1977,Bélgica,0.5227,False,,,,,,pendiente
+e4b66fc38f,876,93,Latinoamérica,MPB,Latinoamérica,Elis Regina,,Falso Brilhante,1976,Brasil,0.52,False,,,,,,pendiente
+adfbeb5189,877,27,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Horn Concertos,1953,,0.52,False,Concierto,instrumental,n.º 4: III. Rondo / n.º 3: II. Romanza / n.º 2: III. Rondo,,,pendiente
+f3684dcdd8,878,33,Europa no anglosajona,Flamenco,Europa no anglosajona,Pata Negra,,Blues de la frontera,1988,España,0.517,False,,,,,,pendiente
+c2fd8c4e73,879,60,Electrónica,Electrónica,Anglosajón,Masters at Work,,The Album,1993,,0.512,False,,,,,,pendiente
+d2a636da26,880,94,Latinoamérica,Salsa,Latinoamérica,Rubén Blades y Seis del Solar,,Buscando América,1984,,0.512,False,,,,,,pendiente
+6d548657d0,881,76,Soul/R&B,R&B,Anglosajón,Sade,,Love Deluxe,1992,,0.508,False,,,,,,pendiente
+1d153bd727,882,34,Europa no anglosajona,Folk,Europa no anglosajona,Joan Manuel Serrat,,Mediterráneo,1971,España,0.5073,False,,,,,,pendiente
+4305101fd8,883,60,Blues/folk/country,Blues,Anglosajón,Otis Rush,,"Right Place, Wrong Time",1976,,0.507,False,,,,,,pendiente
+2bc53c537c,884,61,Blues/folk/country,Blues,Anglosajón,Hound Dog Taylor and the HouseRockers,,Hound Dog Taylor and the HouseRockers,1971,,0.5068,False,,,,,,pendiente
+97e4c81bc6,885,35,Europa no anglosajona,Rock,Europa no anglosajona,PFM,,Storia di un minuto,1972,Italia,0.5068,False,,,,,,pendiente
+ca9899bcde,886,77,Soul/R&B,Soul,Anglosajón,The Meters,,Look-Ka Py Py,1970,,0.505,False,,,,,,pendiente
+a20e6a1730,887,95,Latinoamérica,Funk,Latinoamérica,Banda Black Rio,,Maria Fumaça,1977,Brasil,0.504,False,,,,,,pendiente
+45f919c38f,888,36,Europa no anglosajona,Rock,Europa no anglosajona,Ton Steine Scherben,,Keine Macht für Niemand,1972,Alemania,0.5032,False,,,,,,pendiente
+b593904e4d,889,10,África,Músicas del mundo,África,Ladysmith Black Mambazo,,Shaka Zulu,1987,,0.5008,False,,,,,,pendiente
+f73467af83,890,44,Pop global,Pop,Anglosajón,Frank Sinatra,,September Of My Years,1965,,0.5,False,,,,,,pendiente
+65d54c29c6,891,62,Blues/folk/country,Folk,Anglosajón,Tom Waits,,Closing Time,1973,,0.5,False,,,,,,pendiente
+61fff6bd11,892,45,Pop global,Pop,Anglosajón,Todd Rundgren,,Todd,1974,,0.5,False,,,,,,pendiente
+f349d1c39d,893,61,Electrónica,Electrónica,Anglosajón,Aphex Twin,,Drukqs,2001,,0.5,False,,,,,,pendiente
+9bc2b9f0a9,894,62,Electrónica,Electrónica,Anglosajón,Goldfrapp,,Black Cherry,2003,,0.5,False,,,,,,pendiente
+825dc71193,895,63,Electrónica,Electrónica,Anglosajón,Crystal Castles,,Crystal Castles,2008,,0.5,False,,,,,,pendiente
+ad64c385b9,896,64,Electrónica,Pop,Anglosajón,Metronomy,,Nights Out,2008,,0.5,False,,,,,,pendiente
+6834a649d2,897,28,Clásica,Clásica,Anglosajón,,Albéniz,Albéniz: Iberia,,,0.5,False,Música para piano,instrumental,Evocación / El Albaicín / Triana,,,pendiente
+80bcb9db48,898,29,Clásica,Clásica,Anglosajón,,L. Andriessen,L. Andriessen: Writing to Vermeer,,,0.5,False,,,,,,pendiente
+eee380f0f9,899,30,Clásica,Clásica,Anglosajón,,Atterberg,Atterberg: Cello Concerto,,,0.5,False,,,,,,pendiente
+51b5078e47,900,31,Clásica,Clásica,Anglosajón,,Bach,Bach: Brandenburg Concertos,,,0.5,False,,,,,,pendiente
+b296e5d2bb,901,32,Clásica,Clásica,Anglosajón,,Bach,Bach: Concerto for Two Violins BWV1043,,,0.5,False,,,,,,pendiente
+a749ae4d0a,902,33,Clásica,Clásica,Anglosajón,,Bach,Bach: Orchestral Suites,,,0.5,False,,,,,,pendiente
+f1b1c7bdcf,903,34,Clásica,Clásica,Anglosajón,,Bach,Bach: The Well-Tempered Clavier,,,0.5,False,,,,,,pendiente
+ab136465c7,904,35,Clásica,Clásica,Anglosajón,,Bach,Bach: Organ Music,,,0.5,False,,,,,,pendiente
+aab30ca122,905,36,Clásica,Clásica,Anglosajón,,Bach/Siloti,Bach/Siloti: Adagio BWV564,,,0.5,False,,,,,,pendiente
+e2d8075f11,906,37,Clásica,Clásica,Anglosajón,,Bartók,Bartók: Concerto for Orchestra,,,0.5,False,,,,,,pendiente
+6e576baf6c,907,38,Clásica,Clásica,Anglosajón,,Bartók,"Bartók: Music for Strings, Percussion and Celesta",,,0.5,False,,,,,,pendiente
+d3c08325be,908,39,Clásica,Clásica,Anglosajón,,Bartók,Bartók: String Quartets,,,0.5,False,,,,,,pendiente
+aa30834793,909,40,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Symphonies,,,0.5,False,,,,,,pendiente
+558e0dc96f,910,41,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Symphony No. 4,,,0.5,False,,,,,,pendiente
+c5aeeadca1,911,42,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Symphony No. 5,,,0.5,False,,,,,,pendiente
+2da8ece821,912,43,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Symphonies Nos. 5 & 7,,,0.5,False,,,,,,pendiente
+d657785066,913,44,Clásica,Clásica,Anglosajón,,Beethoven,Beethoven: Symphony No. 9,,,0.5,False,,,,,,pendiente
+879a99101e,914,45,Clásica,Clásica,Anglosajón,,Berg,Berg: Piano Sonata Op. 1,,,0.5,False,,,,,,pendiente
+023ef573e0,915,46,Clásica,Clásica,Anglosajón,,Berlioz,Berlioz: Roméo et Juliette,,,0.5,False,,,,,,pendiente
+385a6961ed,916,47,Clásica,Clásica,Anglosajón,,Berlioz,Berlioz: Symphonie fantastique,,,0.5,False,,,,,,pendiente
+41304b0236,917,48,Clásica,Clásica,Anglosajón,,Bernstein,Bernstein: Mass,,,0.5,False,,,,,,pendiente
+304c8222a5,918,49,Clásica,Clásica,Anglosajón,,Brahms,Brahms: Symphonies,,,0.5,False,,,,,,pendiente
+8aad60472c,919,50,Clásica,Clásica,Anglosajón,,Brahms,Brahms: Symphony No. 1,,,0.5,False,,,,,,pendiente
+6e3a756704,920,51,Clásica,Clásica,Anglosajón,,Brahms,Brahms: Symphony No. 3,,,0.5,False,,,,,,pendiente
+d0823d5f8a,921,52,Clásica,Clásica,Anglosajón,,Brahms,Brahms: Symphony No. 4,,,0.5,False,,,,,,pendiente
+3850a24d2a,922,53,Clásica,Clásica,Anglosajón,,Brahms,Brahms: Double Concerto,,,0.5,False,,,,,,pendiente
+b6b03bf932,923,54,Clásica,Clásica,Anglosajón,,Brahms,Brahms: Piano Quartets,,,0.5,False,,,,,,pendiente
+73777bd81f,924,55,Clásica,Clásica,Anglosajón,,Brahms,Brahms: String Sextet No. 2,,,0.5,False,,,,,,pendiente
+4f4e6a7e26,925,56,Clásica,Clásica,Anglosajón,,Brahms,"Brahms: Piano Pieces Opp. 79, 117-119",,,0.5,False,,,,,,pendiente
+3b2e55f5d7,926,57,Clásica,Clásica,Anglosajón,,Britten,Britten: String Quartets Nos. 2 & 3,,,0.5,False,,,,,,pendiente
+5a899e00da,927,58,Clásica,Clásica,Anglosajón,,Bruckner,Bruckner: Symphonies,,,0.5,False,,,,,,pendiente
+d1b7dbc68f,928,59,Clásica,Clásica,Anglosajón,,Bruckner,Bruckner: Symphony No. 8,,,0.5,False,,,,,,pendiente
+ab1000fe11,929,60,Clásica,Clásica,Anglosajón,,Charpentier,Charpentier: Le reniement de St Pierre,,,0.5,False,,,,,,pendiente
+cb8465c4ef,930,61,Clásica,Clásica,Anglosajón,,Chopin,Chopin: Piano Sonata No. 3,,,0.5,False,,,,,,pendiente
+b8c4276214,931,62,Clásica,Clásica,Anglosajón,,Chopin,Chopin: Preludes,,,0.5,False,,,,,,pendiente
+c4611f0a15,932,63,Clásica,Clásica,Anglosajón,,Debussy,Debussy: La mer,,,0.5,False,,,,,,pendiente
+a5d83f6939,933,64,Clásica,Clásica,Anglosajón,,Debussy,Debussy: Préludes,,,0.5,False,,,,,,pendiente
+bd439468ce,934,65,Clásica,Clásica,Anglosajón,,"Debussy, Fauré","Debussy, Fauré: Mélodies",,,0.5,False,,,,,,pendiente
+7fb203e47c,935,66,Clásica,Clásica,Anglosajón,,Debussy,Debussy: Pelléas et Mélisande,,,0.5,False,,,,,,pendiente
+8da90bc9e0,936,67,Clásica,Clásica,Anglosajón,,Dutilleux,Dutilleux: Orchestral Works,,,0.5,False,,,,,,pendiente
+0e1abd0efc,937,68,Clásica,Clásica,Anglosajón,,Dvořák,Dvořák: Symphonies,,,0.5,False,,,,,,pendiente
+a258e928da,938,69,Clásica,Clásica,Anglosajón,,Dvořák,Dvořák: Piano Trio No. 3,,,0.5,False,,,,,,pendiente
+286ffbdb4c,939,70,Clásica,Clásica,Anglosajón,,Elgar,"Elgar: Symphony No. 1, Falstaff",,,0.5,False,,,,,,pendiente
+a39296883a,940,71,Clásica,Clásica,Anglosajón,,Elgar,"Elgar: Violin Concerto, Cello Concerto",,,0.5,False,,,,,,pendiente
+8d994f1c69,941,72,Clásica,Clásica,Anglosajón,,Elgar,Elgar: Enigma Variations,,,0.5,False,,,,,,pendiente
+b61b6e1669,942,73,Clásica,Clásica,Anglosajón,,Enescu,Enescu: Oedipe,,,0.5,False,,,,,,pendiente
+709dde76e6,943,74,Clásica,Clásica,Anglosajón,,Falla,Falla: El sombrero de tres picos,,,0.5,False,,,,,,pendiente
+1651ad0b30,944,75,Clásica,Clásica,Anglosajón,,Fauré,Fauré: Choral Works,,,0.5,False,,,,,,pendiente
+49fe011904,945,76,Clásica,Clásica,Anglosajón,,Franck,Franck: Violin Sonata (cello version),,,0.5,False,,,,,,pendiente
+b209bb1b13,946,77,Clásica,Clásica,Anglosajón,,Goldenthal,Goldenthal: Fire Water Paper,,,0.5,False,,,,,,pendiente
+462fd9f1dc,947,78,Clásica,Clásica,Anglosajón,,Handel,Handel: Concerti grossi Op. 6,,,0.5,False,,,,,,pendiente
+3fe39e0e3b,948,79,Clásica,Clásica,Anglosajón,,Haydn,Haydn: 'Paris' Symphonies,,,0.5,False,,,,,,pendiente
+d0c5395aa9,949,80,Clásica,Clásica,Anglosajón,,P. Henry,P. Henry: Apocalypse de Jean,,,0.5,False,,,,,,pendiente
+8942ba9a2d,950,81,Clásica,Clásica,Anglosajón,,Humperdinck,Humperdinck: Hänsel und Gretel,,,0.5,False,,,,,,pendiente
+bd17e18ffb,951,82,Clásica,Clásica,Anglosajón,,Josquin,Josquin: Masses,,,0.5,False,,,,,,pendiente
+65a705d09b,952,83,Clásica,Clásica,Anglosajón,,Kodály,Kodály: Cello Sonatas,,,0.5,False,,,,,,pendiente
+f5ecbb58ef,953,84,Clásica,Clásica,Anglosajón,,Korngold,Korngold: Between Two Worlds,,,0.5,False,,,,,,pendiente
+f5b2ed8d7b,954,85,Clásica,Clásica,Anglosajón,,Lassus,Lassus: Lamentations of Jeremiah,,,0.5,False,,,,,,pendiente
+5af4e2fee6,955,86,Clásica,Clásica,Anglosajón,,Liszt,Liszt: A Faust Symphony,,,0.5,False,,,,,,pendiente
+4f89c2e94e,956,87,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphonies,,,0.5,False,,,,,,pendiente
+f034603cba,957,88,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphonies Nos. 1-4,,,0.5,False,,,,,,pendiente
+ba31588741,958,89,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphony No. 4,,,0.5,False,,,,,,pendiente
+bc4d1caf06,959,90,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphony No. 5,,,0.5,False,,,,,,pendiente
+dba227b13e,960,91,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphony No. 6,,,0.5,False,,,,,,pendiente
+bb98cfc725,961,92,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphony No. 9,,,0.5,False,,,,,,pendiente
+be28f89b35,962,93,Clásica,Clásica,Anglosajón,,Mahler,Mahler: Symphony No. 10,,,0.5,False,,,,,,pendiente
+66fb16cf37,963,94,Clásica,Clásica,Anglosajón,,Mantovani,Mantovani: Le sette chiese,,,0.5,False,,,,,,pendiente
+b8568b2dbf,964,95,Clásica,Clásica,Anglosajón,,Messiaen,Messiaen: Turangalîla-Symphonie,,,0.5,False,,,,,,pendiente
+824fb4cc7d,965,96,Clásica,Clásica,Anglosajón,,Messiaen,Messiaen: Vingt regards sur l'Enfant-Jésus,,,0.5,False,,,,,,pendiente
+4df48cf696,966,97,Clásica,Clásica,Anglosajón,,Morricone,Morricone: Gabriel's Oboe (The Mission),,,0.5,False,,,,,,pendiente
+6980a1e186,967,98,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Symphonies Nos. 40 & 41,,,0.5,False,,,,,,pendiente
+12308ebcd7,968,99,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Concerto for Two Pianos K365,,,0.5,False,,,,,,pendiente
+0ce71167fd,969,100,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Sonata for Two Pianos K448,,,0.5,False,,,,,,pendiente
+eabff77009,970,101,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Requiem,,,0.5,False,,,,,,pendiente
+b1f91eaadb,971,102,Clásica,Clásica,Anglosajón,,Mozart,Mozart: Don Giovanni,,,0.5,False,,,,,,pendiente
+1e96d42a58,972,103,Clásica,Clásica,Anglosajón,,Myaskovsky,Myaskovsky: Symphonies,,,0.5,False,,,,,,pendiente
+630ef61314,973,104,Clásica,Clásica,Anglosajón,,Muhly,Muhly: Mothertongue,,,0.5,False,,,,,,pendiente
+6ee9a6e811,974,105,Clásica,Clásica,Anglosajón,,Nancarrow,Nancarrow: Studies for Player Piano,,,0.5,False,,,,,,pendiente
+b735911174,975,106,Clásica,Clásica,Anglosajón,,Nørgård,Nørgård: Symphony No. 3,,,0.5,False,,,,,,pendiente
+34232e6beb,976,107,Clásica,Clásica,Anglosajón,,Paganini,Paganini: 24 Caprices,,,0.5,False,,,,,,pendiente
+9d4037d882,977,108,Clásica,Clásica,Anglosajón,,Pärt,Pärt: In principio,,,0.5,False,,,,,,pendiente
+cbf6c1026e,978,109,Clásica,Clásica,Anglosajón,,Praetorius,Praetorius: Mass for Christmas Morning,,,0.5,False,,,,,,pendiente
+2eedd9b080,979,110,Clásica,Clásica,Anglosajón,,Prokofiev,Prokofiev: Symphonies,,,0.5,False,,,,,,pendiente
+e3f7bae6ba,980,111,Clásica,Clásica,Anglosajón,,Prokofiev,"Prokofiev: Piano Concerto No. 5, Sonata No. 8",,,0.5,False,,,,,,pendiente
+c7fdce9eb6,981,112,Clásica,Clásica,Anglosajón,,Prokofiev,Prokofiev: The Love for Three Oranges,,,0.5,False,,,,,,pendiente
+ee865c9a69,982,113,Clásica,Clásica,Anglosajón,,Purcell,Purcell: Complete Anthems and Services,,,0.5,False,,,,,,pendiente
+a5ee319b5f,983,114,Clásica,Clásica,Anglosajón,,Rachmaninov,Rachmaninov: Symphony No. 3,,,0.5,False,,,,,,pendiente
+20eba448dd,984,115,Clásica,Clásica,Anglosajón,,Rachmaninov,Rachmaninov: Symphonic Dances,,,0.5,False,,,,,,pendiente
+c631bfd0f4,985,116,Clásica,Clásica,Anglosajón,,Rachmaninov,Rachmaninov: Rachmaninov plays Rachmaninov,,,0.5,False,,,,,,pendiente
+f8d5fa1e07,986,117,Clásica,Clásica,Anglosajón,,Rachmaninov,Rachmaninov: Vespers,,,0.5,False,,,,,,pendiente
+a45d0ee2c1,987,118,Clásica,Clásica,Anglosajón,,Rameau,Rameau: Une symphonie imaginaire,,,0.5,False,,,,,,pendiente
+d0c5974bb6,988,119,Clásica,Clásica,Anglosajón,,Rautavaara,Rautavaara: Cantus Arcticus,,,0.5,False,,,,,,pendiente
+06dd32bc45,989,120,Clásica,Clásica,Anglosajón,,Ravel,Ravel: Piano Concerto for the Left Hand,,,0.5,False,,,,,,pendiente
+6d9d22148d,990,121,Clásica,Clásica,Anglosajón,,Ravel,Ravel: Daphnis et Chloé,,,0.5,False,,,,,,pendiente
+f7b1b4b839,991,122,Clásica,Clásica,Anglosajón,,Reich,Reich: Different Trains,,,0.5,False,,,,,,pendiente
+73cdb23206,992,123,Clásica,Clásica,Anglosajón,,Reich,"Reich: Different Trains, Triple Quartet",,,0.5,False,,,,,,pendiente
+4c2f05ee32,993,124,Clásica,Clásica,Anglosajón,,M. Richter,M. Richter: 24 Postcards in Full Colour,,,0.5,False,,,,,,pendiente
+525b003c0f,994,125,Clásica,Clásica,Anglosajón,,Saint-Saëns,Saint-Saëns: Piano Concerto No. 4,,,0.5,False,,,,,,pendiente
+9a7731339e,995,126,Clásica,Clásica,Anglosajón,,Salonen,Salonen: Wing on Wing,,,0.5,False,,,,,,pendiente
+a531fedf80,996,127,Clásica,Clásica,Anglosajón,,Schubert,"Schubert: Symphonies Nos. 5, 6, 8, 9",,,0.5,False,,,,,,pendiente
+fd436cca76,997,128,Clásica,Clásica,Anglosajón,,Schubert,Schubert: Symphony No. 8,,,0.5,False,,,,,,pendiente
+59d1552957,998,129,Clásica,Clásica,Anglosajón,,Schubert,Schubert: Symphonies Nos. 8 & 9,,,0.5,False,,,,,,pendiente
+e551716694,999,130,Clásica,Clásica,Anglosajón,,Schubert,Schubert: Symphony No. 9 'Great',,,0.5,False,,,,,,pendiente
+b59cca4f45,1000,96,Latinoamérica,Salsa,Latinoamérica,Orchestra Harlow,,Salsa,1974,,0.496,False,,,,,,pendiente
+16ba0fe02d,1001,68,Jazz,Jazz,Anglosajón,Billie Holiday,,Billie Holiday at JATP,1945,,0.488,False,,,,,,pendiente
+0846a30a2f,1002,97,Latinoamérica,Rock,Latinoamérica,Legião Urbana,,Legião Urbana,1985,Brasil,0.488,False,,,,,,pendiente
+11015f71cc,1003,69,Jazz,Jazz,Anglosajón,Sarah Vaughan,,Sarah Vaughan with Clifford Brown,1955,,0.4827,False,,,,,,pendiente
+a5db7692f1,1004,65,Electrónica,Electrónica,Anglosajón,Jam & Spoon,,Tripomatic Fairytales 2001,1994,,0.48,False,,,,,,pendiente
+0fcb99cefe,1005,98,Latinoamérica,MPB,Latinoamérica,Tribalistas,,Tribalistas,2002,Brasil,0.48,False,,,,,,pendiente
+e0d0e34b0b,1006,99,Latinoamérica,MPB,Latinoamérica,Chico Buarque,,Meus Caros Amigos,1976,Brasil,0.48,False,,,,,,pendiente
+d8a2888bd3,1007,100,Latinoamérica,Salsa,Latinoamérica,Eddie Palmieri,,The Sun of Latin Music,1974,,0.48,False,,,,,,pendiente
+7bf0f633e3,1008,26,Caribe,Reggae,Caribe,The Upsetters,,Return of Django,1969,,0.48,False,,,,,,pendiente
+d13ed9f6bd,1009,70,Jazz,Jazz,Anglosajón,Krzysztof Komeda,,Astigmatic,1966,Polonia,0.478,False,,,,,,pendiente
+3625e39b9d,1010,101,Latinoamérica,Rock,Latinoamérica,Los Hermanos,,Bloco do Eu Sozinho,2001,Brasil,0.472,False,,,,,,pendiente
+f73e34743e,1011,71,Jazz,Jazz,Anglosajón,Anthony Braxton,,For Alto,1971,,0.4693,False,,,,,,pendiente
+c14e093463,1012,102,Latinoamérica,MPB,Latinoamérica,Gilberto Gil,,Refazenda,1975,Brasil,0.464,False,,,,,,pendiente
+539b61073e,1013,103,Latinoamérica,Salsa,Latinoamérica,The Joe Cuba Sextet,,Wanted Dead or Alive,1966,,0.464,False,,,,,,pendiente
+1c3f45ea9c,1014,27,Caribe,Reggae,Caribe,Gregory Isaacs,,Night Nurse,1982,,0.464,False,,,,,,pendiente
+5f9214aac5,1015,104,Latinoamérica,Rock,Latinoamérica,Os Mutantes,,Mutantes,1969,Brasil,0.456,False,,,,,,pendiente
+65666a01fa,1016,105,Latinoamérica,MPB,Latinoamérica,Gilberto Gil & Jorge Ben,,Gil & Jorge,1975,Brasil,0.4543,False,,,,,,pendiente
+1dac538988,1017,72,Jazz,Jazz,Anglosajón,John Coltrane,,Impressions,1963,,0.448,False,,,,,,pendiente
+39031e305e,1018,106,Latinoamérica,Rock,Latinoamérica,Los Prisioneros,,Corazones,1990,Chile,0.448,False,,,,,,pendiente
+8ae0f0284b,1019,107,Latinoamérica,Rock,Latinoamérica,Raimundos,,Raimundos,1994,Brasil,0.448,False,,,,,,pendiente
+aa6814688c,1020,108,Latinoamérica,Salsa,Latinoamérica,Willie Colón,,Fantasmas,1981,,0.448,False,,,,,,pendiente
+b5b62b7e3d,1021,28,Caribe,Reggae,Caribe,Mikey Dread,,World War III,1980,,0.448,False,,,,,,pendiente
+0ffa9038bc,1022,37,Europa no anglosajona,Electrónica,Europa no anglosajona,The Knife,,Silent Shout,2006,,0.4477,False,,,,,,pendiente
+a962ce77fd,1023,38,Europa no anglosajona,Pop,Europa no anglosajona,Alaska y Dinarama,,Deseo carnal,1984,España,0.4467,False,,,,,,pendiente
+2e13b84b61,1024,73,Jazz,Jazz,Anglosajón,Charlie Haden,,Liberation Music Orchestra,1970,,0.4457,False,,,,,,pendiente
+a6c669d54b,1025,2,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Master Musicians of Jajouka,,Brian Jones Presents the Pipes of Pan at Joujouka,1971,Marruecos,0.4412,False,,,,,,pendiente
+d3336e4f3b,1026,63,Blues/folk/country,Country,Anglosajón,Johnny Cash,,American Recordings,1994,,0.4395,False,,,,,,pendiente
+6d6018062d,1027,109,Latinoamérica,Rock,Latinoamérica,El Mató a un Policía Motorizado,,La síntesis O'Konor,2017,Argentina,0.4384,False,,,,,,pendiente
+df5e66faf3,1028,39,Europa no anglosajona,Rock,Europa no anglosajona,Radio Futura,,"La ley del desierto, la ley del mar",1984,España,0.434,False,,,,,,pendiente
+f7416febf3,1029,64,Blues/folk/country,Country,Anglosajón,Merle Haggard,,Down Every Road,1996,,0.434,False,,,,,,pendiente
+85331ff9a9,1030,110,Latinoamérica,Rock,Latinoamérica,Andrés Calamaro,,El salmón,2000,Argentina,0.432,False,,,,,,pendiente
+0c5e6f202a,1031,111,Latinoamérica,Salsa,Latinoamérica,Willie Rosario,,Infinito,1973,,0.432,False,,,,,,pendiente
+b041a7bae3,1032,29,Caribe,Reggae,Caribe,Various Artists,,Club Ska '67,1967,,0.432,False,,,,,,pendiente
+ebe98636ba,1033,40,Europa no anglosajona,Pop,Europa no anglosajona,Lucio Dalla,,Lucio Dalla,1979,Italia,0.4288,False,,,,,,pendiente
+9d6b23c03b,1034,112,Latinoamérica,Hip-hop,Latinoamérica,Wos,,Caravana,2019,Argentina,0.4282,True,,,,,,pendiente
+ba281b50f1,1035,113,Latinoamérica,Pop,Latinoamérica,Nathy Peluso,,Calambre,2020,Argentina,0.4282,True,,,,,,pendiente
+de61d88759,1036,11,África,Electrónica,África,Sun-El Musician,,Africa to the World,2018,Sudáfrica,0.4282,False,,,,,,pendiente
+dd80998008,1037,12,África,Pop,África,Burna Boy,,African Giant,2019,Nigeria,0.4282,False,,,,,,pendiente
+82a30eb2f5,1038,13,África,Pop,África,Sauti Sol,,Afrikan Sauce,2019,Kenia,0.4282,False,,,,,,pendiente
+7a16470c02,1039,14,África,Pop,África,Black Sherif,,The Villain I Never Was,2022,Ghana,0.4282,False,,,,,,pendiente
+3e1e925495,1040,15,África,Rock,África,Bombino,,Deran,2018,Níger,0.4282,False,,,,,,pendiente
+6b6597b8c6,1041,16,África,Pop,África,Mayra Andrade,,Manga,2019,Cabo Verde,0.4282,False,,,,,,pendiente
+1909efb24c,1042,17,África,Pop,África,Wizkid,,Made in Lagos,2020,Nigeria,0.4282,False,,,,,,pendiente
+2ee1b95b5b,1043,18,África,Músicas del mundo,África,Amadou & Mariam,,La confusion,2017,Malí,0.4282,False,,,,,,pendiente
+4ddc25accc,1044,19,África,Pop,África,Rema,,Rave & Roses,2022,Nigeria,0.4282,False,,,,,,pendiente
+884c444811,1045,20,África,Músicas del mundo,África,Asake,,Work of Art,2023,Nigeria,0.4282,False,,,,,,pendiente
+1b1bacb1eb,1046,21,África,Músicas del mundo,África,Davido,,Timeless,2023,Nigeria,0.4282,False,,,,,,pendiente
+587c69d781,1047,22,África,Músicas del mundo,África,Koffi Olomide,,V12,2017,R. D. del Congo,0.4282,False,,,,,,pendiente
+6293cbfed5,1048,23,África,Músicas del mundo,África,Tems,,For Broken Ears,2020,Nigeria,0.4282,False,,,,,,pendiente
+d7a9063ea1,1049,24,África,Músicas del mundo,África,Kabza De Small,,KOA,2020,Sudáfrica,0.4282,False,,,,,,pendiente
+7e897f4379,1050,4,Asia del Sur,Músicas del mundo,Asia del Sur,Arooj Aftab,,Vulture Prince,2021,Pakistán,0.4282,True,,,,,,pendiente
+c6221d8971,1051,114,Latinoamérica,Rock,Latinoamérica,Blitz,,As Aventuras da Blitz,1982,Brasil,0.424,False,,,,,,pendiente
+f34989ef11,1052,74,Jazz,Jazz,Anglosajón,Kamasi Washington,,Heaven and Earth,2018,,0.4234,False,,,,,,pendiente
+b514375180,1053,41,Europa no anglosajona,Folk,Europa no anglosajona,Fabrizio De André,,Crêuza de mä,1984,Italia,0.4217,False,,,,,,pendiente
+1f244368ee,1054,30,Caribe,Reggae,Caribe,Bunny Wailer,,Blackheart Man,1976,,0.421,False,,,,,,pendiente
+172345ec16,1055,42,Europa no anglosajona,Electrónica,Europa no anglosajona,Air,,The Virgin Suicides,2000,,0.4198,False,,,,,,pendiente
+a369b58bfb,1056,75,Jazz,Jazz,Anglosajón,Dizzy Gillespie,,Shaw 'Nuff,1945,,0.416,False,,,,,,pendiente
+ff6b0a3f02,1057,115,Latinoamérica,Rock,Latinoamérica,Molotov,,¿Dónde jugarán las niñas?,1997,México,0.416,False,,,,,,pendiente
+7b644533ab,1058,116,Latinoamérica,Soul,Latinoamérica,Tim Maia,,Racional Vol. 2,1976,Brasil,0.416,False,,,,,,pendiente
+5954bf11f0,1059,117,Latinoamérica,Salsa,Latinoamérica,Bobby Valentín,,Soy boricua,1972,,0.416,False,,,,,,pendiente
+e2e0b1edd1,1060,31,Caribe,Reggae,Caribe,Marcia Griffiths,,Naturally,1978,,0.416,False,,,,,,pendiente
+1fc7dcba6c,1061,3,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Rachid Taha,,Diwan,1998,Argelia,0.4143,False,,,,,,pendiente
+53dd2b7ec6,1062,76,Jazz,Jazz,Anglosajón,Jan Johansson,,Jazz på svenska,1964,Suecia,0.414,False,,,,,,pendiente
+28fdf59f8c,1063,46,Pop global,Pop,Anglosajón,Grimes,,Art Angels,2015,,0.4135,False,,,,,,pendiente
+d6fa336710,1064,65,Blues/folk/country,Country,Anglosajón,Gram Parsons,,GP,1973,,0.4125,False,,,,,,pendiente
+6a8f446084,1065,43,Europa no anglosajona,Rock,Europa no anglosajona,Los Planetas,,Una semana en el motor de un autobús,1998,España,0.4125,False,,,,,,pendiente
+a4e9074fa5,1066,66,Blues/folk/country,Folk,Anglosajón,Joanna Newsom,,Have One On Me,2010,,0.411,False,,,,,,pendiente
+2dd6c4eb3e,1067,44,Europa no anglosajona,Rock,Europa no anglosajona,Sigur Rós,,( ),2002,,0.4093,False,,,,,,pendiente
+f2622df95e,1068,77,Jazz,Jazz,Anglosajón,Lennie Tristano,,Tristano,1955,,0.408,False,,,,,,pendiente
+68e6a3de2b,1069,118,Latinoamérica,MPB,Latinoamérica,Walter Franco,,Revolver,1975,Brasil,0.408,False,,,,,,pendiente
+b35afa429c,1070,78,Jazz,Rock,Anglosajón,Kamasi Washington,,The Epic,2015,,0.4052,False,,,,,,pendiente
+f41ea4c6c0,1071,45,Europa no anglosajona,Rock,Europa no anglosajona,Neu!,,Neu!,1972,,0.4025,False,,,,,,pendiente
+3f8b503bec,1072,47,Pop global,Pop,Anglosajón,Carly Rae Jepsen,,E*MO*TION,2015,,0.402,False,,,,,,pendiente
+ff279738ea,1073,46,Europa no anglosajona,Hip-hop,Europa no anglosajona,MC Solaar,,Prose combat,1994,Francia,0.4015,False,,,,,,pendiente
+3a98d8bc7e,1074,78,Soul/R&B,Funk,Anglosajón,The Incredible Bongo Band,,Bongo Rock,1973,,0.4,False,,,,,,pendiente
+fd7a524e91,1075,79,Jazz,Funk,Anglosajón,Jamiroquai,,Emergency On Planet Earth,1993,,0.4,False,,,,,,pendiente
+e12fbabb8a,1076,67,Blues/folk/country,Blues,Anglosajón,Muddy Waters,,McKinley Morganfield A.K.A. Muddy Waters,1971,,0.4,False,,,,,,pendiente
+1e55b2a357,1077,68,Blues/folk/country,Blues,Anglosajón,Muddy Waters,,The Best of Muddy Waters,1958,,0.4,False,,,,,,pendiente
+400dec1f03,1078,69,Blues/folk/country,Blues,Anglosajón,Charley Patton,,Founder of the Delta Blues,1970,,0.4,False,,,,,,pendiente
+5bbaafd7ed,1079,70,Blues/folk/country,Blues,Anglosajón,Little Walter,,Boss Blues Harmonica,1972,,0.4,False,,,,,,pendiente
+584d07e131,1080,71,Blues/folk/country,Blues,Anglosajón,Junior Wells,,Hoodoo Man Blues,1965,,0.4,False,,,,,,pendiente
+15230c17a6,1081,72,Blues/folk/country,Blues,Anglosajón,Howlin' Wolf,,Chester Burnett A.K.A. Howlin' Wolf,1972,,0.4,False,,,,,,pendiente
+6cb720e7e6,1082,73,Blues/folk/country,Blues,Anglosajón,Albert King,,Live Wire/Blues Power,1968,,0.4,False,,,,,,pendiente
+df21077184,1083,74,Blues/folk/country,Blues,Anglosajón,Freddie King,,Hide Away,1969,,0.4,False,,,,,,pendiente
+06adf452ae,1084,75,Blues/folk/country,Blues,Anglosajón,"Bobby ""Blue"" Bland",,Two Steps from the Blues,1961,,0.4,False,,,,,,pendiente
+7ffac62341,1085,76,Blues/folk/country,Blues,Anglosajón,Leroy Carr,,Blues Before Sunrise,1962,,0.4,False,,,,,,pendiente
+0fa85a7530,1086,77,Blues/folk/country,Blues,Anglosajón,Muddy Waters,,Down on Stovall's Plantation,1966,,0.4,False,,,,,,pendiente
+a7b6d4b0cc,1087,78,Blues/folk/country,Blues,Anglosajón,Elmore James,,The Original Flair & Meteor Sides,1984,,0.4,False,,,,,,pendiente
+07324d130a,1088,119,Latinoamérica,Pop,Latinoamérica,Carlos Vives,,El rock de mi pueblo,2004,Colombia,0.4,False,,,,,,pendiente
+a771fddd32,1089,120,Latinoamérica,MPB,Latinoamérica,Arrigo Barnabé,,Clara Crocodilo,1980,Brasil,0.4,False,,,,,,pendiente
+585c1792a3,1090,121,Latinoamérica,Salsa,Latinoamérica,Gilberto Santa Rosa,,Intenso,2001,,0.4,False,,,,,,pendiente
+78dec630c2,1091,32,Caribe,Reggae,Caribe,Dillinger,,CB 200,1976,,0.4,False,,,,,,pendiente
+27de494902,1092,80,Jazz,Jazz,Anglosajón,"Louis Prima, Keely Smith, Sam Butera And The Witnesses",,The Wildest!,1956,,0.4,False,,,,,,pendiente
+8dee5f4535,1093,122,Latinoamérica,Jazz,Latinoamérica,Sabu Martinez,,Palo Congo,1957,,0.4,False,,,,,,pendiente
+26634ce3ce,1094,123,Latinoamérica,Salsa,Latinoamérica,Machito And His Orchestra,,Kenya (Afro Cuban Jazz),1958,,0.4,False,,,,,,pendiente
+56603c5466,1095,81,Jazz,Jazz,Anglosajón,Sarah Vaughan And Her Trio,,Sarah Vaughan At Mister Kelly's,1958,,0.4,False,,,,,,pendiente
+dbfaac8a35,1096,5,Asia del Sur,Músicas del mundo,Asia del Sur,Ravi Shankar,,The Sounds Of India,1958,,0.4,False,,,,,,pendiente
+f213ba97c1,1097,82,Jazz,Jazz,Anglosajón,Ella Fitzgerald,,Ella Fitzgerald Sings The George And Ira Gershwin Song Books,1959,,0.4,False,,,,,,pendiente
+f7177d5769,1098,25,África,Músicas del mundo,África,Miriam Makeba,,Miriam Makeba,1960,,0.4,False,,,,,,pendiente
+374a348aa0,1099,83,Jazz,Jazz,Anglosajón,Jimmy Smith,,Back At The Chicken Shack,1963,,0.4,False,,,,,,pendiente
+c54c7288d2,1100,48,Pop global,Pop,Anglosajón,Dusty Springfield,,A Girl Called Dusty,1964,,0.4,False,,,,,,pendiente
+843c026fd5,1101,47,Europa no anglosajona,Folk,Europa no anglosajona,Jacques Brel,,Olympia 64,1964,,0.4,False,,,,,,pendiente
+45346e076a,1102,124,Latinoamérica,Bossa nova,Latinoamérica,Astrud Gilberto,,Beach Samba,1967,,0.4,False,,,,,,pendiente
+f85895b21b,1103,49,Pop global,Pop,Anglosajón,Carpenters,,Close To You,1970,,0.4,False,,,,,,pendiente
+08525a68b7,1104,50,Pop global,Pop,Anglosajón,Bee Gees,,Trafalgar,1971,,0.4,False,,,,,,pendiente
+2c66a11e93,1105,26,África,Jazz,África,Hugh Masekela,,Home Is Where The Music Is,1972,,0.4,False,,,,,,pendiente
+3a4d1f24f5,1106,27,África,Afrobeat,África,"Fela Kuti, Africa 70, Ginger Baker",,Live!,1972,,0.4,False,,,,,,pendiente
+14f991f26e,1107,48,Europa no anglosajona,Rock,Europa no anglosajona,Faust,,Faust IV,1973,,0.4,False,,,,,,pendiente
+e618540106,1108,84,Jazz,Soul,Anglosajón,Gil Scott-Heron & Brian Jackson,,Winter In America,1974,,0.4,False,,,,,,pendiente
+7c9c8952dd,1109,6,Asia del Sur,Músicas del mundo,Asia del Sur,R. D. Burman,,Shalimar,1978,,0.4,False,,,,,,pendiente
+8c08bd0e1d,1110,85,Jazz,Disco,Anglosajón,The Crusaders,,Street Life,1979,,0.4,False,,,,,,pendiente
+b04bcbf02f,1111,51,Pop global,Pop,Anglosajón,Gary Numan,,The Pleasure Principle,1979,,0.4,False,,,,,,pendiente
+c178527bc7,1112,52,Pop global,Pop,Anglosajón,Steve Winwood,,Arc Of A Diver,1980,,0.4,False,,,,,,pendiente
+5cb44d1509,1113,49,Europa no anglosajona,Pop,Europa no anglosajona,ABBA,,The Visitors,1981,,0.4,False,,,,,,pendiente
+c3f7922235,1114,53,Pop global,Pop,Anglosajón,Kate Bush,,The Dreaming,1982,,0.4,False,,,,,,pendiente
+bc70fd39c6,1115,54,Pop global,Reggae,Anglosajón,Madness,,The Rise & Fall,1982,,0.4,False,,,,,,pendiente
+710601ce17,1116,55,Pop global,Pop,Anglosajón,The Blue Nile,,A Walk Across The Rooftops,1983,,0.4,False,,,,,,pendiente
+9cd6065f90,1117,56,Pop global,Pop,Anglosajón,Culture Club,,Colour By Numbers,1983,,0.4,False,,,,,,pendiente
+1c64774391,1118,57,Pop global,Pop,Anglosajón,The The,,Soul Mining,1983,,0.4,False,,,,,,pendiente
+4a06bb4b4e,1119,58,Pop global,Pop,Anglosajón,a-ha,,Hunting High And Low,1985,,0.4,False,,,,,,pendiente
+17987199de,1120,59,Pop global,Pop,Anglosajón,Tears For Fears,,Songs From The Big Chair,1985,,0.4,False,,,,,,pendiente
+f190732dc6,1121,7,Asia del Sur,Músicas del mundo,Asia del Sur,Nusrat Fateh Ali Khan,,Best Of Qawwal And Party Volume One,1986,,0.4,False,,,,,,pendiente
+80482db57e,1122,86,Jazz,Jazz,Anglosajón,Abdullah Ibrahim,,Water From An Ancient Well,1986,,0.4,False,,,,,,pendiente
+9a6a748d3d,1123,87,Jazz,Jazz,Anglosajón,k.d. lang,,Shadowland (The Owen Bradley Sessions),1988,,0.4,False,,,,,,pendiente
+8f5fa3a037,1124,88,Jazz,Jazz,Anglosajón,Barry Adamson,,Moss Side Story,1989,,0.4,False,,,,,,pendiente
+bc60b5e612,1125,89,Jazz,Jazz,Anglosajón,John Zorn,,Spy Vs. Spy—The Music Of Ornette Coleman,1989,,0.4,False,,,,,,pendiente
+f12365e06b,1126,60,Pop global,Pop,Anglosajón,Kate Bush,,The Sensual World,1989,,0.4,False,,,,,,pendiente
+300ab9df9a,1127,61,Pop global,Pop,Anglosajón,George Michael,,Listen Without Prejudice Vol. 1,1990,,0.4,False,,,,,,pendiente
+335123418e,1128,28,África,Músicas del mundo,África,Koffi Olomide,,"Haut De Gamme Tcha-Tcho ""Echelon Ngomba"" - Koweït, Rive Gauche",1992,,0.4,False,,,,,,pendiente
+e2df116e62,1129,29,África,Músicas del mundo,África,"Baaba Maal, Daande Lenõl",,Lam Toro,1992,,0.4,False,,,,,,pendiente
+370314d53c,1130,30,África,Afrobeat,África,Femi Kuti,,Femi Kuti,1995,,0.4,False,,,,,,pendiente
+14a34b3495,1131,62,Pop global,Pop,Anglosajón,The Cardigans,,First Band On The Moon,1996,,0.4,False,,,,,,pendiente
+24d2bb006c,1132,90,Jazz,Jazz,Anglosajón,Barry Adamson,,Oedipus Schmoedipus,1996,,0.4,False,,,,,,pendiente
+0c8a2e8fc3,1133,63,Pop global,Pop,Anglosajón,Robbie Williams,,Life Thru A Lens,1997,,0.4,False,,,,,,pendiente
+6486421654,1134,64,Pop global,Reggae,Anglosajón,Britney Spears,,...Baby One More Time,1999,,0.4,False,,,,,,pendiente
+04baada041,1135,4,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Khaled,,Kenza,1999,,0.4,False,,,,,,pendiente
+02cd3af0c3,1136,50,Europa no anglosajona,Rock,Europa no anglosajona,AIR,,Original Motion Picture Score For The Virgin Suicides,2000,,0.4,False,,,,,,pendiente
+5b7a6d8079,1137,91,Jazz,R&B,Anglosajón,Amy Winehouse,,Frank,2003,,0.4,False,,,,,,pendiente
+f25d1c9bb0,1138,31,África,Rock,África,Songhoy Blues,,Music In Exile,2015,,0.4,False,,,,,,pendiente
+d622b5492b,1139,92,Jazz,Jazz,Anglosajón,Cassandra Wilson,,Blue Light 'til Dawn,1993,,0.3998,False,,,,,,pendiente
+7483276103,1140,93,Jazz,Jazz,Anglosajón,Benny Goodman,,The Famous 1938 Carnegie Hall Jazz Concert,1950,,0.3995,False,,,,,,pendiente
+e94f1fb1c9,1141,32,África,Músicas del mundo,África,King Sunny Adé,,Juju Music,1982,,0.397,False,,,,,,pendiente
+6cac0a3b76,1142,51,Europa no anglosajona,Pop,Europa no anglosajona,ABBA,,The Definitive Collection,2001,,0.396,False,,,,,,pendiente
+d16cd33842,1143,52,Europa no anglosajona,Flamenco,Europa no anglosajona,Veneno,,Veneno,1977,España,0.3945,False,,,,,,pendiente
+7ffd7e222f,1144,53,Europa no anglosajona,Rock,Europa no anglosajona,Phoenix,,Wolfgang Amadeus Phoenix,2009,,0.3942,False,,,,,,pendiente
+3e322cbeeb,1145,94,Jazz,Jazz,Anglosajón,John McLaughlin,,Extrapolation,1969,,0.392,False,,,,,,pendiente
+24cc85c639,1146,95,Jazz,Jazz,Anglosajón,The Quintet,,Jazz at Massey Hall,1953,,0.3863,False,,,,,,pendiente
+7f44625cab,1147,65,Pop global,Pop,Anglosajón,Madonna,,Madonna,1983,,0.3862,False,,,,,,pendiente
+07646d1163,1148,96,Jazz,Jazz,Anglosajón,John Coltrane,,My Favorite Things,1961,,0.3858,False,,,,,,pendiente
+f7177b98de,1149,66,Pop global,Pop,Anglosajón,Lana Del Rey,,Born to Die,2012,,0.3857,False,,,,,,pendiente
+34cf3e350e,1150,67,Pop global,Pop,Anglosajón,Julia Holter,,Have You in My Wilderness,2015,,0.3855,False,,,,,,pendiente
+daa2e43ef2,1151,33,Caribe,Reggae,Caribe,The Heptones,,Cool Rasta,1976,,0.384,False,,,,,,pendiente
+63ac97ece4,1152,97,Jazz,Jazz,Anglosajón,Jackie McLean,,Let Freedom Ring,1962,,0.3827,False,,,,,,pendiente
+f7ad99e850,1153,54,Europa no anglosajona,Rock,Europa no anglosajona,The Knife,,Shaking the Habitual,2013,,0.3788,False,,,,,,pendiente
+199be74add,1154,98,Jazz,Jazz,Anglosajón,Bill Evans,,Waltz for Debby,1962,,0.3778,False,,,,,,pendiente
+43220e8dcc,1155,55,Europa no anglosajona,Rock,Europa no anglosajona,The Notwist,,Neon Golden,2002,,0.3767,False,,,,,,pendiente
+ad42f5f4d9,1156,99,Jazz,Jazz,Anglosajón,Lester Young,,The Lester Young Buddy Rich Trio,1946,,0.376,False,,,,,,pendiente
+a8593ebee7,1157,68,Pop global,Pop,Anglosajón,Madonna,,Like a Virgin,1984,,0.3692,False,,,,,,pendiente
+52d9685a9a,1158,34,Caribe,Reggae,Caribe,Black Uhuru,,Anthem,1983,,0.368,False,,,,,,pendiente
+a3c52da742,1159,69,Pop global,Pop,Anglosajón,Laurie Anderson,,Big Science,1982,,0.3673,False,,,,,,pendiente
+f0f230a9a8,1160,56,Europa no anglosajona,Rock,Europa no anglosajona,Les Rita Mitsouko,,The No Comprendo,1986,,0.3663,False,,,,,,pendiente
+29c9e24a79,1161,100,Jazz,Jazz,Anglosajón,Art Ensemble of Chicago,,A Jackson in Your House,1969,,0.36,False,,,,,,pendiente
+85e5c62100,1162,101,Jazz,Jazz,Anglosajón,Lee Morgan,,The Sidewinder,1964,,0.3568,False,,,,,,pendiente
+8e599b7c22,1163,8,Asia del Sur,Bandas sonoras,Asia del Sur,Naushad,,Mughal-e-Azam,1960,,0.3564,False,,,,,,pendiente
+cd13d66641,1164,102,Jazz,Jazz,Anglosajón,Erroll Garner,,Concert by the Sea,1956,,0.3548,False,,,,,,pendiente
+01deda870f,1165,35,Caribe,Reggae,Caribe,Sizzla,,Bobo Ashanti,2000,,0.352,False,,,,,,pendiente
+ad5256a228,1166,70,Pop global,Pop,Anglosajón,Nilsson,,Nilsson Schmilsson,1971,,0.3507,False,,,,,,pendiente
+355be19c96,1167,103,Jazz,Jazz,Anglosajón,Bud Powell,,The Amazing Bud Powell,1952,,0.3505,False,,,,,,pendiente
+6cb2932476,1168,104,Jazz,Jazz,Anglosajón,Charles Mingus,,Pithecanthropus Erectus,1956,,0.3492,False,,,,,,pendiente
+fca41c474e,1169,71,Pop global,Pop,Anglosajón,Frank Sinatra,,Frank Sinatra Sings for Only the Lonely,1958,,0.3452,False,,,,,,pendiente
+c6075b86d6,1170,72,Pop global,Pop,Anglosajón,Damien Rice,,O,2002,,0.3425,False,,,,,,pendiente
+f6461fb2bb,1171,57,Europa no anglosajona,Rock,Europa no anglosajona,Alain Bashung,,Fantaisie Militaire,1998,,0.3382,False,,,,,,pendiente
+aae6c56fb3,1172,58,Europa no anglosajona,Rock,Europa no anglosajona,Blumfeld,,L'Etat Et Moi,1994,,0.337,False,,,,,,pendiente
+70e273ab7e,1173,59,Europa no anglosajona,Rock,Europa no anglosajona,Fehlfarben,,Monarchie und Alltag,1980,,0.3368,False,,,,,,pendiente
+a4f2f66f58,1174,36,Caribe,Reggae,Caribe,Luciano,,Messenger,1996,,0.336,False,,,,,,pendiente
+841f387c10,1175,60,Europa no anglosajona,Rock,Europa no anglosajona,Sigur Rós,,Takk...,2005,,0.3295,False,,,,,,pendiente
+00b6125489,1176,73,Pop global,Pop,Anglosajón,Sinéad O'Connor,,The Lion and the Cobra,1987,,0.3277,False,,,,,,pendiente
+1e832727b9,1177,61,Europa no anglosajona,Folk,Europa no anglosajona,Le Mystère des Voix Bulgares,,Le Mystère des Voix Bulgares,1975,,0.3262,False,,,,,,pendiente
+274b69a784,1178,74,Pop global,Pop,Anglosajón,Scott Walker,,Tilt,1995,,0.3253,False,,,,,,pendiente
+cd417f96c5,1179,62,Europa no anglosajona,Rock,Europa no anglosajona,Miossec,,Boire,1995,,0.3245,False,,,,,,pendiente
+b0cf7dcd0c,1180,75,Pop global,Pop,Anglosajón,Sky Ferreira,,"Night Time, My Time",2013,,0.3238,False,,,,,,pendiente
+a635a992aa,1181,37,Caribe,Reggae,Caribe,The Upsetters,,Super Ape,1976,,0.3232,False,,,,,,pendiente
+7f48657343,1182,76,Pop global,Pop,Anglosajón,The Blue Nile,,Hats,1989,,0.321,False,,,,,,pendiente
+c1f4842a2f,1183,38,Caribe,Reggae,Caribe,Hollie Cook,,Twice,2014,,0.32,False,,,,,,pendiente
+d3a02af0b9,1184,77,Pop global,Pop,Anglosajón,Jackson Browne,,The Pretender,1976,,0.3198,False,,,,,,pendiente
+b3617c0586,1185,63,Europa no anglosajona,Rock,Europa no anglosajona,Noir Désir,,Tostaky,1992,,0.3187,False,,,,,,pendiente
+06d351ee4a,1186,78,Pop global,Pop,Anglosajón,Feist,,The Reminder,2007,,0.3132,False,,,,,,pendiente
+e4bd6ad2fe,1187,64,Europa no anglosajona,Rock,Europa no anglosajona,Mano Negra,,Puta's Fever,1989,,0.3125,False,,,,,,pendiente
+3f1fe8d0cb,1188,65,Europa no anglosajona,Punk,Europa no anglosajona,Refused,,The Shape of Punk to Come,1998,,0.3102,False,,,,,,pendiente
+1e33bb77c4,1189,79,Pop global,Pop,Anglosajón,Judy Garland,,Judy at Carnegie Hall,1961,,0.3092,False,,,,,,pendiente
+a6acceed14,1190,39,Caribe,Reggae,Caribe,Eek-a-Mouse,,Wa-Do-Dem,1981,,0.304,False,,,,,,pendiente
+b012d4fbc6,1191,80,Pop global,Pop,Anglosajón,My Chemical Romance,,The Black Parade,2006,,0.28,False,,,,,,pendiente
+3315da8d05,1192,125,Latinoamérica,Tango,Latinoamérica,Astor Piazzolla,,Adiós Nonino,1969,Argentina,0.25,True,,,,,,pendiente
+689a9cfc9c,1193,126,Latinoamérica,Tango,Latinoamérica,Astor Piazzolla,,Libertango,1974,Argentina,0.25,True,,,,,,pendiente
+b0b083273a,1194,127,Latinoamérica,Tango,Latinoamérica,Astor Piazzolla & Horacio Ferrer,,María de Buenos Aires,1968,Argentina,0.25,True,,,,,,pendiente
+c4848774fa,1195,128,Latinoamérica,Folk,Latinoamérica,Mercedes Sosa,,Mujeres argentinas,1969,Argentina,0.25,True,,,,,,pendiente
+9079bbda8a,1196,129,Latinoamérica,Folk,Latinoamérica,Mercedes Sosa,,Cantata sudamericana,1972,Argentina,0.25,True,,,,,,pendiente
+ca29b9f9c5,1197,130,Latinoamérica,Folk,Latinoamérica,Mercedes Sosa,,Mercedes Sosa en Argentina,1982,Argentina,0.25,True,,,,,,pendiente
+6b62cf655b,1198,131,Latinoamérica,Folk,Latinoamérica,Atahualpa Yupanqui,,El payador perseguido,1965,Argentina,0.25,True,,,,,,pendiente
+494b8e9697,1199,132,Latinoamérica,Folk,Latinoamérica,Ariel Ramírez,,Misa criolla,1964,Argentina,0.25,True,,,,,,pendiente
+76ea13a1e4,1200,133,Latinoamérica,Rock,Latinoamérica,Los Gatos,,Los Gatos,1967,Argentina,0.25,True,,,,,,pendiente
+d260de3b1f,1201,134,Latinoamérica,Rock,Latinoamérica,Sui Generis,,Confesiones de invierno,1973,Argentina,0.25,True,,,,,,pendiente
+1f4b5e612a,1202,135,Latinoamérica,Rock,Latinoamérica,Sui Generis,,Pequeñas anécdotas sobre las instituciones,1974,Argentina,0.25,True,,,,,,pendiente
+6e21f14838,1203,136,Latinoamérica,Rock,Latinoamérica,Pescado Rabioso,,Pescado 2,1973,Argentina,0.25,True,,,,,,pendiente
+a60bb2ace3,1204,137,Latinoamérica,Rock,Latinoamérica,Vox Dei,,La Biblia,1971,Argentina,0.25,True,,,,,,pendiente
+ae053d4dce,1205,138,Latinoamérica,Rock,Latinoamérica,Pappo's Blues,,Pappo's Blues,1971,Argentina,0.25,True,,,,,,pendiente
+2233e13025,1206,139,Latinoamérica,Rock,Latinoamérica,Invisible,,El jardín de los presentes,1976,Argentina,0.25,True,,,,,,pendiente
+c885b42ad8,1207,140,Latinoamérica,Rock,Latinoamérica,Serú Girán,,La grasa de las capitales,1979,Argentina,0.25,True,,,,,,pendiente
+ac852a61db,1208,141,Latinoamérica,Rock,Latinoamérica,Serú Girán,,Bicicleta,1980,Argentina,0.25,True,,,,,,pendiente
+084956b902,1209,142,Latinoamérica,Rock,Latinoamérica,Spinetta Jade,,Los niños que escriben en el cielo,1981,Argentina,0.25,True,,,,,,pendiente
+e61c1e790c,1210,143,Latinoamérica,Rock,Latinoamérica,Luis Alberto Spinetta,,Kamikaze,1982,Argentina,0.25,True,,,,,,pendiente
+c1e1aea515,1211,144,Latinoamérica,Rock,Latinoamérica,Charly García,,Yendo de la cama al living,1982,Argentina,0.25,True,,,,,,pendiente
+ac99e7254d,1212,145,Latinoamérica,Rock,Latinoamérica,Charly García,,Piano bar,1984,Argentina,0.25,True,,,,,,pendiente
+f2f7b2aeb4,1213,146,Latinoamérica,Rock,Latinoamérica,Los Abuelos de la Nada,,Vasos y besos,1983,Argentina,0.25,True,,,,,,pendiente
+b971e7880f,1214,147,Latinoamérica,Rock,Latinoamérica,Los Twist,,La dicha en movimiento,1983,Argentina,0.25,True,,,,,,pendiente
+3bf4345a81,1215,148,Latinoamérica,Metal,Latinoamérica,V8,,Luchando por el metal,1983,Argentina,0.25,True,,,,,,pendiente
+767b8602e5,1216,149,Latinoamérica,Folk,Latinoamérica,León Gieco,,De Ushuaia a La Quiaca,1985,Argentina,0.25,True,,,,,,pendiente
+3316b148a6,1217,150,Latinoamérica,Rock,Latinoamérica,Fito Páez,,Giros,1985,Argentina,0.25,True,,,,,,pendiente
+797937aa9b,1218,151,Latinoamérica,Rock,Latinoamérica,Virus,,Locura,1985,Argentina,0.25,True,,,,,,pendiente
+d4aa56ff4a,1219,152,Latinoamérica,Rock,Latinoamérica,Patricio Rey y sus Redonditos de Ricota,,Gulp!,1985,Argentina,0.25,True,,,,,,pendiente
+cbc91bd4a5,1220,153,Latinoamérica,Rock,Latinoamérica,Patricio Rey y sus Redonditos de Ricota,,¡Bang! ¡Bang!... Estás liquidado,1989,Argentina,0.25,True,,,,,,pendiente
+516e38b336,1221,154,Latinoamérica,Rock,Latinoamérica,Soda Stereo,,Signos,1986,Argentina,0.25,True,,,,,,pendiente
+b228be4d6e,1222,155,Latinoamérica,Metal,Latinoamérica,Rata Blanca,,"Magos, espadas y rosas",1990,Argentina,0.25,True,,,,,,pendiente
+92f799a29b,1223,156,Latinoamérica,Rock,Latinoamérica,Divididos,,Acariciando lo áspero,1991,Argentina,0.25,True,,,,,,pendiente
+838d399c04,1224,33,África,Músicas del mundo,África,El Masreyeen,,Banat Keteer,,Egipto,0.25,False,,,,,,pendiente
+e681b08606,1225,34,África,Músicas del mundo,África,Papa Wemba,,Emotion,1995,R. D. del Congo,0.25,False,,,,,,pendiente
+3807f6a06e,1226,35,África,Jazz,África,Richard Bona,,Scenes from My Life,1999,Camerún,0.25,False,,,,,,pendiente
+f12d9e3b46,1227,36,África,Músicas del mundo,África,Oliver Mtukudzi,,Nhava,2005,Zimbabue,0.25,False,,,,,,pendiente
+950d93832c,1228,37,África,Músicas del mundo,África,Fatoumata Diawara,,Fatou,2011,Malí,0.25,False,,,,,,pendiente
+2515f8d9a0,1229,38,África,Reggae,África,Alpha Blondy,,Revolution,1987,Costa de Marfil,0.25,False,,,,,,pendiente
+9bede72e10,1230,39,África,Músicas del mundo,África,Miriam Makeba,,Pata Pata,1967,Sudáfrica,0.25,False,,,,,,pendiente
+1464b9a3c2,1231,40,África,Jazz,África,Hugh Masekela,,The Boy's Doin' It,1975,Sudáfrica,0.25,False,,,,,,pendiente
+89628f391c,1232,41,África,Músicas del mundo,África,Kanda Bongo Man,,Kwassa Kwassa,1989,R. D. del Congo,0.25,False,,,,,,pendiente
+c2f398d8b3,1233,42,África,Pop,África,Brenda Fassie,,Memeza,1997,Sudáfrica,0.25,False,,,,,,pendiente
+8b6928fec1,1234,43,África,Afrobeat,África,Fela Kuti,,Beasts of No Nation,1989,Nigeria,0.25,False,,,,,,pendiente
+e338d87ba9,1235,44,África,Pop,África,Fally Ipupa,,Droit chemin,2006,R. D. del Congo,0.25,False,,,,,,pendiente
+7d65147d8c,1236,45,África,Músicas del mundo,África,Sona Jobarteh,,Fasiya,2011,Gambia,0.25,False,,,,,,pendiente
+38f3e42777,1237,46,África,Rock,África,Tamikrest,,Chatma,2013,Malí,0.25,False,,,,,,pendiente
+c00333294e,1238,47,África,Músicas del mundo,África,Femi Kuti,,Shoki Shoki,1998,Nigeria,0.25,False,,,,,,pendiente
+3def2ec2e6,1239,48,África,Músicas del mundo,África,Franco & le TPOK Jazz,,Franco et le TP OK Jazz,,R. D. del Congo,0.25,False,,,,,,pendiente
+83248720f9,1240,49,África,Músicas del mundo,África,Mohamed Mounir,,Shababeek,1981,Egipto,0.25,False,,,,,,pendiente
+207a44bce0,1241,50,África,Músicas del mundo,África,Boubacar Traoré,,Mbalimaou,2005,Malí,0.25,False,,,,,,pendiente
+d5fa76efb1,1242,51,África,Músicas del mundo,África,Ladysmith Black Mambazo,,Umthombo Wamanzi,1988,Sudáfrica,0.25,False,,,,,,pendiente
+3da689ed8d,1243,52,África,Pop,África,Asa,,Asa,2007,Nigeria,0.25,False,,,,,,pendiente
+0306106617,1244,53,África,Músicas del mundo,África,Habib Koité,,Afriki,2007,Malí,0.25,False,,,,,,pendiente
+f1aa860e40,1245,54,África,Músicas del mundo,África,Ata Kak,,Obaa Sima,1994,Ghana,0.25,False,,,,,,pendiente
+9a7ad62b12,1246,55,África,Músicas del mundo,África,Bonga,,Angola 72,1972,Angola,0.25,False,,,,,,pendiente
+ea1afe526f,1247,56,África,Músicas del mundo,África,Magic System,,Premier gaou,1999,Costa de Marfil,0.25,False,,,,,,pendiente
+3eeab30699,1248,57,África,Músicas del mundo,África,Waldemar Bastos,,Pretaluz,1997,Angola,0.25,False,,,,,,pendiente
+9ce53cfc7a,1249,58,África,Músicas del mundo,África,Lucky Dube,,Prisoner,1989,Sudáfrica,0.25,False,,,,,,pendiente
+2fc0383bb3,1250,59,África,Músicas del mundo,África,Manu Dibango,,Soul Makossa,1972,Camerún,0.25,False,,,,,,pendiente
+a45f7e606a,1251,5,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Umm Kulthum,,Enta Omri,1964,Egipto,0.25,True,,,,,,pendiente
+e691b857fd,1252,6,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Umm Kulthum,,Al Atlal,1966,Egipto,0.25,True,,,,,,pendiente
+46d9349363,1253,7,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Umm Kulthum,,Alf Leila wa Leila,1969,Egipto,0.25,True,,,,,,pendiente
+942e8d9b03,1254,8,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Fairuz,,Wahdon,1979,Líbano,0.25,True,,,,,,pendiente
+787c8ac662,1255,9,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Fairuz,,Maarifti Feek,1987,Líbano,0.25,True,,,,,,pendiente
+07afe37098,1256,10,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Fairuz,,Kifak Inta,1991,Líbano,0.25,True,,,,,,pendiente
+30965321a9,1257,11,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Ziad Rahbani,,Houdou Nisbi,1985,Líbano,0.25,True,,,,,,pendiente
+64d7c6dcc7,1258,12,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Rachid Taha,,Tékitoi,2004,Argelia,0.25,True,,,,,,pendiente
+12d1c95021,1259,13,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Cheikha Rimitti,,Sidi Mansour,1994,Argelia,0.25,True,,,,,,pendiente
+035b3c70ee,1260,14,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Souad Massi,,Raoui,2001,Argelia,0.25,True,,,,,,pendiente
+cd544a144f,1261,15,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Omar Souleyman,,Wenu Wenu,2013,Siria,0.25,True,,,,,,pendiente
+21b0df3a3c,1262,16,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Ofra Haza,,Yemenite Songs,1984,Israel,0.25,True,,,,,,pendiente
+9249fb46d5,1263,17,Medio Oriente y N. África,Rock,Medio Oriente y N. África,Erkin Koray,,Elektronik Türküler,1974,Turquía,0.25,True,,,,,,pendiente
+4fff19e833,1264,18,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Barış Manço,,2023,1975,Turquía,0.25,True,,,,,,pendiente
+0d619a0010,1265,19,Medio Oriente y N. África,Rock,Medio Oriente y N. África,Selda,,Selda,1976,Turquía,0.25,True,,,,,,pendiente
+3b5c9063d9,1266,20,Medio Oriente y N. África,Pop,Medio Oriente y N. África,Sezen Aksu,,Gülümse,1991,Turquía,0.25,True,,,,,,pendiente
+45a44dffce,1267,21,Medio Oriente y N. África,Jazz,Medio Oriente y N. África,Anouar Brahem,,Thimar,1998,Túnez,0.25,True,,,,,,pendiente
+7732cb4582,1268,22,Medio Oriente y N. África,Jazz,Medio Oriente y N. África,Anouar Brahem,,Le pas du chat noir,2002,Túnez,0.25,True,,,,,,pendiente
+475f3ef699,1269,23,Medio Oriente y N. África,Jazz,Medio Oriente y N. África,Rabih Abou-Khalil,,Blue Camel,1992,Líbano,0.25,True,,,,,,pendiente
+ecd9f82520,1270,24,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Mashrou' Leila,,Raasük,2013,Líbano,0.25,True,,,,,,pendiente
+b6ad595750,1271,25,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Hamza El Din,,Escalay: The Water Wheel,1971,Egipto,0.25,True,,,,,,pendiente
+35137705fc,1272,26,Medio Oriente y N. África,Músicas del mundo,Medio Oriente y N. África,Ali Hassan Kuban,,From Nubia to Cairo,1989,Egipto,0.25,True,,,,,,pendiente
+1c5828499c,1273,9,Asia del Sur,Músicas del mundo,Asia del Sur,Ravi Shankar,,Three Ragas,1956,India,0.25,True,,,,,,pendiente
+1bd905645b,1274,10,Asia del Sur,Músicas del mundo,Asia del Sur,Ravi Shankar & Yehudi Menuhin,,West Meets East,1967,India,0.25,True,,,,,,pendiente
+155e0cafa0,1275,11,Asia del Sur,Músicas del mundo,Asia del Sur,Ali Akbar Khan,,Music of India: Morning and Evening Ragas,1955,India,0.25,True,,,,,,pendiente
+ca0366afa5,1276,12,Asia del Sur,Músicas del mundo,Asia del Sur,Nusrat Fateh Ali Khan,,Shahen-Shah,1989,Pakistán,0.25,True,,,,,,pendiente
+d5fc609972,1277,13,Asia del Sur,Músicas del mundo,Asia del Sur,Nusrat Fateh Ali Khan & Michael Brook,,Night Song,1996,Pakistán,0.25,True,,,,,,pendiente
+87fb196526,1278,14,Asia del Sur,Músicas del mundo,Asia del Sur,R. D. Burman,,Sholay,1975,India,0.25,True,,,,,,pendiente
+c38311fa39,1279,15,Asia del Sur,Músicas del mundo,Asia del Sur,S. D. Burman,,Guide,1965,India,0.25,True,,,,,,pendiente
+3177f80ad3,1280,16,Asia del Sur,Músicas del mundo,Asia del Sur,A. R. Rahman,,Roja,1992,India,0.25,True,,,,,,pendiente
+f946a6c4dc,1281,17,Asia del Sur,Músicas del mundo,Asia del Sur,A. R. Rahman,,Bombay,1995,India,0.25,True,,,,,,pendiente
+6c62224ce9,1282,18,Asia del Sur,Músicas del mundo,Asia del Sur,A. R. Rahman,,Dil Se,1998,India,0.25,True,,,,,,pendiente
+a9d2e05894,1283,19,Asia del Sur,Músicas del mundo,Asia del Sur,Ilaiyaraaja,,How to Name It?,1986,India,0.25,True,,,,,,pendiente
+7eaaa13f16,1284,20,Asia del Sur,Jazz,Asia del Sur,Shakti with John McLaughlin,,Shakti with John McLaughlin,1976,India,0.25,True,,,,,,pendiente
+43363e0f19,1285,21,Asia del Sur,Jazz,Asia del Sur,Zakir Hussain,,Making Music,1987,India,0.25,True,,,,,,pendiente
+1491c2a413,1286,22,Asia del Sur,Rock,Asia del Sur,Indian Ocean,,Kandisa,2000,India,0.25,True,,,,,,pendiente
+a05e53ea8e,1287,23,Asia del Sur,Rock,Asia del Sur,Junoon,,Azadi,1997,Pakistán,0.25,True,,,,,,pendiente
+a2398d25e2,1288,24,Asia del Sur,Bandas sonoras,Asia del Sur,Ghulam Mohammed,,Pakeezah,1972,India,0.25,True,,,,,,pendiente
+5fc83c4f72,1289,25,Asia del Sur,Músicas del mundo,Asia del Sur,Abida Parveen,,Raqs-e-Bismil,2000,Pakistán,0.25,True,,,,,,pendiente
+fcf27d2ce3,1290,26,Asia del Sur,Músicas del mundo,Asia del Sur,Ilaiyaraaja,,Nothing But Wind,1988,India,0.25,True,,,,,,pendiente
+829a933bdb,1291,81,Pop global,Pop,Anglosajón,The Raincoats,,The Raincoats,1979,,0.206,False,,,,,,pendiente
+b4326b0576,1292,82,Pop global,Pop,Anglosajón,Blondie,,Blondie,1977,,0.2,False,,,,,,pendiente
+374696bc03,1293,60,África,Músicas del mundo,África,Amadou & Mariam,,Dimanche à Bamako,2004,,0.1982,False,,,,,,pendiente
+7ef356be37,1294,61,África,Afrobeat,África,Fela Kuti,,Expensive Shit,1975,,0.198,False,,,,,,pendiente
+6775fd01fb,1295,62,África,Músicas del mundo,África,Salif Keita,,Moffou,2002,,0.1752,False,,,,,,pendiente
+e0b3b44177,1296,63,África,Afrobeat,África,Fela Kuti,,Sorrow Tears and Blood,1977,,0.1348,False,,,,,,pendiente
+92994067e8,1297,64,África,Músicas del mundo,África,Konono No. 1,,Congotronics,2005,,0.1308,False,,,,,,pendiente
+5b61bed6b8,1298,83,Pop global,Pop,Anglosajón,Britney Spears,,Blackout,2007,,0.12,False,,,,,,pendiente
+57683468f8,1299,65,África,Músicas del mundo,África,Tinariwen,,Aman Iman,2007,,0.102,False,,,,,,pendiente
+53758f0866,1300,84,Pop global,Pop,Anglosajón,Harry Styles,,Fine Line,2019,,0.0343,False,,,,,,pendiente

@@ -1,0 +1,50 @@
+1;Bob Marley & The Wailers;Catch a Fire;1973
+2;Augustus Pablo;King Tubbys Meets Rockers Uptown;1976
+3;Various Artists;The Harder They Come;1972
+4;The Skatalites;Ska Boo-Da-Ba;1965
+5;The Congos;Heart of the Congos;1977
+6;Toots & The Maytals;Funky Kingston;1973
+7;The Upsetters;Blackboard Jungle Dub;1973
+8;Joe Gibbs & The Professionals;African Dub All-Mighty Chapter 3;1977
+9;Prince Buster;Fabulous Greatest Hits;1968
+10;Max Romeo & The Upsetters;War Ina Babylon;1976
+11;Bob Marley & The Wailers;Exodus;1977
+12;Lee "Scratch" Perry & The Upsetters;Super Ape;1976
+13;Don Drummond;The Best of Don Drummond;1969
+14;Big Youth;Screaming Target;1973
+15;Burning Spear;Marcus Garvey;1975
+16;Culture;Two Sevens Clash;1977
+17;Dr. Alimantado;Best Dressed Chicken in Town;1978
+18;U-Roy;Version Galore;1971
+19;Peter Tosh;Legalize It;1976
+20;The Bug;London Zoo;2008
+21;The Upsetters;Return of Django;1969
+22;Gregory Isaacs;Night Nurse;1982
+23;Mikey Dread;World War III;1980
+24;Various Artists;Club Ska '67;1967
+25;Marcia Griffiths;Naturally;1978
+26;Dillinger;CB 200;1976
+27;The Heptones;Cool Rasta;1976
+28;Black Uhuru;Anthem;1983
+29;Sizzla;Bobo Ashanti;2000
+30;Luciano;Messenger;1996
+31;Hollie Cook;Twice;2014
+32;Eek-a-Mouse;Wa-Do-Dem;1981
+33;Augustus Pablo;East of the River Nile;1977
+34;The Mighty Diamonds;Right Time;1976
+35;Roland Alphonso;King of Sax;1975
+36;Barrington Levy;Shaolin Temple;1979
+37;The Maytals;Never Grow Old;1964
+38;Ken Boothe;Mr. Rock Steady;1968
+39;Steel Pulse;Handsworth Revolution;1978
+40;Scientist;Scientist Meets the Space Invaders;1981
+41;John Holt;1000 Volts of Holt;1973
+42;Garnet Silk;It's Growing;1992
+43;Horace Andy;Skylarking;1972
+44;Rhythm & Sound with Tikiman;Showcase;1998
+45;Yellowman;Mister Yellowman;1982
+46;Bunny Wailer;Blackheart Man;1976
+47;Herman Chin Loy;Aquarius Dub;1973
+48;Beenie Man;Art and Life;2000
+49;The Paragons;On the Beach;1967
+50;Aswad;New Chapter;1981

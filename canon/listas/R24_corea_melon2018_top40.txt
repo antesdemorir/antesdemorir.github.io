@@ -1,0 +1,30 @@
+1;Yoo Jae-ha (유재하);Because I Love You (사랑하기 때문에);1987
+2;Deulgukhwa (들국화);Deulgukhwa (들국화 1집);1985
+3;Shin Joong-hyun & Yeopjeondeul (신중현과 엽전들);Shin Joong-hyun & Yeopjeondeul 1;1974
+4;Kim Min-ki (김민기);Kim Min-ki;1971
+5;Sanullim (산울림);Sanullim's New Songs;1977
+6;Eoddeonnal (어떤날);Eoddeonnal I 1960 · 1965;1986
+7;Sanullim (산울림);Sanullim 2;1978
+8;Han Dae-soo (한대수);Long Long Road (멀고 먼 길);1974
+9;N.EX.T;The Return of N.EX.T Part 1: The Being;1994
+10;Lee Sang-eun (이상은);Gongmudohaga (공무도하가);1995
+11;Jang Pil-soon (장필순);When My Loneliness Calls You;1997
+12;Kim Hyun-chul (김현철);Kim Hyun-chul Vol. 1;1989
+13;Lee Moon-sae (이문세);Lee Moon-sae 4;1987
+14;Siingwa Chonjang (시인과 촌장);Blue Sail (푸른 돛);1986
+15;Love and Peace (사랑과 평화);It's Been a Long Time (한동안 뜸했었지);1978
+16;Kim Hyun-sik (김현식);Kim Hyun-sik III;1986
+17;Han Young-ae (한영애);Baraboonda (바라본다);1988
+18;Deli Spice (델리스파이스);Deli Spice;1997
+19;Deux (듀스);Force Deux;1995
+20;Eoddeonnal (어떤날);Eoddeonnal II;1989
+21;Noizegarden (노이즈가든);Noizegarden;1996
+22;Seo Taiji and Boys (서태지와 아이들);Seo Taiji and Boys;1992
+23;Songolmae (송골매);Songolmae 2;1983
+24;Kim Kwang-seok (김광석);Re-sing 2 (다시 부르기 2);1995
+25;Cho Dong-jin (조동진);Cho Dong-jin 1;1979
+26;No Brain (노브레인);Anger (怒);2000
+27;Sinchon Blues (신촌블루스);Sinchon Blues II;1989
+28;Cho Yong-pil (조용필);Cho Yong-pil 7;1985
+29;Jung Tae-choon & Park Eun-ok;'92 Rainy Season, in Jongno;1993
+30;Lee So-ra (이소라);Eyebrow Moon (눈썹달);2004

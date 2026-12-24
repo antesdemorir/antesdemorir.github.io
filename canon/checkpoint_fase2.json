@@ -1,0 +1,116 @@
+{
+ "fase": 2,
+ "estado": "esperando OK en PUNTO DE CONTROL 2",
+ "fecha": "2026-12-02",
+ "resumen": {
+  "candidatos": 2621,
+  "seleccionados": 1300,
+  "factor_recientes": 1.638,
+  "argentina": 52,
+  "piso_argentina": 52,
+  "por_cupo": {
+   "Rock": {
+    "objetivo": 234,
+    "cubiertos": 234,
+    "faltan": 0
+   },
+   "Pop global": {
+    "objetivo": 91,
+    "cubiertos": 91,
+    "faltan": 0
+   },
+   "Soul/R&B": {
+    "objetivo": 78,
+    "cubiertos": 78,
+    "faltan": 0
+   },
+   "Hip-hop": {
+    "objetivo": 78,
+    "cubiertos": 78,
+    "faltan": 0
+   },
+   "Electrónica": {
+    "objetivo": 65,
+    "cubiertos": 65,
+    "faltan": 0
+   },
+   "Metal/punk": {
+    "objetivo": 52,
+    "cubiertos": 52,
+    "faltan": 0
+   },
+   "Jazz": {
+    "objetivo": 104,
+    "cubiertos": 104,
+    "faltan": 0
+   },
+   "Clásica": {
+    "objetivo": 130,
+    "cubiertos": 130,
+    "faltan": 0
+   },
+   "Blues/folk/country": {
+    "objetivo": 78,
+    "cubiertos": 78,
+    "faltan": 0
+   },
+   "Latinoamérica": {
+    "objetivo": 156,
+    "cubiertos": 156,
+    "faltan": 0
+   },
+   "Caribe": {
+    "objetivo": 39,
+    "cubiertos": 39,
+    "faltan": 0
+   },
+   "África": {
+    "objetivo": 52,
+    "cubiertos": 52,
+    "faltan": 0
+   },
+   "Medio Oriente y N. África": {
+    "objetivo": 26,
+    "cubiertos": 26,
+    "faltan": 0
+   },
+   "Asia del Sur": {
+    "objetivo": 26,
+    "cubiertos": 26,
+    "faltan": 0
+   },
+   "Asia del Este": {
+    "objetivo": 26,
+    "cubiertos": 26,
+    "faltan": 0
+   },
+   "Europa no anglosajona": {
+    "objetivo": 39,
+    "cubiertos": 39,
+    "faltan": 0
+   },
+   "Bandas sonoras": {
+    "objetivo": 26,
+    "cubiertos": 26,
+    "faltan": 0
+   }
+  }
+ },
+ "archivos": [
+  "scripts/consenso.py",
+  "scripts/control2.py",
+  "candidatos.csv",
+  "canon_provisorio.csv",
+  "casi_entran.csv",
+  "control2_resumen.json",
+  "control2_canon.md",
+  "notas_fase2.md",
+  "listas/*.txt"
+ ],
+ "pendiente_fase2": [
+  "fichas (texto propio, temas clave, duración) — después del OK al canon",
+  "decisiones D5–D9 de notas_fase2.md"
+ ],
+ "siguiente": "Fase 3 · TIDAL: el usuario registra una app en developer.tidal.com y pasa client_id/client_secret (van a variables de entorno de Netlify, nunca al navegador)",
+ "como_retomar": "python3 scripts/consenso.py && python3 scripts/control2.py"
+}

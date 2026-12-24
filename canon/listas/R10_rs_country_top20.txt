@@ -1,0 +1,20 @@
+1;Dolly Parton;Coat of Many Colors;1971
+2;Waylon Jennings;Dreaming My Dreams;1975
+3;Willie Nelson;Red Headed Stranger;1975
+4;Ray Charles;Modern Sounds in Country and Western Music;1962
+5;The Chicks;Fly;1999
+6;Lucinda Williams;Car Wheels on a Gravel Road;1998
+7;Merle Haggard;Serving 190 Proof;1979
+8;Shania Twain;Come On Over;1998
+9;Randy Travis;Storms of Life;1986
+10;Taylor Swift;Fearless;2008
+11;Johnny Cash;At Folsom Prison;1968
+12;The Judds;Why Not Me;1984
+13;Miranda Lambert;The Weight of These Wings;2016
+14;George Jones;I Am What I Am;1980
+15;Patsy Cline;Showcase;1961
+16;Tom T. Hall;In Search of a Song;1971
+17;Loretta Lynn;Coal Miner's Daughter;1970
+18;Gary Stewart;Out of Hand;1975
+19;George Strait;Strait from the Heart;1982
+20;Rosanne Cash;Seven Year Ache;1981

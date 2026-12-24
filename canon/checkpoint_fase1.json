@@ -1,0 +1,23 @@
+{
+ "fase": 1,
+ "estado": "esperando OK del Control 1",
+ "fecha": "2026-12-02",
+ "archivos": [
+  "fuentes.csv",
+  "fuentes.json",
+  "fuentes_descartadas.csv",
+  "control1_fuentes.md",
+  "scripts/build_fuentes.py",
+  "notas_fase1.md"
+ ],
+ "verificadas": 61,
+ "descartadas": 19,
+ "pendiente_de_decision": [
+  "D1 cupos sin listas",
+  "D2 peso Acclaimed Music",
+  "D3 1001 Albums ed. 2026",
+  "D4 RYM"
+ ],
+ "proximo_paso": "Fase 2: extraer contenido (título, artista, año, posición) de cada fuente verificada a listas/*.csv, normalizar artistas y títulos, unificar duplicados y calcular el consenso.",
+ "como_retomar": "Leer este archivo y fuentes.json; volver a correr scripts/build_fuentes.py si se cambia la tabla."
+}

@@ -1,0 +1,100 @@
+1;Novos Baianos;Acabou Chorare;1972
+2;Vários (Caetano, Gil, Gal, Mutantes, Tom Zé, Nara Leão);Tropicália ou Panis et Circencis;1968
+3;Chico Buarque;Construção;1971
+4;João Gilberto;Chega de Saudade;1959
+5;Secos & Molhados;Secos & Molhados;1973
+6;Jorge Ben;A Tábua de Esmeralda;1974
+7;Milton Nascimento & Lô Borges;Clube da Esquina;1972
+8;Cartola;Cartola;1976
+9;Os Mutantes;Os Mutantes;1968
+10;Caetano Veloso;Transa;1972
+11;Elis Regina & Tom Jobim;Elis & Tom;1974
+12;Raul Seixas;Krig-ha, Bandolo!;1973
+13;Chico Science & Nação Zumbi;Da Lama ao Caos;1994
+14;Racionais MC's;Sobrevivendo no Inferno;1997
+15;Jorge Ben;Samba Esquema Novo;1963
+16;Rita Lee & Tutti Frutti;Fruto Proibido;1975
+17;Tim Maia;Racional;1975
+18;Chico Science & Nação Zumbi;Afrociberdelia;1996
+19;Titãs;Cabeça Dinossauro;1986
+20;Gal Costa;Fa-Tal - Gal a Todo Vapor;1971
+21;Legião Urbana;Dois;1986
+22;Os Mutantes;A Divina Comédia ou Ando Meio Desligado;1970
+23;Moacir Santos;Coisas;1965
+24;Roberto Carlos;Roberto Carlos em Ritmo de Aventura;1967
+25;Tim Maia;Tim Maia;1970
+26;Gilberto Gil;Expresso 2222;1972
+27;Ultraje a Rigor;Nós Vamos Invadir sua Praia;1985
+28;Roberto Carlos;Roberto Carlos;1971
+29;Baden Powell & Vinicius de Moraes;Os Afro-Sambas;1966
+30;Paulinho da Viola;A Dança da Solidão;1972
+31;Erasmo Carlos;Carlos, Erasmo;1971
+32;Luiz Melodia;Pérola Negra;1973
+33;Dorival Caymmi;Caymmi e Seu Violão;1959
+34;Arnaldo Baptista;Lóki?;1974
+35;Tom Zé;Estudando o Samba;1976
+36;Elis Regina;Falso Brilhante;1976
+37;Caetano Veloso;Caetano Veloso;1968
+38;Banda Black Rio;Maria Fumaça;1977
+39;Os Paralamas do Sucesso;Selvagem?;1986
+40;Legião Urbana;Legião Urbana;1985
+41;Chico Buarque;Meus Caros Amigos;1976
+42;Los Hermanos;Bloco do Eu Sozinho;2001
+43;Gilberto Gil;Refazenda;1975
+44;Os Mutantes;Mutantes;1969
+45;Raimundos;Raimundos;1994
+46;Sepultura;Chaos A.D.;1993
+47;João Gilberto;João Gilberto;1973
+48;Blitz;As Aventuras da Blitz;1982
+49;Tim Maia;Racional Vol. 2;1976
+50;Walter Franco;Revolver;1975
+51;Arrigo Barnabé;Clara Crocodilo;1980
+52;Cartola;Cartola;1974
+53;Raul Seixas;Novo Aeon;1975
+54;Gilberto Gil;Refavela;1977
+55;Paulinho da Viola;Nervos de Aço;1973
+56;João Gilberto;Amoroso;1977
+57;Sepultura;Roots;1996
+58;Tom Jobim;The Composer of Desafinado, Plays;1963
+59;Elizeth Cardoso;Canção do Amor Demais;1958
+60;Gilberto Gil & Jorge Ben;Gil & Jorge: Ogum, Xangô;1975
+61;Jorge Ben;Fôrça Bruta;1970
+62;Marisa Monte;MM;1989
+63;Milton Nascimento;Milagre dos Peixes;1973
+64;Nara Leão, João do Vale & Zé Kéti;Opinião;1965
+65;Nelson Cavaquinho;Nelson Cavaquinho;1973
+66;Caetano Veloso;Cinema Transcendental;1979
+67;Jorge Ben;África Brasil;1976
+68;Los Hermanos;Ventura;2003
+69;Mundo Livre S/A;Samba Esquema Noise;1994
+70;Stan Getz & João Gilberto;Getz/Gilberto;1964
+71;Aracy de Almeida;Noel Rosa e Aracy de Almeida;1950
+72;Os Mutantes;Jardim Elétrico;1971
+73;Angela Ro Ro;Angela Ro Ro;1979
+74;Titãs;Õ Blésq Blom;1989
+75;Tim Maia;Tim Maia;1971
+76;João Donato;A Bad Donato;1970
+77;Dorival Caymmi;Canções Praieiras;1954
+78;Gilberto Gil;Gilberto Gil;1968
+79;Maria Bethânia;Álibi;1978
+80;Gal Costa;Gal Costa;1969
+81;Ira!;Psicoacústica;1988
+82;Roberto Carlos;O Inimitável;1968
+83;Tom Jobim;Matita Perê;1973
+84;Caetano Veloso;Qualquer Coisa;1975
+85;Roberto Carlos;Jovem Guarda;1965
+86;Itamar Assumpção;Beleléu, Leléu, Eu;1980
+87;Marisa Monte;Verde, Anil, Amarelo, Cor-de-Rosa e Carvão;1994
+88;Racionais MC's;Nada como um Dia após o Outro Dia;2002
+89;Mundo Livre S/A;Carnaval na Obra;1998
+90;João Donato;Quem é Quem;1973
+91;Gal Costa;Cantar;1974
+92;Tom Jobim;Wave;1967
+93;O Rappa;Lado B Lado A;1999
+94;Ira!;Vivendo e Não Aprendendo;1986
+95;Doces Bárbaros;Doces Bárbaros;1976
+96;Júpiter Maçã;A Sétima Efervescência;1997
+97;Caetano Veloso;Araçá Azul;1973
+98;Elis Regina;Elis;1972
+99;RPM;Revoluções por Minuto;1985
+100;Egberto Gismonti;Circense;1980

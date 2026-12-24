@@ -1,0 +1,10 @@
+1;Pescado Rabioso;Artaud;1973
+2;Charly García;Clics modernos;1983
+3;Manal;Manal;1970
+4;Patricio Rey y sus Redonditos de Ricota;Oktubre;1986
+5;Sumo;Divididos por la felicidad;1985
+6;Almendra;Almendra;1969
+7;Divididos;La era de la boludez;1993
+8;Moris;Treinta minutos de vida;1970
+9;Soda Stereo;Canción animal;1990
+10;Andrés Calamaro;Alta suciedad;1997

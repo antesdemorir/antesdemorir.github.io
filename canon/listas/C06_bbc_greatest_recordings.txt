@@ -1,0 +1,31 @@
+1;Wagner: Der Ring des Nibelungen;Nilsson, Hotter, Wiener Philharmoniker / Georg Solti;1958-65;Decca
+2;Beethoven: Symphonies 5 & 7;Wiener Philharmoniker / Carlos Kleiber;1975-76;DG
+3;Britten: War Requiem;Vishnevskaya, LSO & Chorus / Benjamin Britten;1962;Decca
+4;Bach: Goldberg Variations;Glenn Gould;1955;Columbia/Sony
+5;Puccini: Tosca;Maria Callas, La Scala / Victor de Sabata;1953;EMI/Warner
+6;Elgar: Cello Concerto;Jacqueline du Pré, LSO / John Barbirolli;1965;EMI/Warner
+7;Wagner: Tristan und Isolde;Kirsten Flagstad, Philharmonia / Wilhelm Furtwängler;1952;EMI
+8;Mahler: Symphony No. 3;BRSO / Bernard Haitink;2018;BR Klassik
+9;Ravel: Shéhérazade / Berlioz: Les nuits d'été;Régine Crespin, OSR / Ernest Ansermet;1963;Decca
+10;Tchaikovsky: Symphonies 4-6;Leningrad PO / Yevgeny Mravinsky;1960;DG
+11;Gershwin: Porgy and Bess;Willard White, Glyndebourne, LPO / Simon Rattle;1988;EMI
+12;Bach: Cello Suites;Pablo Casals;1936-39;EMI
+13;Beethoven: Late String Quartets;Busch Quartet;1930s;EMI
+14;Janáček: Káťa Kabanová;Elisabeth Söderström, Wiener Philharmoniker / Charles Mackerras;1977;Decca
+15;The Art of the Prima Donna;Joan Sutherland, ROH / Francesco Molinari-Pradelli;1960;Decca
+16;Beethoven: Piano Sonatas;Artur Schnabel;1932-38;EMI
+17;Bach: keyboard works (Johann Sebastian Bach);Víkingur Ólafsson;2018;DG
+18;Hildegard von Bingen: A Feather on the Breath of God;Emma Kirkby, Gothic Voices / Christopher Page;1981;Hyperion
+19;Monteverdi: Vespers of 1610;Monteverdi Choir, EBS / John Eliot Gardiner;1989;Archiv
+20;Rachmaninov: Piano Concerto No. 4 / Ravel: Piano Concerto in G;Arturo Benedetti Michelangeli, Philharmonia / Ettore Gracis;1957;EMI
+21;Chopin: Piano Sonata No. 3 etc.;Martha Argerich;1965;EMI
+22;Mozart: Piano Concertos;Daniel Barenboim, English Chamber Orchestra;1967-74;EMI
+23;Britten: Peter Grimes;Peter Pears, ROH / Benjamin Britten;1958;Decca
+24;Reich: Music for 18 Musicians;Steve Reich and Musicians;1978;ECM
+25;Mozart: Horn Concertos;Dennis Brain, Philharmonia / Herbert von Karajan;1953;EMI
+26;R. Strauss: Der Rosenkavalier;Elisabeth Schwarzkopf, Philharmonia / Herbert von Karajan;1956;EMI
+27;Handel: Messiah;Academy of Ancient Music / Christopher Hogwood;1980;L'Oiseau-Lyre
+28;Allegri: Miserere;The Tallis Scholars / Peter Phillips;1980;Gimell
+29;Mozart: Die Zauberflöte;Nicolai Gedda, Philharmonia / Otto Klemperer;1964;EMI
+30;Chopin: Études Opp. 10 & 25;Maurizio Pollini;1972;DG
+31;Elgar: Violin Concerto;Yehudi Menuhin, LSO / Edward Elgar;1932;EMI

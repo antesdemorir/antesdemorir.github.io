@@ -1,0 +1,46 @@
+{
+ "fecha": "2026-12-02",
+ "control2": "aprobado (D5 = a)",
+ "canon": {
+  "version": "1.2.0",
+  "discos": 1300,
+  "fichas_escritas": 241,
+  "archivo": "dist/canon.json"
+ },
+ "fase3_tidal": {
+  "estado": "código listo y testeado; falta correr con credenciales",
+  "bloqueo": "TIDAL_CLIENT_ID / TIDAL_CLIENT_SECRET del usuario",
+  "retomar": "cd app && TIDAL_CLIENT_ID=… TIDAL_CLIENT_SECRET=… npm run resolver && cd ../canon && python3 scripts/export_canon.py"
+ },
+ "fase4_app": {
+  "estado": "PWA funcional en modo local; preview publicado",
+  "bloqueo": "config Firebase + sitio Netlify del usuario",
+  "preview": "https://claude.ai/artifact/WeLgmBsmcXEF92dady7nX7"
+ },
+ "fichas": {
+  "hechas": "rank 1–200 (lote01a/b, lote02a/b) + 27 de clásica con campos completos (clasica01)",
+  "siguiente": "rank 201–300; clásica restante (103 obras); duración desde TIDAL"
+ },
+ "tests": "app: npm test → 23/23",
+ "cambios_1_2_0": "ver notas_fase2.md (géneros, regiones, nuevas fuentes, cupos mundo)",
+ "pendiente_fuentes": [
+  "RS hip-hop 200, RS punk 100, RS country completo (bloqueados a lectura automática)",
+  "Pitchfork IDM/ambient, Songlines África, Snoozer, Corea 2007, RS Italia/Francia"
+ ],
+ "hosting": {
+  "plataforma": "GitHub Pages + GitHub Actions",
+  "workflows": [
+   ".github/workflows/publicar.yml",
+   ".github/workflows/tidal.yml (manual, Secrets TIDAL_CLIENT_ID/TIDAL_CLIENT_SECRET)"
+  ],
+  "netlify": "eliminado (netlify.toml y función); la API quedó como módulo app/scripts/tidal_api.mjs",
+  "optimizacion": "índice liviano public/canon.json + public/fichas/0..f.json por demanda; tapas cover/cover_s; SW con rutas relativas",
+  "fecha": "2026-12-23"
+ },
+ "siguiente": [
+  "Usuario: crear repo público, activar Pages (GitHub Actions), cargar Secrets de TIDAL, activar 2FA",
+  "Correr «Buscar en TIDAL»",
+  "Firebase (opcional)",
+  "Fichas restantes (~1.060)"
+ ]
+}

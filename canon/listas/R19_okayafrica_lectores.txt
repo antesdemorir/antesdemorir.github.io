@@ -1,0 +1,47 @@
+0;Sun-El Musician;Africa to the World;2018;ZA
+0;Orchestra Baobab;Pirates Choice;1982;SN
+0;El Masreyeen;Banat Keteer;;EG
+0;Burna Boy;African Giant;2019;NG
+0;Papa Wemba;Emotion;1995;CD
+0;Cesária Évora;Miss Perfumado;1992;CV
+0;Sauti Sol;Afrikan Sauce;2019;KE
+0;Richard Bona;Scenes from My Life;1999;CM
+0;Oliver Mtukudzi;Nhava;2005;ZW
+0;Black Sherif;The Villain I Never Was;2022;GH
+0;Fatoumata Diawara;Fatou;2011;ML
+0;Bombino;Deran;2018;NE
+0;Alpha Blondy;Revolution;1987;CI
+0;Khaled;Sahra;1996;DZ
+0;Mayra Andrade;Manga;2019;CV
+0;Miriam Makeba;Pata Pata;1967;ZA
+0;Hugh Masekela;The Boy's Doin' It;1975;ZA
+0;Kanda Bongo Man;Kwassa Kwassa;1989;CD
+0;Wizkid;Made in Lagos;2020;NG
+0;Brenda Fassie;Memeza;1997;ZA
+0;Fela Kuti;Beasts of No Nation;1989;NG
+0;Salif Keita;Soro;1987;ML
+0;Fally Ipupa;Droit chemin;2006;CD
+0;Sona Jobarteh;Fasiya;2011;GM
+0;Tamikrest;Chatma;2013;ML
+0;Amadou & Mariam;La confusion;2017;ML
+0;Femi Kuti;Shoki Shoki;1998;NG
+0;Rema;Rave & Roses;2022;NG
+0;Franco & le TPOK Jazz;Franco et le TP OK Jazz;;CD
+0;Mohamed Mounir;Shababeek;1981;EG
+0;Boubacar Traoré;Mbalimaou;2005;ML
+0;Ladysmith Black Mambazo;Umthombo Wamanzi;1988;ZA
+0;Asa;Asa;2007;NG
+0;Habib Koité;Afriki;2007;ML
+0;Ata Kak;Obaa Sima;1994;GH
+0;Bonga;Angola 72;1972;AO
+0;Asake;Work of Art;2023;NG
+0;Magic System;Premier gaou;1999;CI
+0;Waldemar Bastos;Pretaluz;1997;AO
+0;Davido;Timeless;2023;NG
+0;Youssou N'Dour;Immigrés;1984;SN
+0;Lucky Dube;Prisoner;1989;ZA
+0;Koffi Olomide;V12;2017;CD
+0;Manu Dibango;Soul Makossa;1972;CM
+0;Sade;Promise;1985;NG/UK
+0;Tems;For Broken Ears;2020;NG
+0;Kabza De Small;KOA;2020;ZA

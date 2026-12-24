@@ -1,0 +1,22 @@
+0;Ravi Shankar;Three Ragas;1956;IN
+0;Ravi Shankar & Yehudi Menuhin;West Meets East;1967;IN
+0;Ali Akbar Khan;Music of India: Morning and Evening Ragas;1955;IN
+0;Nusrat Fateh Ali Khan;Shahen-Shah;1989;PK
+0;Nusrat Fateh Ali Khan;Mustt Mustt;1990;PK
+0;Nusrat Fateh Ali Khan & Michael Brook;Night Song;1996;PK
+0;R. D. Burman;Sholay;1975;IN
+0;S. D. Burman;Guide;1965;IN
+0;A. R. Rahman;Roja;1992;IN
+0;A. R. Rahman;Bombay;1995;IN
+0;A. R. Rahman;Dil Se;1998;IN
+0;Ilaiyaraaja;How to Name It?;1986;IN
+0;Shakti with John McLaughlin;Shakti with John McLaughlin;1976;IN
+0;Zakir Hussain;Making Music;1987;IN
+0;Shivkumar Sharma, Brijbhushan Kabra & Hariprasad Chaurasia;Call of the Valley;1967;IN
+0;Ananda Shankar;Ananda Shankar;1970;IN
+0;Indian Ocean;Kandisa;2000;IN
+0;Junoon;Azadi;1997;PK
+0;Arooj Aftab;Vulture Prince;2021;PK
+0;Ghulam Mohammed;Pakeezah;1972;IN
+0;Abida Parveen;Raqs-e-Bismil;2000;PK
+0;Ilaiyaraaja;Nothing But Wind;1988;IN

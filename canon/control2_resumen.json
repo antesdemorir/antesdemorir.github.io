@@ -1,0 +1,94 @@
+{
+ "candidatos": 3031,
+ "seleccionados": 1300,
+ "factor_recientes": 1.713,
+ "argentina": 52,
+ "piso_argentina": 52,
+ "por_cupo": {
+  "Rock": {
+   "objetivo": 182,
+   "cubiertos": 189,
+   "faltan": -7
+  },
+  "Pop global": {
+   "objetivo": 91,
+   "cubiertos": 84,
+   "faltan": 7
+  },
+  "Soul/R&B": {
+   "objetivo": 78,
+   "cubiertos": 78,
+   "faltan": 0
+  },
+  "Hip-hop": {
+   "objetivo": 78,
+   "cubiertos": 78,
+   "faltan": 0
+  },
+  "Electrónica": {
+   "objetivo": 65,
+   "cubiertos": 65,
+   "faltan": 0
+  },
+  "Metal/punk": {
+   "objetivo": 52,
+   "cubiertos": 52,
+   "faltan": 0
+  },
+  "Jazz": {
+   "objetivo": 104,
+   "cubiertos": 104,
+   "faltan": 0
+  },
+  "Clásica": {
+   "objetivo": 130,
+   "cubiertos": 130,
+   "faltan": 0
+  },
+  "Blues/folk/country": {
+   "objetivo": 78,
+   "cubiertos": 78,
+   "faltan": 0
+  },
+  "Latinoamérica": {
+   "objetivo": 156,
+   "cubiertos": 156,
+   "faltan": 0
+  },
+  "Caribe": {
+   "objetivo": 39,
+   "cubiertos": 39,
+   "faltan": 0
+  },
+  "África": {
+   "objetivo": 65,
+   "cubiertos": 65,
+   "faltan": 0
+  },
+  "Medio Oriente y N. África": {
+   "objetivo": 26,
+   "cubiertos": 26,
+   "faltan": 0
+  },
+  "Asia del Sur": {
+   "objetivo": 26,
+   "cubiertos": 26,
+   "faltan": 0
+  },
+  "Asia del Este": {
+   "objetivo": 39,
+   "cubiertos": 39,
+   "faltan": 0
+  },
+  "Europa no anglosajona": {
+   "objetivo": 65,
+   "cubiertos": 65,
+   "faltan": 0
+  },
+  "Bandas sonoras": {
+   "objetivo": 26,
+   "cubiertos": 26,
+   "faltan": 0
+  }
+ }
+}

@@ -1,0 +1,50 @@
+1;Café Tacvba;Re;1994;MX
+2;Gustavo Cerati;Bocanada;1999;AR
+3;Aterciopelados;La pipa de la paz;1996;CO
+4;Milton Nascimento & Lô Borges;Clube da Esquina;1972;BR
+5;Los Fabulosos Cadillacs;Fabulosos Calavera;1997;AR
+6;Os Mutantes;Os Mutantes;1968;BR
+7;Babasónicos;Jessico;2001;AR
+8;Maldita Vecindad y los Hijos del Quinto Patio;El circo;1991;MX
+9;Charly García;Clics modernos;1983;AR
+10;Julieta Venegas;Bueninvento;2000;MX
+11;Santana;Abraxas;1970;US
+12;Caifanes;El silencio;1992;MX
+13;Pescado Rabioso;Artaud;1973;AR
+14;Los Amigos Invisibles;The New Sound of the Venezuelan Gozadera;1998;VE
+15;Natalia Lafourcade;Hasta la raíz;2015;MX
+16;Soda Stereo;Canción animal;1990;AR
+17;Karnak;Karnak;1995;BR
+18;Roberto Carlos;Em ritmo de aventura;1967;BR
+19;Sumo;Llegando los monos;1986;AR
+20;Moris;Treinta minutos de vida;1970;AR
+21;Tribalistas;Tribalistas;2002;BR
+22;Fito Páez;El amor después del amor;1992;AR
+23;Los Prisioneros;Corazones;1990;CL
+24;Andrés Calamaro;El salmón;2000;AR
+25;Molotov;¿Dónde jugarán las niñas?;1997;MX
+26;Carlos Vives;El rock de mi pueblo;2004;CO
+27;Totem;Descarga;1972;UY
+28;Mon Laferte;Vol. 1;2015;CL
+29;Los Hermanos;Ventura;2003;BR
+30;Santa Sabina;Santa Sabina;1992;MX
+31;Eduardo Mateo;Mateo solo bien se lame;1972;UY
+32;Los Tres;Fome;1997;CL
+33;No Te Va Gustar;Este fuerte viento que sopla;2002;UY
+34;Os Paralamas do Sucesso;Selvagem?;1986;BR
+35;El Mató a un Policía Motorizado;La síntesis O'Konor;2017;AR
+36;La Nueva Banda;La gran feria;1973;CO
+37;El Gran Silencio;Chúntaros radio poder;2000;MX
+38;Traffic Sound;Virgin;1969;PE
+39;Puya;Fundamental;1999;PR
+40;Zoé;Memo Rex Commander y el corazón atómico de la Vía Láctea;2006;MX
+41;Rita Lee & Tutti Frutti;Fruto proibido;1975;BR
+42;Juanes;Un día normal;2002;CO
+43;Raul Seixas;Krig-ha, Bandolo!;1973;BR
+44;Génesis;Génesis;1972;CO
+45;Los Bunkers;Vida de perros;2005;CL
+46;Los Van Van;Los Van Van;1969;CU
+47;Los Jaivas;Alturas de Machu Picchu;1981;CL
+48;La Revolución de Emiliano Zapata;La Revolución de Emiliano Zapata;1971;MX
+49;Diamante Eléctrico;Mira lo que me hiciste hacer;2011;CO
+50;Los Shakers;La conferencia secreta del Toto's Bar;1968;UY

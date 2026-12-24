@@ -1,0 +1,28 @@
+0;Umm Kulthum;Enta Omri;1964;EG
+0;Umm Kulthum;Al Atlal;1966;EG
+0;Umm Kulthum;Alf Leila wa Leila;1969;EG
+0;Fairuz;Wahdon;1979;LB
+0;Fairuz;Maarifti Feek;1987;LB
+0;Fairuz;Kifak Inta;1991;LB
+0;Ziad Rahbani;Houdou Nisbi;1985;LB
+0;Rachid Taha;Diwan;1998;DZ
+0;Rachid Taha;Tékitoi;2004;DZ
+0;Khaled;Khaled;1992;DZ
+0;Khaled;Sahra;1996;DZ
+0;Cheikha Rimitti;Sidi Mansour;1994;DZ
+0;Souad Massi;Raoui;2001;DZ
+0;Omar Souleyman;Wenu Wenu;2013;SY
+0;Ofra Haza;Yemenite Songs;1984;IL
+0;Erkin Koray;Elektronik Türküler;1974;TR
+0;Barış Manço;2023;1975;TR
+0;Selda;Selda;1976;TR
+0;Sezen Aksu;Gülümse;1991;TR
+0;Anouar Brahem;Thimar;1998;TN
+0;Anouar Brahem;Le pas du chat noir;2002;TN
+0;Rabih Abou-Khalil;Blue Camel;1992;LB
+0;Mashrou' Leila;Raasük;2013;LB
+0;Hamza El Din;Escalay: The Water Wheel;1971;EG
+0;Master Musicians of Jajouka;Brian Jones Presents the Pipes of Pan at Joujouka;1971;MA
+0;Ali Hassan Kuban;From Nubia to Cairo;1989;EG
+0;Abdel Gadir Salim;Nujum al-Lail;1989;SD
+0;Kayhan Kalhor & Erdal Erzincan;The Wind;2006;IR

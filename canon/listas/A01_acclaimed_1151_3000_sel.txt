@@ -1,0 +1,458 @@
+1153;Diana Ross;Diana;1980;Disco
+1154;Bonnie Raitt;Nick of Time;1989;Blues Rock
+1159;Marilyn Manson;Antichrist Superstar;1996;Industrial Metal
+1163;Sonny Rollins;The Bridge;1962;Hard Bop
+1165;Miles Davis;Milestones;1958;Hard Bop
+1168;Bad Brains;I Against I;1986;Hardcore Punk
+1169;Aphex Twin;Syro;2014;IDM
+1173;Marty Robbins;Gunfighter Ballads and Trail Songs;1959;Country
+1177;Raekwon;Only Built 4 Cuban Linx... Pt II;2009;Hip Hop
+1178;Minor Threat;Out of Step;1983;Hardcore Punk
+1180;Fred Neil;Fred Neil;1966;Folk
+1182;Eric B. & Rakim;Follow the Leader;1988;Hip Hop
+1184;Ramones;It's Alive;1979;Punk Rock
+1189;Toots and The Maytals;Funky Kingston;1973;Reggae
+1192;Dolly Parton;Coat of Many Colors;1971;Country
+1195;Grandmaster Flash and The Furious Five;The Message;1982;Hip Hop
+1201;Boogie Down Productions;By All Means Necessary;1988;Hip Hop
+1206;Miles Davis;On the Corner;1972;Jazz Fusion
+1208;808 State;90;1989;Acid House
+1209;Ice Cube;AmeriKKKa's Most Wanted;1990;Hip Hop
+1213;Pharoah Sanders;Karma;1969;Spiritual Jazz
+1221;Neko Case;Fox Confessor Brings the Flood;2006;Alt-Country
+1222;Ultramagnetic MCs;Critical Beatdown;1988;Hip Hop
+1225;Kyuss;Blues for the Red Sun;1992;Stoner Metal
+1233;Clifton Chenier;Bogalusa Boogie;1975;Zydeco
+1234;Neu!;Neu! 75;1975;Krautrock
+1235;Sonny Rollins;Way Out West;1957;Hard Bop
+1239;Stevie Wonder;Music of My Mind;1972;Funk, Soul
+1249;John Coltrane;Coltrane "Live" at the Village Vanguard;1962;Modal Jazz
+1250;Sonny Rollins;A Night at the "Village Vanguard";1958;Hard Bop
+1251;Röyksopp;Melody A.M.;2001;Downtempo
+1253;Kraftwerk;Radio-Activity;1975;Electronic
+1255;EPMD;Strictly Business;1988;Hip Hop
+1256;The Roots;Phrenology;2002;Hip Hop
+1257;Dr. Dre;2001;1999;Hip Hop
+1258;Pierre Henry & Michel Colombier;Messe pour le temps présent;1967;Musique concrète
+1259;Ella Fitzgerald;Ella Fitzgerald Sings the George and Ira Gershwin Songbook;1959;Vocal Jazz
+1261;The Pharcyde;Bizarre Ride II the Pharcyde;1992;Hip Hop
+1264;Marvin Gaye;Midnight Love;1982;Soul
+1265;Jungle Brothers;Done by the Forces of Nature;1989;Hip Hop
+1267;Erykah Badu;New Amerykah Part One (4th World War);2008;Neo-Soul
+1268;Cesária Évora;Miss Perfumado;1992;Morna
+1269;Kyuss;Welcome to Sky Valley;1994;Stoner Metal
+1270;Harry Belafonte;Calypso;1956;Calypso
+1275;Ministry;Psalm 69;1992;Industrial Metal
+1276;The Paul Butterfield Blues Band;The Paul Butterfield Blues Band;1965;Electric Blues
+1279;Whitney Houston;Whitney Houston;1985;Contemporary R&B, Pop
+1282;Los Lobos;Kiko;1992;Tex-Mex
+1283;Autechre;Tri Repetae;1995;IDM
+1289;Norah Jones;Come Away with Me;2002;Vocal Jazz
+1290;Cecil Taylor;Unit Structures;1966;Free Jazz
+1291;Joan Baez;Joan Baez;1960;Folk
+1297;John Coltrane;Ascension;1966;Free Jazz
+1301;Korn;Korn;1994;Nu Metal
+1303;Terry Riley;In C;1968;Minimalism
+1306;Santana;Santana;1969;Latin Rock
+1307;John Coltrane;John Coltrane and Johnny Hartman;1963;Vocal Jazz
+1310;Loretta Lynn;Van Lear Rose;2004;Country
+1311;Burial;Burial;2006;Dubstep
+1312;James Brown;The Payback;1973;Funk
+1313;Motörhead;Overkill;1979;Heavy Metal
+1315;Gil Scott-Heron;Pieces of a Man;1971;Soul
+1318;Eric Clapton;Unplugged;1992;Acoustic Blues
+1322;Carla Bley & Paul Haines;Escalator Over the Hill;1971;Jazz
+1333;Mahavishnu Orchestra;Birds of Fire;1973;Jazz Fusion
+1334;Derrick May;Innovator;1991;Detroit Techno
+1338;Charles Mingus;Charles Mingus Presents Charles Mingus;1960;Avant-Garde Jazz
+1339;Culture;Two Sevens Clash;1977;Reggae
+1342;Rick James;Street Songs;1981;Funk
+1343;Miles Davis;Nefertiti;1968;Post-Bop
+1345;Uncle Tupelo;Anodyne;1993;Alt-Country
+1347;Chick Corea;Return to Forever;1972;Jazz Fusion
+1349;Judas Priest;British Steel;1980;Heavy Metal
+1355;Serge Gainsbourg;Aux armes et caetera;1979;Reggae
+1356;Dexter Gordon;Our Man in Paris;1963;Hard Bop
+1359;Art Blakey Quintet;A Night at Birdland Vol. 1;1954;Hard Bop
+1361;Ornette Coleman;Change of the Century;1960;Avant-Garde Jazz
+1368;Jean Michel Jarre;Oxygène;1976;Electronic
+1369;Brian Eno;Discreet Music;1975;Ambient
+1372;Little Simz;Grey Area;2019;Hip Hop
+1378;James Brown;'Live' at the Apollo, Volume II;1968;Funk
+1381;Napalm Death;Scum;1987;Grindcore
+1382;The Modern Jazz Quartet;Fontessa;1956;Cool Jazz
+1387;Michael Kiwanuka;Kiwanuka;2019;Soul
+1391;Aphex Twin;Selected Ambient Works Volume II;1994;Ambient
+1392;Nusrat Fateh Ali Khan;Mustt Mustt;1990;Qawwali
+1394;Benjamin Biolay;La Superbe;2009;Chanson
+1398;Tocotronic;Digital ist besser;1995;Indie Rock
+1401;Upsetters;Blackboard Jungle Dub;1973;Dub
+1402;Cypress Hill;Black Sunday;1993;Hip Hop
+1405;Blood Orange;Cupid Deluxe;2013;R&B
+1407;Hank Mobley;Soul Station;1960;Hard Bop
+1408;Dexter Gordon;Go;1962;Hard Bop
+1410;Einstürzende Neubauten;Kollaps;1981;Industrial
+1414;Terence Trent D'Arby;Introducing the Hardline According to Terence Trent D'Arby;1987;Soul
+1421;Can;Monster Movie;1969;Krautrock
+1433;Astor Piazzolla;Tango: Zero Hour;1986;Tango
+1435;Michel Polnareff;Polnareff's;1971;French Pop
+1444;Art Pepper;Art Pepper Meets the Rhythm Section;1957;Cool Jazz
+1449;Bad Brains;Bad Brains;1982;Hardcore Punk
+1454;Rubén Blades;Buscando América;1984;Salsa
+1455;Charlie Haden;Liberation Music Orchestra;1970;Jazz
+1458;The Field;From Here We Go Sublime;2007;Techno
+1459;Serge Gainsbourg;L'homme à tête de chou;1976;French Pop
+1462;Miles Davis;'Round About Midnight;1957;Hard Bop
+1465;Kaytranada;99.9%;2016;R&B
+1466;Miles Davis;Miles Smiles;1967;Post-Bop
+1477;Mary J. Blige;What's the 411?;1992;R&B
+1479;Philip Glass;Einstein on the Beach;1979;Minimalism
+1480;Ali Farka Touré with Ry Cooder;Talking Timbuktu;1994;Mande
+1485;Iron Maiden;Iron Maiden;1980;Heavy Metal
+1487;Flying Lotus;Los Angeles;2008;IDM
+1488;Todd Terje;It's Album Time;2014;Nu-Disco
+1492;Count Basie;April in Paris;1957;Big Band
+1493;Faust;So Far;1972;Krautrock
+1497;2Pac;Me Against the World;1995;Hip Hop
+1499;William Basinski;The Disintegration Loops;2002;Ambient
+1500;Kali Uchis;Isolation;2018;R&B
+1502;Millie Jackson;Caught Up;1974;Soul
+1503;Archie Shepp;Fire Music;1965;Avant-Garde Jazz
+1504;Booker T. & The MG's;Green Onions;1962;Soul
+1507;John Lee Hooker;The Healer;1989;Electric Blues
+1508;Betty Carter;The Audience with Betty Carter;1979;Vocal Jazz
+1512;Queensrÿche;Operation: Mindcrime;1988;Heavy Metal
+1513;Magic Sam;West Side Soul;1968;Chicago Blues
+1516;Al Green;The Belle Album;1977;Soul
+1518;Kamasi Washington;Heaven and Earth;2018;Spiritual Jazz
+1522;Caetano Veloso;Caetano Veloso;1968;Tropicália
+1534;Otis Redding;Live in Europe;1967;Soul
+1535;Luomo;Vocalcity;2000;House
+1536;Shania Twain;Come On Over;1997;Country
+1538;Cassandra Wilson;Blue Light 'til Dawn;1993;Vocal Jazz
+1541;Solomon Burke;Don't Give Up on Me;2002;Soul
+1545;Jlin;Black Origami;2017;Footwork
+1551;Underworld;Second Toughest in the Infants;1996;Techno
+1553;Nicolas Jaar;Space Is Only Noise;2011;Microhouse
+1555;Bunny Wailer;Blackheart Man;1976;Reggae
+1556;Four Tops;Reach Out;1967;Soul
+1561;Kris Kristofferson;Kristofferson;1970;Country
+1564;Willie Colón & Rubén Blades;Siembra;1978;Salsa
+1565;Oscar Peterson;Night Train;1963;Jazz
+1567;Jon Hopkins;Immunity;2013;IDM
+1569;Caetano Veloso;Estrangeiro;1989;MPB
+1570;Converge;All We Love We Leave Behind;2012;Metalcore
+1571;Black Star;Mos Def & Talib Kweli Are Black Star;1998;Hip Hop
+1572;Charles Mingus;Tijuana Moods;1962;Post-Bop
+1574;DJ Rashad;Double Cup;2013;Footwork
+1578;Jessie Ware;Devotion;2012;R&B
+1582;Parliament;Funkentelechy vs. the Placebo Syndrome;1977;Funk
+1584;Dave Holland;Conference of the Birds;1973;Avant-Garde Jazz
+1585;Ice Cube;Death Certificate;1991;Hip Hop
+1587;The Modern Jazz Quartet;Django;1956;Cool Jazz
+1588;The Orb;U.F.Orb;1992;Ambient House
+1590;Deee-Lite;World Clique;1990;House
+1597;Miranda Lambert;Crazy Ex-Girlfriend;2007;Country
+1599;Thundercat;Drunk;2017;Funk
+1601;Anthony Braxton;For Alto;1971;Free Jazz
+1602;Deutsch Amerikanische Freundschaft;Alles ist gut;1981;Neue Deutsche Welle
+1603;The Meters;Look-Ka Py Py;1970;Funk
+1605;Chick Corea;Now He Sings, Now He Sobs;1968;Post-Bop
+1608;Common;Like Water for Chocolate;2000;Hip Hop
+1613;Cecil Taylor;Conquistador!;1968;Free Jazz
+1615;Buju Banton;'Til Shiloh;1995;Reggae
+1616;Eminem;The Eminem Show;2002;Hip Hop
+1617;Billie Holiday;Lady Sings the Blues;1956;Vocal Jazz
+1619;Robert Cray;Strong Persuader;1986;Blues
+1624;Babatunde Olatunji;Drums of Passion;1960;African
+1627;John Zorn;Naked City;1990;Avant-Garde Jazz
+1629;50 Cent;Get Rich or Die Tryin';2003;Hip Hop
+1632;Bo Diddley;Go Bo Diddley;1959;Rhythm & Blues
+1633;Thelonious Monk;Monk's Music;1958;Hard Bop
+1637;Average White Band;AWB;1974;Funk
+1641;Big Joe Turner;The Boss of the Blues;1956;Rhythm & Blues
+1645;Peter Tosh;Legalize It;1976;Reggae
+1646;Donny Hathaway;Live;1972;Soul
+1647;Maxwell;Maxwell's Urban Hang Suite;1996;R&B
+1648;The Chemical Brothers;Surrender;1999;Big Beat
+1653;Blood Orange;Freetown Sound;2016;R&B
+1654;Killer Mike;R.A.P. Music;2012;Hip Hop
+1663;Manuel Göttsching;E2-E4;1984;Electronic
+1667;Etta James;Tell Mama;1968;Soul
+1671;Mastodon;Leviathan;2004;Progressive Metal
+1676;Black Sabbath;Heaven and Hell;1980;Heavy Metal
+1677;Van Morrison & The Chieftains;Irish Heartbeat;1988;Celtic Folk
+1679;McCoy Tyner;The Real McCoy;1967;Post-Bop
+1682;Ennio Morricone;Once Upon a Time in the West;1968;Film Score
+1685;Fingers Inc.;Another Side;1988;House
+1688;Sun Ra;Jazz in Silhouette;1958;Post-Bop
+1689;Brigitte Fontaine & Art Ensemble of Chicago;Comme à la radio;1970;Chamber Jazz
+1691;Sonny Clark;Cool Struttin';1958;Hard Bop
+1692;Kelela;Take Me Apart;2017;R&B
+1694;Blood Orange;Negro Swan;2018;R&B
+1695;A Guy Called Gerald;Black Secret Technology;1995;Drum and Bass
+1698;Nina Hagen Band;Nina Hagen Band;1978;Deutschrock
+1706;Jorge Ben;Samba Esquema Novo;1963;Samba
+1709;Miles Davis;At Plugged Nickel, Chicago;1976;Jazz
+1710;Shelby Lynne;I Am Shelby Lynne;1999;Country
+1712;João Gilberto;Chega de Saudade;1959;Bossa Nova
+1719;Ricardo Villalobos;Alcachofa;2003;Minimal Techno
+1723;Sizzla;Black Woman & Child;1997;Reggae
+1724;Khaled;Khaled;1992;Raï
+1725;Orchestra Baobab;Pirates Choice;1982;Afro-Cuban
+1735;Earth, Wind & Fire;That's the Way of the World;1975;Funk
+1741;Basement Jaxx;Rooty;2001;House
+1743;Bill Withers;Just As I Am;1971;Soul
+1744;Lady Gaga;The Fame Monster;2009;Pop
+1745;Big Youth;Screaming Target;1972;Reggae
+1746;The Bug;London Zoo;2008;Dancehall
+1753;Sampha;Process;2017;R&B
+1754;Sister Sledge;We Are Family;1979;Disco
+1759;Camarón;La leyenda del tiempo;1979;Flamenco
+1763;Waylon Jennings;Honky Tonk Heroes;1973;Country
+1764;Ice-T;O.G. Original Gangster;1991;Hip Hop
+1767;Amon Düül II;Phallus Dei;1969;Krautrock
+1774;Karlheinz Stockhausen;Kontakte;1960;Electroacoustic
+1777;The Tony Williams Lifetime;Emergency!;1969;Jazz Fusion
+1781;Germs;(GI);1979;Hardcore Punk
+1783;Erykah Badu;Mama's Gun;2000;Neo-Soul
+1785;Charles Mingus;Mingus Mingus Mingus Mingus Mingus;1964;Post-Bop
+1793;Pat Metheny;Pat Metheny Group;1978;Jazz Fusion
+1794;Faust;The Faust Tapes;1973;Krautrock
+1796;Various Artists;Tropicália ou Panis et Circencis;1968;Tropicália
+1798;Aretha Franklin;Young, Gifted and Black;1972;Soul
+1801;Alicia Keys;Songs in A Minor;2001;R&B
+1805;Black Uhuru;Red;1981;Reggae
+1811;Miles Davis;A Tribute to Jack Johnson;1971;Jazz Fusion
+1812;Amadou & Mariam;Dimanche à Bamako;2004;African
+1813;Shuggie Otis;Inspiration Information;1974;Soul
+1815;Afrika Bambaataa & Soulsonic Force;Planet Rock: The Album;1986;Electro
+1820;Aphex Twin;I Care Because You Do;1995;IDM
+1822;Ornette Coleman;Dancing in Your Head;1977;Avant-Garde Jazz
+1824;Orbital;In Sides;1996;Techno
+1832;The Temptations;All Directions;1972;Soul
+1833;Kruder & Dorfmeister;The K&D Sessions;1998;Trip Hop
+1841;Carl Craig;More Songs About Food and Revolutionary Art;1997;Detroit Techno
+1846;Suprême NTM;Paris sous les bombes;1995;French Hip Hop
+1849;Jimmy Smith;The Sermon!;1959;Soul Jazz
+1850;Giorgio Moroder;From Here to Eternity;1977;Disco
+1853;Augustus Pablo;East of the River Nile;1977;Reggae
+1863;Wayne Shorter;JuJu;1965;Modal Jazz
+1867;Horace Silver;Horace Silver and the Jazz Messengers;1955;Hard Bop
+1870;Baaba Maal & Mansour Seck;Djam Leelii;1983;Mbalax
+1872;Aretha Franklin;Spirit in the Dark;1970;Soul
+1873;Inner City;Paradise;1989;House
+1876;Miles Davis;Cookin' with the Miles Davis Quintet;1957;Hard Bop
+1877;Miles Davis;Steamin' with the Miles Davis Quintet;1961;Hard Bop
+1880;Ornette Coleman;This Is Our Music;1961;Avant-Garde Jazz
+1881;Jackie McLean;Let Freedom Ring;1962;Post-Bop
+1883;Bob Marley and The Wailers;Babylon by Bus;1978;Reggae
+1884;Art Ensemble of Chicago;Les Stances à Sophie;1970;Avant-Garde Jazz
+1885;Wild Tchoupitoulas;Wild Tchoupitoulas;1976;Funk
+1886;Curtis Mayfield;Curtis/Live!;1971;Soul
+1887;Dead Boys;Young Loud and Snotty;1977;Punk Rock
+1889;Ella Fitzgerald;Ella Fitzgerald Sings the Duke Ellington Songbook;1957;Vocal Jazz
+1892;Linton Kwesi Johnson;Bass Culture;1980;Reggae
+1893;Sarah Vaughan;Swingin' Easy;1954;Vocal Jazz
+1894;Sturgill Simpson;Metamodern Sounds in Country Music;2014;Country
+1896;Planxty;Planxty;1973;Irish Folk
+1897;Aaliyah;Aaliyah;2001;R&B
+1900;The Jayhawks;Tomorrow the Green Grass;1995;Alt-Country
+1902;Muddy Waters;Folk Singer;1964;Delta Blues
+1905;Ketama, Toumani Diabaté & Danny Thompson;Songhai;1988;Flamenco
+1907;Dizzy Gillespie;Groovin' High;1955;Bebop
+1908;Son Volt;Trace;1995;Alt-Country
+1919;João Gilberto;Amoroso;1977;Bossa Nova
+1920;Ahmad Jamal;At the Pershing: But Not for Me;1958;Jazz
+1925;George Russell;The Jazz Workshop;1957;Jazz
+1930;J. J. Johnson;The Eminent Jay Jay Johnson Volume 1;1953;Bebop
+1934;Sonny Rollins;Freedom Suite;1958;Hard Bop
+1935;Herbie Hancock;Takin' Off;1962;Hard Bop
+1936;Donny Hathaway;Extension of a Man;1973;Soul
+1937;Albert Collins;Ice Pickin';1978;Electric Blues
+1938;Alain Bashung;Play blessures;1982;Coldwave
+1939;Rahsaan Roland Kirk;The Inflated Tear;1968;Post-Bop
+1941;Venom;Black Metal;1982;Heavy Metal
+1945;Trio;Trio;1981;Neue Deutsche Welle
+1946;Townes Van Zandt;Live at the Old Quarter, Houston, Texas;1977;Country
+1949;Deafheaven;New Bermuda;2015;Black Metal
+1950;Salif Keita;Moffou;2002;Mande
+1953;Frank Sinatra and Antonio Carlos Jobim;Francis Albert Sinatra & Antonio Carlos Jobim;1967;Bossa Nova
+1954;Benny Carter;Further Definitions;1962;Swing
+1957;The Animals;The Animals;1964;British Blues
+1958;Curtis Mayfield;There's No Place Like America Today;1975;Soul
+1961;Skepta;Konnichiwa;2016;Grime
+1965;Jacques Brel;Brel;1977;Chanson
+1967;The Temptations;The Temptations Sing Smokey;1965;Soul
+1968;Mouse on Mars;Iaora Tahiti;1995;IDM
+1972;Dinah Washington;Dinah Jams;1954;Vocal Jazz
+1973;Dio;Holy Diver;1983;Heavy Metal
+1979;Dr. John;Dr. John's Gumbo;1972;New Orleans R&B
+1983;B.B. King;Live in Cook County Jail;1971;Electric Blues
+1984;Charlie Parker and Dizzy Gillespie;Bird and Diz;1952;Bebop
+1987;Nat King Cole;After Midnight;1957;Vocal Jazz
+1990;Minor Threat;Minor Threat;1981;Hardcore Punk
+1994;Gang Starr;Moment of Truth;1998;Hip Hop
+1998;Lambert, Hendricks and Ross;The Hottest New Group in Jazz;1959;Vocal Jazz
+1999;Pata Negra;Blues de la frontera;1988;Flamenco
+2000;Lee Morgan;Search for the New Land;1966;Post-Bop
+2002;UB40;Signing Off;1980;Reggae
+2003;Frank Ocean;Nostalgia, Ultra;2011;R&B
+2010;War;The World Is a Ghetto;1972;Funk
+2011;Barry White;Can't Get Enough;1974;Soul
+2018;Roberta Flack;First Take;1969;Soul
+2020;Stan Getz;Focus;1961;Cool Jazz
+2022;João Gilberto;João Gilberto;1973;Bossa Nova
+2023;Clifford Brown & Max Roach;Study in Brown;1955;Hard Bop
+2028;Nina Simone;Wild Is the Wind;1966;Soul
+2035;Aretha Franklin;Aretha Now;1968;Soul
+2045;Sam & Dave;Soul Men;1967;Soul
+2046;The Mighty Diamonds;Right Time;1976;Reggae
+2056;Bérurier Noir;Concerto pour détraqués;1985;Punk Rock
+2057;Joan Manuel Serrat;Mediterráneo;1971;Nueva canción
+2060;PFM;Storia di un minuto;1972;Progressive Rock
+2061;Janet Jackson;janet.;1993;R&B
+2063;Lightnin' Hopkins;Lightnin' Hopkins;1959;Acoustic Blues
+2072;Miles Davis;Relaxin' with the Miles Davis Quintet;1958;Hard Bop
+2075;Megadeth;Peace Sells... But Who's Buying?;1986;Thrash Metal
+2077;Walter Carlos;Switched-On Bach;1968;Electronic
+2078;Charlie Parker;Charlie Parker with Strings;1950;Bebop
+2082;Ton Steine Scherben;Keine Macht für Niemand;1972;Deutschrock
+2087;Herbie Hancock;Empyrean Isles;1964;Hard Bop
+2094;Wilson Pickett;The Exciting Wilson Pickett;1966;Soul
+2095;Ella Fitzgerald and Louis Armstrong;Porgy and Bess;1959;Vocal Jazz
+2101;Emmylou Harris;Pieces of the Sky;1975;Country
+2109;Guy Clark;Old No. 1;1975;Country
+2114;The Impressions;People Get Ready;1965;Soul
+2119;Anthrax;Among the Living;1987;Thrash Metal
+2121;Jorge Ben;África Brasil;1976;Samba
+2138;The Meters;Rejuvenation;1974;Funk
+2140;Shivkumar Sharma, Brijbhushan Kabra & Hariprasad Chaurasia;Call of the Valley;1968;Hindustani
+2145;Radio Futura;La canción de Juan Perro;1987;Pop Rock
+2148;Donny Hathaway;Everything Is Everything;1970;Soul
+2165;Slayer;Seasons in the Abyss;1990;Thrash Metal
+2172;Slipknot;Slipknot;1999;Nu Metal
+2173;The Temptations;Cloud Nine;1969;Soul
+2174;Gotan Project;La Revancha del Tango;2001;Electrotango
+2192;Fela Kuti;Sorrow Tears and Blood;1977;Afrobeat
+2199;Megadeth;Rust in Peace;1990;Thrash Metal
+2203;Bill Withers;Still Bill;1972;Soul
+2207;Judas Priest;Screaming for Vengeance;1982;Heavy Metal
+2212;Noir Désir;Des visages des figures;2001;Alternative Rock
+2216;Konono No. 1;Congotronics;2005;African
+2233;The O'Jays;Ship Ahoy;1973;Soul
+2238;James Carr;You Got My Mind Messed Up;1967;Soul
+2253;Chico Buarque;Construção;1971;MPB
+2254;Caetano Veloso;Transa;1972;MPB
+2257;Joe Ely;Honky Tonk Masquerade;1978;Country
+2268;Sons of Kemet;Your Queen Is a Reptile;2018;Jazz
+2272;Aretha Franklin;Aretha Live at Fillmore West;1971;Soul
+2281;Magma;Mëkanïk Dëstruktïẁ Kömmandöh;1973;Zeuhl
+2288;Steel Pulse;Handsworth Revolution;1978;Reggae
+2296;Willie Nelson;Phases and Stages;1974;Country
+2300;Johnny Cash;With His Hot and Blue Guitar;1957;Country
+2304;The Internet;Ego Death;2015;R&B
+2308;Parliament;The Clones of Dr. Funkenstein;1976;Funk
+2310;Cannonball Adderley;Mercy, Mercy, Mercy!;1967;Soul Jazz
+2314;Dixie Chicks;Wide Open Spaces;1998;Country
+2317;Justin Timberlake;Justified;2002;R&B
+2322;Tom Zé;Estudando o samba;1976;Samba
+2337;Kiko Veneno;Échate un cantecito;1992;Rumba flamenca
+2340;Gabinete Caligari;Cuatro rosas;1984;Pop Rock
+2341;Iron Maiden;Powerslave;1984;Heavy Metal
+2364;Jill Scott;Who Is Jill Scott?;2000;R&B
+2383;Mötley Crüe;Shout at the Devil;1983;Heavy Metal
+2389;Tinariwen;Aman Iman;2007;Tishoumaren
+2392;Dwight Yoakam;Guitars, Cadillacs, Etc., Etc.;1986;Country
+2401;Miguel;Wildheart;2015;R&B
+2402;Terry Callier;What Color Is Love;1972;Soul
+2404;Ray Charles;Genius + Soul = Jazz;1961;Soul
+2414;Ricky Nelson;Ricky Sings Again;1959;Country
+2420;Ali Farka Touré;Savane;2006;Mande
+2421;Alaska y Dinarama;Deseo carnal;1984;Pop Rock
+2427;Arvo Pärt;Tabula Rasa;1984;Minimalism
+2432;Element of Crime;Weißes Papier;1993;Liedermacher
+2434;Allen Toussaint;Southern Nights;1975;Soul
+2437;Labelle;Nightbirds;1974;Soul
+2454;Master Musicians of Jajouka;Brian Jones Presents the Pipes of Pan at Joujouka;1971;Arabic Folk
+2470;Slayer;South of Heaven;1988;Thrash Metal
+2480;Townes Van Zandt;The Late Great Townes Van Zandt;1972;Country
+2497;Radio Futura;La ley del desierto, la ley del mar;1984;Pop Rock
+2501;Harold Melvin & The Blue Notes;Wake Up Everybody;1975;Soul
+2503;Elis Regina & Antonio Carlos Jobim;Elis & Tom;1974;Bossa Nova
+2508;Scorpions;Lovedrive;1979;Heavy Metal
+2510;Jorge Ben;A Tábua de Esmeralda;1974;MPB
+2523;Bad Religion;Suffer;1988;Hardcore Punk
+2528;Lucio Dalla;Lucio Dalla;1979;Canzone
+2532;Solomon Burke;Rock 'n Soul;1964;Soul
+2537;Gilberto Gil;Gilberto Gil;1968;Tropicália
+2541;The Louvin Brothers;Tragic Songs of Life;1956;Country
+2542;Guy;Guy;1988;R&B
+2544;Nusrat Fateh Ali Khan;Devotional Songs;1992;Qawwali
+2547;En Vogue;Funky Divas;1992;R&B
+2548;Wayne Shorter feat. Milton Nascimento;Native Dancer;1975;Jazz Fusion
+2549;Usher;Confessions;2004;R&B
+2552;k.d. lang;Absolute Torch and Twang;1989;Country
+2556;Destiny's Child;The Writing's on the Wall;1999;R&B
+2561;Swamp Dogg;Total Destruction to Your Mind;1970;Soul
+2571;Fabrizio De André;Crêuza de mä;1984;Canzone
+2579;Ray Charles;Modern Sounds in Country and Western Music, Volume Two;1962;Soul
+2583;The Abyssinians;Satta Massagana;1976;Reggae
+2584;B.B. King;Singin' the Blues;1957;Electric Blues
+2595;Manu Chao;Próxima estación: Esperanza;2001;Latin Alternative
+2601;Champion Jack Dupree;Blues from the Gutter;1959;Piano Blues
+2602;George Clinton;Computer Games;1982;Funk
+2605;Willie Dixon;I Am the Blues;1970;Chicago Blues
+2607;Neurosis;Through Silver in Blood;1996;Sludge Metal
+2615;Rachid Taha;Diwan;1998;Raï
+2623;Sepultura;Chaos A.D.;1993;Thrash Metal
+2626;Los Planetas;Una semana en el motor de un autobús;1998;Indie Rock
+2650;Tinariwen;Imidiwan: Companions;2009;Tishoumaren
+2689;Macy Gray;On How Life Is;1999;R&B
+2692;MC Solaar;Prose combat;1994;French Hip Hop
+2700;Emmylou Harris;Elite Hotel;1975;Country
+2703;Garth Brooks;No Fences;1990;Country
+2709;Merle Haggard;Mama Tried;1968;Country
+2711;Melvins;Houdini;1993;Sludge Metal
+2712;Peter Tosh;Equal Rights;1977;Reggae
+2715;Judas Priest;Painkiller;1990;Heavy Metal
+2731;Jimmy Reed;Jimmy Reed at Carnegie Hall;1961;Chicago Blues
+2733;Bob Marley and The Wailers;Kaya;1978;Reggae
+2734;Veneno;Veneno;1977;Flamenco
+2745;Mahmoud Ahmed;Éthiopiques 7: Erè Mèla Mèla;1975;Ethio-Jazz
+2754;Nina Simone;Pastel Blues;1965;Soul
+2756;Jimmie Dale & The Flatlanders;More a Legend Than a Band;1972;Country
+2761;Behemoth;The Satanist;2014;Death Metal
+2764;Sonny Boy Williamson II;Down and Out Blues;1959;Chicago Blues
+2771;Antônio Carlos Jobim;Wave;1967;Bossa Nova
+2780;Bobby Womack;The Poet II;1984;Soul
+2789;The Gabby Pahinui Hawaiian Band;The Gabby Pahinui Hawaiian Band;1975;Slack-Key
+2792;Ali Farka Touré;The River;1990;Mande
+2793;Cameo;Word Up!;1986;Funk
+2800;Maxwell;BLACKsummers'night;2009;R&B
+2804;Marvin Gaye;Trouble Man;1972;Soul
+2811;Mbongwana Star;From Kinshasa;2015;African
+2843;Gilberto Gil & Jorge Ben;Gil & Jorge;1975;MPB
+2866;Antônio Carlos Jobim;The Composer of Desafinado, Plays;1963;Bossa Nova
+2871;Skip James;Today!;1966;Delta Blues
+2873;Novos Baianos;Acabou Chorare;1972;Samba
+2874;Earth, Wind & Fire;Gratitude;1975;Funk
+2877;Yellow Magic Orchestra;Solid State Survivor;1979;Synthpop
+2900;Freddie King;Let's Hide Away and Dance Away with Freddie King;1961;Electric Blues
+2902;Betty Davis;They Say I'm Different;1974;Funk
+2905;Max Romeo & The Upsetters;War ina Babylon;1976;Reggae
+2908;The Chieftains;The Chieftains 4;1973;Irish Folk
+2940;Mahalia Jackson;Newport 1958;1958;Gospel
+2954;Lonnie Johnson with Elmer Snowden;Blues and Ballads;1960;Acoustic Blues
+2957;Planxty;The Well Below the Valley;1973;Irish Folk
+2959;Otis Rush;Right Place, Wrong Time;1976;Electric Blues
+2960;Hound Dog Taylor and the HouseRockers;Hound Dog Taylor and the HouseRockers;1971;Electric Blues
+2961;Childish Gambino;"Awaken, My Love!";2016;Funk
+2968;Secos & Molhados;Secos & Molhados;1973;MPB
+2975;Youssou N'Dour;Nelson Mandela;1985;Mbalax
+2980;Taj Mahal;The Natch'l Blues;1968;Blues
+2981;The Jacksons;Triumph;1980;Funk
+2982;MC Solaar;Qui sème le vent récolte le tempo;1991;French Hip Hop
+2985;Funkadelic;Funkadelic;1970;Funk
+2996;Ladysmith Black Mambazo;Shaka Zulu;1987;Mbube
+2998;Gilberto Gil;Expresso 2222;1972;Tropicália

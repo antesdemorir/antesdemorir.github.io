@@ -1,0 +1,54 @@
+0;Astor Piazzolla;Adiós Nonino;1969;AR
+0;Astor Piazzolla;Libertango;1974;AR
+0;Astor Piazzolla;Tango: Zero Hour;1986;AR
+0;Astor Piazzolla & Horacio Ferrer;María de Buenos Aires;1968;AR
+0;Mercedes Sosa;Mujeres argentinas;1969;AR
+0;Mercedes Sosa;Cantata sudamericana;1972;AR
+0;Mercedes Sosa;Mercedes Sosa en Argentina;1982;AR
+0;Atahualpa Yupanqui;El payador perseguido;1965;AR
+0;Ariel Ramírez;Misa criolla;1964;AR
+0;Los Gatos;Los Gatos;1967;AR
+0;Sui Generis;Confesiones de invierno;1973;AR
+0;Sui Generis;Pequeñas anécdotas sobre las instituciones;1974;AR
+0;Pescado Rabioso;Pescado 2;1973;AR
+0;Vox Dei;La Biblia;1971;AR
+0;Pappo's Blues;Pappo's Blues;1971;AR
+0;Invisible;El jardín de los presentes;1976;AR
+0;Serú Girán;La grasa de las capitales;1979;AR
+0;Serú Girán;Bicicleta;1980;AR
+0;Spinetta Jade;Los niños que escriben en el cielo;1981;AR
+0;Luis Alberto Spinetta;Kamikaze;1982;AR
+0;Charly García;Yendo de la cama al living;1982;AR
+0;Charly García;Piano bar;1984;AR
+0;Los Abuelos de la Nada;Vasos y besos;1983;AR
+0;Los Twist;La dicha en movimiento;1983;AR
+0;V8;Luchando por el metal;1983;AR
+0;León Gieco;De Ushuaia a La Quiaca;1985;AR
+0;Fito Páez;Giros;1985;AR
+0;Virus;Locura;1985;AR
+0;Patricio Rey y sus Redonditos de Ricota;Gulp!;1985;AR
+0;Patricio Rey y sus Redonditos de Ricota;¡Bang! ¡Bang!... Estás liquidado;1989;AR
+0;Sumo;Llegando los monos;1986;AR
+0;Soda Stereo;Signos;1986;AR
+0;Rata Blanca;Magos, espadas y rosas;1990;AR
+0;Divididos;Acariciando lo áspero;1991;AR
+0;Hermética;Ácido argentino;1991;AR
+0;Fito Páez;El amor después del amor;1992;AR
+0;Los Fabulosos Cadillacs;Vasos vacíos;1993;AR
+0;Los Rodríguez;Sin documentos;1993;AR
+0;Illya Kuryaki and the Valderramas;Chaco;1995;AR
+0;Soda Stereo;Sueño Stereo;1995;AR
+0;Los Fabulosos Cadillacs;Fabulosos Calavera;1997;AR
+0;Bersuit Vergarabat;Libertinaje;1998;AR
+0;Gustavo Santaolalla;Ronroco;1998;AR
+0;Andrés Calamaro;Honestidad brutal;1999;AR
+0;Gustavo Cerati;Bocanada;1999;AR
+0;Babasónicos;Jessico;2001;AR
+0;Bajofondo;Bajofondo Tango Club;2002;AR
+0;Babasónicos;Infame;2003;AR
+0;Gustavo Cerati;Ahí vamos;2006;AR
+0;Juana Molina;Son;2006;AR
+0;Dino Saluzzi;Kultrum;1983;AR
+0;Gato Barbieri;Chapter One: Latin America;1973;AR
+0;Wos;Caravana;2019;AR
+0;Nathy Peluso;Calambre;2020;AR
