@@ -13000,106 +13000,6 @@
 "interpretes": null
 },
 {
-"id": "bb9a14ab3c",
-"cupo": "Rock",
-"titulo": "Rubber Soul",
-"anio": 1965,
-"artista": "The Beatles",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "92ae00669f",
-"cupo": "Electrónica",
-"titulo": "\"Heroes\"",
-"anio": 1977,
-"artista": "David Bowie",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "4c087caee1",
-"cupo": "Rock",
-"titulo": "Ocean Rain",
-"anio": 1984,
-"artista": "Echo and the Bunnymen",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "5338387d2f",
-"cupo": "Rock",
-"titulo": "Neon Bible",
-"anio": 2007,
-"artista": "Arcade Fire",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "d348613466",
-"cupo": "Rock",
-"titulo": "Suede",
-"anio": 1993,
-"artista": "Suede",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "831d38b1d7",
-"cupo": "Rock",
-"titulo": "Oracular Spectacular",
-"anio": 2007,
-"artista": "MGMT",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "eaba155ab2",
-"cupo": "Rock",
-"titulo": "The Boatman's Call",
-"anio": 1997,
-"artista": "Nick Cave & The Bad Seeds",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "041c1d193c",
-"cupo": "Rock",
-"titulo": "Low-Life",
-"anio": 1985,
-"artista": "New Order",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "6b41e1aac8",
-"cupo": "Rock",
-"titulo": "Aladdin Sane",
-"anio": 1973,
-"artista": "David Bowie",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "2c47e45b63",
-"cupo": "Rock",
-"titulo": "Isn't Anything",
-"anio": 1988,
-"artista": "My Bloody Valentine",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
 "id": "49aa597499",
 "cupo": "Rock",
 "titulo": "Hail to the Thief",
@@ -13250,1491 +13150,11 @@
 "interpretes": null
 },
 {
-"id": "be1c2d715f",
-"cupo": "Rock",
-"titulo": "Rust Never Sleeps",
-"anio": 1979,
-"artista": "Neil Young & Crazy Horse",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "af6e8b46b0",
-"cupo": "Rock",
-"titulo": "The Holy Bible",
-"anio": 1994,
-"artista": "Manic Street Preachers",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "83e635de26",
-"cupo": "Rock",
-"titulo": "Led Zeppelin IV",
-"anio": 1971,
-"artista": "Led Zeppelin",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "4cb9862b15",
-"cupo": "Rock",
-"titulo": "Mr. Tambourine Man",
-"anio": 1965,
-"artista": "The Byrds",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "17dc2fb735",
-"cupo": "Rock",
-"titulo": "Bossanova",
-"anio": 1990,
-"artista": "Pixies",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "3813661905",
-"cupo": "Rock",
-"titulo": "Surf's Up",
-"anio": 1971,
-"artista": "The Beach Boys",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "5aae610b33",
-"cupo": "Rock",
-"titulo": "Sound Affects",
-"anio": 1980,
-"artista": "The Jam",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "8c0d36c8d9",
-"cupo": "Rock",
-"titulo": "Copper Blue",
-"anio": 1992,
-"artista": "Sugar",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "6b91675797",
-"cupo": "Rock",
-"titulo": "So",
-"anio": 1986,
-"artista": "Peter Gabriel",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "9b37fd8563",
-"cupo": "Rock",
-"titulo": "16 Lovers Lane",
-"anio": 1988,
-"artista": "The Go-Betweens",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "d14514e38a",
-"cupo": "Rock",
-"titulo": "Dog Man Star",
-"anio": 1994,
-"artista": "Suede",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "8754c6058a",
-"cupo": "Rock",
-"titulo": "A Wizard, a True Star",
-"anio": 1973,
-"artista": "Todd Rundgren",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "bc1533de06",
-"cupo": "Rock",
-"titulo": "Dirty",
-"anio": 1992,
-"artista": "Sonic Youth",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "2a7e745777",
-"cupo": "Rock",
-"titulo": "Tonight's the Night",
-"anio": 1975,
-"artista": "Neil Young",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "aecce4e8b6",
-"cupo": "Rock",
-"titulo": "This Is Hardcore",
-"anio": 1998,
-"artista": "Pulp",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "f33c67d354",
-"cupo": "Rock",
-"titulo": "Abattoir Blues / The Lyre of Orpheus",
-"anio": 2004,
-"artista": "Nick Cave & The Bad Seeds",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "1121199e1a",
-"cupo": "Rock",
-"titulo": "Vauxhall and I",
-"anio": 1994,
-"artista": "Morrissey",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "23d6f7ad48",
-"cupo": "Rock",
-"titulo": "American Dream",
-"anio": 2017,
-"artista": "LCD Soundsystem",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "7a297f1636",
-"cupo": "Rock",
-"titulo": "Green",
-"anio": 1988,
-"artista": "R.E.M.",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "c13608ebe8",
-"cupo": "Rock",
-"titulo": "Foo Fighters",
-"anio": 1995,
-"artista": "Foo Fighters",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "7f5e1bc733",
-"cupo": "Rock",
-"titulo": "No Other",
-"anio": 1974,
-"artista": "Gene Clark",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "8e8bb11870",
-"cupo": "Rock",
-"titulo": "Elastica",
-"anio": 1995,
-"artista": "Elastica",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0f140b427c",
-"cupo": "Rock",
-"titulo": "John Wesley Harding",
-"anio": 1967,
-"artista": "Bob Dylan",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "f42cbc9398",
-"cupo": "Rock",
-"titulo": "Heaven or Las Vegas",
-"anio": 1990,
-"artista": "Cocteau Twins",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "df48c63f84",
-"cupo": "Rock",
-"titulo": "Young Americans",
-"anio": 1975,
-"artista": "David Bowie",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "119beec54f",
-"cupo": "Rock",
-"titulo": "AM",
-"anio": 2013,
-"artista": "Arctic Monkeys",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "b935258b41",
-"cupo": "Rock",
-"titulo": "Hot Fuss",
-"anio": 2004,
-"artista": "The Killers",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "81d1b71166",
-"cupo": "Rock",
-"titulo": "Giant Steps",
-"anio": 1993,
-"artista": "The Boo Radleys",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a17c20781e",
-"cupo": "Rock",
-"titulo": "Atomizer",
-"anio": 1986,
-"artista": "Big Black",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "53486fd256",
-"cupo": "Rock",
-"titulo": "Murder Ballads",
-"anio": 1996,
-"artista": "Nick Cave and The Bad Seeds",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "96e0584db2",
-"cupo": "Rock",
-"titulo": "Radio City",
-"anio": 1974,
-"artista": "Big Star",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e273fe99e4",
-"cupo": "Rock",
-"titulo": "The Libertines",
-"anio": 2004,
-"artista": "The Libertines",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "2c089fb66f",
-"cupo": "Rock",
-"titulo": "Aftermath",
-"anio": 1966,
-"artista": "The Rolling Stones",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "efdde3e691",
-"cupo": "Rock",
-"titulo": "Beautiful Freak",
-"anio": 1996,
-"artista": "Eels",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e19e8d79e1",
-"cupo": "Rock",
-"titulo": "The Who Sell Out",
-"anio": 1967,
-"artista": "The Who",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "fdf98ddb86",
-"cupo": "Rock",
-"titulo": "It's a Shame About Ray",
-"anio": 1992,
-"artista": "The Lemonheads",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "da34d216db",
-"cupo": "Rock",
-"titulo": "From Elvis in Memphis",
-"anio": 1969,
-"artista": "Elvis Presley",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a555d6f288",
-"cupo": "Rock",
-"titulo": "In the Aeroplane Over the Sea",
-"anio": 1998,
-"artista": "Neutral Milk Hotel",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "3853deba01",
-"cupo": "Rock",
-"titulo": "At Fillmore East",
-"anio": 1971,
-"artista": "The Allman Brothers Band",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "2f184e3e75",
-"cupo": "Rock",
-"titulo": "Californication",
-"anio": 1999,
-"artista": "Red Hot Chili Peppers",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "20c4c3e2ed",
-"cupo": "Rock",
-"titulo": "All Things Must Pass",
-"anio": 1970,
-"artista": "George Harrison",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "1cecc20b29",
-"cupo": "Rock",
-"titulo": "More Songs About Buildings and Food",
-"anio": 1978,
-"artista": "Talking Heads",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "7df62a2721",
-"cupo": "Rock",
-"titulo": "Rocks",
-"anio": 1976,
-"artista": "Aerosmith",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "26c99e51da",
-"cupo": "Rock",
-"titulo": "I Can Hear the Heart Beating As One",
-"anio": 1997,
-"artista": "Yo La Tengo",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "31b936df0b",
-"cupo": "Rock",
-"titulo": "The Cars",
-"anio": 1978,
-"artista": "The Cars",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a9f510344c",
-"cupo": "Rock",
-"titulo": "Time (The Revelator)",
-"anio": 2001,
-"artista": "Gillian Welch",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a742775aec",
-"cupo": "Rock",
-"titulo": "Something/Anything?",
-"anio": 1972,
-"artista": "Todd Rundgren",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "ebb14ed795",
-"cupo": "Rock",
-"titulo": "Cosmo's Factory",
-"anio": 1970,
-"artista": "Creedence Clearwater Revival",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e925697d82",
-"cupo": "Rock",
-"titulo": "For Emma, Forever Ago",
-"anio": 2007,
-"artista": "Bon Iver",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "bd86b81839",
-"cupo": "Rock",
-"titulo": "Scary Monsters (And Super Creeps)",
-"anio": 1980,
-"artista": "David Bowie",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "df95f4d498",
-"cupo": "Rock",
-"titulo": "Moving Pictures",
-"anio": 1981,
-"artista": "Rush",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "ad43bc92d5",
-"cupo": "Rock",
-"titulo": "Brothers in Arms",
-"anio": 1985,
-"artista": "Dire Straits",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "94bec566dd",
-"cupo": "Rock",
-"titulo": "Willy and the Poor Boys",
-"anio": 1969,
-"artista": "Creedence Clearwater Revival",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "aa2301d1a6",
-"cupo": "Rock",
-"titulo": "The Gilded Palace of Sin",
-"anio": 1969,
-"artista": "The Flying Burrito Bros",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "4138f9a4ee",
-"cupo": "Rock",
-"titulo": "Surrealistic Pillow",
-"anio": 1967,
-"artista": "Jefferson Airplane",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "442ec8a92d",
-"cupo": "Rock",
-"titulo": "Paul Simon",
-"anio": 1972,
-"artista": "Paul Simon",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "36c7dd1b4e",
-"cupo": "Rock",
-"titulo": "The Idler Wheel",
-"anio": 2012,
-"artista": "Fiona Apple",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "3e021dee8c",
-"cupo": "Rock",
-"titulo": "I Do Not Want What I Haven't Got",
-"anio": 1990,
-"artista": "Sinéad O'Connor",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "29dc89ad85",
-"cupo": "Rock",
-"titulo": "Close to the Edge",
-"anio": 1972,
-"artista": "Yes",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "260454b751",
-"cupo": "Rock",
-"titulo": "The Stooges",
-"anio": 1969,
-"artista": "The Stooges",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "d4da092799",
-"cupo": "Rock",
-"titulo": "Eagles",
-"anio": 1972,
-"artista": "Eagles",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "92c5509034",
-"cupo": "Rock",
-"titulo": "Something Else by the Kinks",
-"anio": 1967,
-"artista": "The Kinks",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "58925e8c08",
-"cupo": "Rock",
-"titulo": "The Suburbs",
-"anio": 2010,
-"artista": "Arcade Fire",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "1a65bcf5d7",
-"cupo": "Rock",
-"titulo": "#1 Record",
-"anio": 1972,
-"artista": "Big Star",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "2c4752b955",
-"cupo": "Rock",
-"titulo": "To Bring You My Love",
-"anio": 1995,
-"artista": "PJ Harvey",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "d65ac5b46d",
-"cupo": "Rock",
-"titulo": "The Smiths",
-"anio": 1984,
-"artista": "The Smiths",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "fa2fe7bc4f",
-"cupo": "Rock",
-"titulo": "I Want to See the Bright Lights Tonight",
-"anio": 1974,
-"artista": "Richard and Linda Thompson",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "5370d580f0",
-"cupo": "Rock",
-"titulo": "Turn On the Bright Lights",
-"anio": 2002,
-"artista": "Interpol",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0fc008cf7d",
-"cupo": "Rock",
-"titulo": "This Is Happening",
-"anio": 2010,
-"artista": "LCD Soundsystem",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "024b620ad0",
-"cupo": "Rock",
-"titulo": "Songs for the Deaf",
-"anio": 2002,
-"artista": "Queens of the Stone Age",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "f7d1a0fe7a",
-"cupo": "Rock",
-"titulo": "Vampire Weekend",
-"anio": 2008,
-"artista": "Vampire Weekend",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e3ead7e124",
-"cupo": "Rock",
-"titulo": "The River",
-"anio": 1980,
-"artista": "Bruce Springsteen",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0ad878c9f4",
-"cupo": "Rock",
-"titulo": "Kimono My House",
-"anio": 1974,
-"artista": "Sparks",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "aa2ffc4aab",
-"cupo": "Rock",
-"titulo": "Up the Bracket",
-"anio": 2002,
-"artista": "The Libertines",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "ade25f16d5",
-"cupo": "Rock",
-"titulo": "Boxer",
-"anio": 2007,
-"artista": "The National",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "5c68bebcd1",
-"cupo": "Rock",
-"titulo": "Damn the Torpedoes",
-"anio": 1979,
-"artista": "Tom Petty and The Heartbreakers",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0ad3310959",
-"cupo": "Rock",
-"titulo": "Spirit of Eden",
-"anio": 1988,
-"artista": "Talk Talk",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "c0fbf00966",
-"cupo": "Rock",
-"titulo": "Quadrophenia",
-"anio": 1973,
-"artista": "The Who",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "109874b80c",
-"cupo": "Rock",
-"titulo": "Please Please Me/Introducing...The Beatles",
-"anio": 1963,
-"artista": "The Beatles",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a34122bf5a",
-"cupo": "Rock",
-"titulo": "Chutes Too Narrow",
-"anio": 2003,
-"artista": "The Shins",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a99da2b4da",
-"cupo": "Rock",
-"titulo": "Pinkerton",
-"anio": 1996,
-"artista": "Weezer",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "82f2b6b8bd",
-"cupo": "Rock",
-"titulo": "Desire",
-"anio": 1976,
-"artista": "Bob Dylan",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "3faf54280d",
-"cupo": "Rock",
-"titulo": "Relationship of Command",
-"anio": 2000,
-"artista": "At the Drive-In",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "cdd12cf6fc",
-"cupo": "Rock",
-"titulo": "I'm Wide Awake, It's Morning",
-"anio": 2005,
-"artista": "Bright Eyes",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0360a00646",
-"cupo": "Rock",
-"titulo": "Strange Mercy",
-"anio": 2011,
-"artista": "St. Vincent",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "acecd8894e",
-"cupo": "Rock",
-"titulo": "The Beach Boys Today!",
-"anio": 1965,
-"artista": "The Beach Boys",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "ec6d87049a",
-"cupo": "Rock",
-"titulo": "Silent Alarm",
-"anio": 2005,
-"artista": "Bloc Party",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "cc1e64723c",
-"cupo": "Rock",
-"titulo": "Lifes Rich Pageant",
-"anio": 1986,
-"artista": "R.E.M.",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "fa385be96f",
-"cupo": "Rock",
-"titulo": "A Nod Is As Good As A Wink...To A Blind Horse",
-"anio": 1971,
-"artista": "Faces",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "b0c5ae5eb2",
-"cupo": "Rock",
-"titulo": "Untitled ",
-"anio": 1971,
-"artista": "Led Zeppelin",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "fd5009d98b",
-"cupo": "Rock",
-"titulo": "Band On The Run",
-"anio": 1973,
-"artista": "Wings",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "d6073f393a",
-"cupo": "Rock",
-"titulo": "3rd",
-"anio": 1978,
-"artista": "Big Star",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "fa27f059da",
-"cupo": "Rock",
-"titulo": "Metal Box",
-"anio": 1979,
-"artista": "Public Image Limited",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "9d87d1d33a",
-"cupo": "Rock",
-"titulo": "Tusk",
-"anio": 1979,
-"artista": "Fleetwood Mac",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "518e8eabc6",
-"cupo": "Rock",
-"titulo": "Too-Rye-Ay",
-"anio": 1982,
-"artista": "Kevin Rowland, Dexys Midnight Runners",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0fdc806f42",
-"cupo": "Rock",
-"titulo": "Don't Stand Me Down",
-"anio": 1985,
-"artista": "Dexys Midnight Runners",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "ac23a94652",
-"cupo": "Rock",
-"titulo": "Blood & Chocolate",
-"anio": 1986,
-"artista": "Elvis Costello & The Attractions",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "b435a14521",
-"cupo": "Rock",
-"titulo": "Lazer Guided Melodies",
-"anio": 1992,
-"artista": "Spiritualized",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "c7e9f99d1f",
-"cupo": "Rock",
-"titulo": "Modern Life Is Rubbish",
-"anio": 1993,
-"artista": "Blur",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "b90a076cce",
-"cupo": "Rock",
-"titulo": "A Northern Soul",
-"anio": 1995,
-"artista": "The Verve",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "518a78969f",
-"cupo": "Rock",
-"titulo": "1977",
-"anio": 1996,
-"artista": "Ash",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "7c154e7832",
-"cupo": "Rock",
-"titulo": "Dust",
-"anio": 1996,
-"artista": "Screaming Trees",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a64d3a3ce2",
-"cupo": "Rock",
-"titulo": "Fuzzy Logic",
-"anio": 1996,
-"artista": "Super Furry Animals",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "3ac9dbd49f",
-"cupo": "Rock",
-"titulo": "Celebrity Skin",
-"anio": 1998,
-"artista": "Hole",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e0d7b634e5",
-"cupo": "Rock",
-"titulo": "H.M.S. Fable",
-"anio": 1999,
-"artista": "Shack",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "90987ce619",
-"cupo": "Rock",
-"titulo": "Le Tigre",
-"anio": 1999,
-"artista": "Le Tigre",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "25b86a185f",
-"cupo": "Rock",
-"titulo": "Lost Souls",
-"anio": 2000,
-"artista": "Doves",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "df0ac10419",
-"cupo": "Rock",
-"titulo": "Gold",
-"anio": 2001,
-"artista": "Ryan Adams",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "57e5ba48e6",
-"cupo": "Rock",
-"titulo": "The Coral",
-"anio": 2002,
-"artista": "The Coral",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "7c9baed1ef",
-"cupo": "Rock",
-"titulo": "Want One",
-"anio": 2003,
-"artista": "Rufus Wainwright",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "7dfbf11e34",
-"cupo": "Rock",
-"titulo": "Youth & Young Manhood",
-"anio": 2003,
-"artista": "Kings Of Leon",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "504597ba4f",
-"cupo": "Rock",
-"titulo": "Aha Shake Heartbreak",
-"anio": 2004,
-"artista": "Kings Of Leon",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "2760a68d35",
-"cupo": "Rock",
-"titulo": "Get Behind Me Satan",
-"anio": 2005,
-"artista": "The White Stripes",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "8d325c1333",
-"cupo": "Rock",
-"titulo": "Myths Of The Near Future",
-"anio": 2007,
-"artista": "Klaxons",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "1ec6295f3e",
-"cupo": "Rock",
-"titulo": "Two Dancers",
-"anio": 2009,
-"artista": "Wild Beasts",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "53ed299e73",
-"cupo": "Rock",
-"titulo": "The Head on the Door",
-"anio": 1985,
-"artista": "The Cure",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "d01875d066",
-"cupo": "Rock",
-"titulo": "Hatful of Hollow",
-"anio": 1984,
-"artista": "The Smiths",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "9cd76925f8",
-"cupo": "Rock",
-"titulo": "Chairs Missing",
-"anio": 1978,
-"artista": "Wire",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "65fb6f7263",
-"cupo": "Rock",
-"titulo": "An Awesome Wave",
-"anio": 2012,
-"artista": "alt-J",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0caece375d",
-"cupo": "Rock",
-"titulo": "Alligator",
-"anio": 2005,
-"artista": "The National",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "db58501f00",
-"cupo": "Rock",
-"titulo": "13",
-"anio": 1999,
-"artista": "Blur",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "a828f00820",
-"cupo": "Rock",
-"titulo": "Mirrored",
-"anio": 2007,
-"artista": "Battles",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "1c82df5e65",
-"cupo": "Rock",
-"titulo": "In the Court of the Crimson King",
-"anio": 1969,
-"artista": "King Crimson",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e19d656e88",
-"cupo": "Rock",
-"titulo": "Help!",
-"anio": 1965,
-"artista": "The Beatles",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e98af3b68e",
-"cupo": "Rock",
-"titulo": "Trouble Will Find Me",
-"anio": 2013,
-"artista": "The National",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "5070603ebb",
-"cupo": "Rock",
-"titulo": "Back in the USA",
-"anio": 1970,
-"artista": "MC5",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "ba47029b1e",
-"cupo": "Rock",
-"titulo": "Young Team",
-"anio": 1997,
-"artista": "Mogwai",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "b924d328cb",
-"cupo": "Rock",
-"titulo": "Lost in the Dream",
-"anio": 2014,
-"artista": "The War on Drugs",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "c72e8b1188",
-"cupo": "Rock",
-"titulo": "Mutations",
-"anio": 1998,
-"artista": "Beck",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "15b69e046d",
-"cupo": "Rock",
-"titulo": "Bleach",
-"anio": 1989,
-"artista": "Nirvana",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "d3cf80d473",
-"cupo": "Rock",
-"titulo": "Fleet Foxes",
-"anio": 2008,
-"artista": "Fleet Foxes",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "984f0b17b6",
-"cupo": "Rock",
-"titulo": "My Generation/The Who Sings My Generation",
-"anio": 1965,
-"artista": "The Who",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "70d3223384",
-"cupo": "Rock",
-"titulo": "Superunknown",
-"anio": 1994,
-"artista": "Soundgarden",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "f007f6376d",
-"cupo": "Rock",
-"titulo": "Freak Out!",
-"anio": 1966,
-"artista": "The Mothers of Invention",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "48e5683c9f",
-"cupo": "Rock",
-"titulo": "Time Out of Mind",
-"anio": 1997,
-"artista": "Bob Dylan",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "ef35e616e4",
-"cupo": "Rock",
-"titulo": "L.A. Woman",
-"anio": 1971,
-"artista": "The Doors",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "342dac7976",
-"cupo": "Rock",
-"titulo": "Houses of the Holy",
-"anio": 1973,
-"artista": "Led Zeppelin",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "c9e3400a60",
-"cupo": "Rock",
-"titulo": "Primary Colours",
-"anio": 2009,
-"artista": "The Horrors",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "c3be02ea46",
-"cupo": "Rock",
-"titulo": "Highway to Hell",
-"anio": 1979,
-"artista": "AC/DC",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0c4cb44e16",
-"cupo": "Rock",
-"titulo": "I Am a Bird Now",
-"anio": 2005,
-"artista": "Antony and The Johnsons",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "54747fe77d",
-"cupo": "Hip-hop",
-"titulo": "808s & Heartbreak",
-"anio": 2008,
-"artista": "Kanye West",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "32f5480cbc",
-"cupo": "Rock",
-"titulo": "Violent Femmes",
-"anio": 1983,
-"artista": "Violent Femmes",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "fd2a8f1e33",
-"cupo": "Rock",
-"titulo": "The Notorious Byrd Brothers",
-"anio": 1968,
-"artista": "The Byrds",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "77064244a3",
-"cupo": "Rock",
-"titulo": "I See a Darkness",
-"anio": 1999,
-"artista": "Bonnie \"Prince\" Billy",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
 "id": "94bc1b3ce8",
 "cupo": "Metal/punk",
 "titulo": "Screaming for Vengeance",
 "anio": 1982,
 "artista": "Judas Priest",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e6f5a9edba",
-"cupo": "Rock",
-"titulo": "Machine Head",
-"anio": 1972,
-"artista": "Deep Purple",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "52dea6dc3f",
-"cupo": "Rock",
-"titulo": "Badmotorfinger",
-"anio": 1991,
-"artista": "Soundgarden",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "616e1f527d",
-"cupo": "Rock",
-"titulo": "War",
-"anio": 1983,
-"artista": "U2",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "56d96d6b06",
-"cupo": "Rock",
-"titulo": "With the Beatles/Meet the Beatles!",
-"anio": 1963,
-"artista": "The Beatles",
 "compositor": null,
 "obra": null,
 "interpretes": null
@@ -14750,236 +13170,6 @@
 "interpretes": null
 },
 {
-"id": "4ecd79f724",
-"cupo": "Rock",
-"titulo": "Hot Rats",
-"anio": 1969,
-"artista": "Frank Zappa",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "db0eb98a80",
-"cupo": "Rock",
-"titulo": "Halcyon Digest",
-"anio": 2010,
-"artista": "Deerhunter",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "263df2cc45",
-"cupo": "Rock",
-"titulo": "Bookends",
-"anio": 1968,
-"artista": "Simon and Garfunkel",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "0cc0697509",
-"cupo": "Rock",
-"titulo": "Talking Heads: 77",
-"anio": 1977,
-"artista": "Talking Heads",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "1d7b3b0e2c",
-"cupo": "Rock",
-"titulo": "Paris 1919",
-"anio": 1973,
-"artista": "John Cale",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "6799e0f093",
-"cupo": "Rock",
-"titulo": "Sister",
-"anio": 1987,
-"artista": "Sonic Youth",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "cecb764491",
-"cupo": "Rock",
-"titulo": "Green River",
-"anio": 1969,
-"artista": "Creedence Clearwater Revival",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "237a87f014",
-"cupo": "Rock",
-"titulo": "Live / Dead",
-"anio": 1969,
-"artista": "Grateful Dead",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "3cd2801349",
-"cupo": "Rock",
-"titulo": "Tubular Bells",
-"anio": 1973,
-"artista": "Mike Oldfield",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "979ebebe17",
-"cupo": "Rock",
-"titulo": "Document",
-"anio": 1987,
-"artista": "R.E.M.",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "58be245865",
-"cupo": "Rock",
-"titulo": "Pretzel Logic",
-"anio": 1974,
-"artista": "Steely Dan",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "4927784968",
-"cupo": "Rock",
-"titulo": "Toys in the Attic",
-"anio": 1975,
-"artista": "Aerosmith",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "655eba8dcb",
-"cupo": "Rock",
-"titulo": "The \"Chirping\" Crickets",
-"anio": 1957,
-"artista": "The Crickets",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "5cde017d20",
-"cupo": "Rock",
-"titulo": "Millions Now Living Will Never Die",
-"anio": 1996,
-"artista": "Tortoise",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "dedf3ee0fe",
-"cupo": "Rock",
-"titulo": "Reggatta de Blanc",
-"anio": 1979,
-"artista": "The Police",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "4d24a6612c",
-"cupo": "Rock",
-"titulo": "Tracy Chapman",
-"anio": 1988,
-"artista": "Tracy Chapman",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "38b5bc0e6c",
-"cupo": "Rock",
-"titulo": "Armed Forces",
-"anio": 1979,
-"artista": "Elvis Costello and The Attractions",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "e723d33cec",
-"cupo": "Rock",
-"titulo": "The Nightfly",
-"anio": 1982,
-"artista": "Donald Fagen",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "8900bdd8ab",
-"cupo": "Rock",
-"titulo": "Sometimes I Wish We Were an Eagle",
-"anio": 2009,
-"artista": "Bill Callahan",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "8763a0a0bd",
-"cupo": "Rock",
-"titulo": "Nick of Time",
-"anio": 1989,
-"artista": "Bonnie Raitt",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "5b4b74e867",
-"cupo": "Rock",
-"titulo": "Deep Purple in Rock",
-"anio": 1970,
-"artista": "Deep Purple",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "31f7cd7993",
-"cupo": "Rock",
-"titulo": "Nothing's Shocking",
-"anio": 1988,
-"artista": "Jane's Addiction",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
-"id": "3b65d1995b",
-"cupo": "Rock",
-"titulo": "High Land, Hard Rain",
-"anio": 1983,
-"artista": "Aztec Camera",
-"compositor": null,
-"obra": null,
-"interpretes": null
-},
-{
 "id": "5175af3385",
 "cupo": "Metal/punk",
 "titulo": "L.A.M.F.",
@@ -14990,11 +13180,1841 @@
 "interpretes": null
 },
 {
-"id": "d2ff4cc541",
-"cupo": "Rock",
-"titulo": "Modern Vampires of the City",
-"anio": 2013,
-"artista": "Vampire Weekend",
+"id": "6bc296571e",
+"cupo": "Metal/punk",
+"titulo": "The Undertones",
+"anio": 1979,
+"artista": "The Undertones",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "6ec9611041",
+"cupo": "Metal/punk",
+"titulo": "Repeater",
+"anio": 1990,
+"artista": "Fugazi",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "1a43074c39",
+"cupo": "Metal/punk",
+"titulo": "Los Angeles",
+"anio": 1980,
+"artista": "X",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "1e86818226",
+"cupo": "Metal/punk",
+"titulo": "Sandinista!",
+"anio": 1980,
+"artista": "The Clash",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "a673f31204",
+"cupo": "Metal/punk",
+"titulo": "Blues for the Red Sun",
+"anio": 1992,
+"artista": "Kyuss",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "55bf961120",
+"cupo": "Metal/punk",
+"titulo": "No Sleep 'Til Hammersmith",
+"anio": 1981,
+"artista": "Motörhead",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "41ec2d4da1",
+"cupo": "Metal/punk",
+"titulo": "Another Music in a Different Kitchen",
+"anio": 1978,
+"artista": "Buzzcocks",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "05349677b4",
+"cupo": "Metal/punk",
+"titulo": "If I Should Fall from Grace with God",
+"anio": 1988,
+"artista": "The Pogues",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "302454e3e5",
+"cupo": "Metal/punk",
+"titulo": "Wild Gift",
+"anio": 1981,
+"artista": "X",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "8c4ebe1297",
+"cupo": "Metal/punk",
+"titulo": "Fire of Love",
+"anio": 1981,
+"artista": "The Gun Club",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e76b92d199",
+"cupo": "Metal/punk",
+"titulo": "Songs the Lord Taught Us",
+"anio": 1980,
+"artista": "The Cramps",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "c8a17e8afb",
+"cupo": "Metal/punk",
+"titulo": "Heaven and Hell",
+"anio": 1980,
+"artista": "Black Sabbath",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "8d37ddb15b",
+"cupo": "Hip-hop",
+"titulo": "Done by the Forces of Nature",
+"anio": 1989,
+"artista": "Jungle Brothers",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f4f7e4b391",
+"cupo": "Hip-hop",
+"titulo": "Me Against the World",
+"anio": 1995,
+"artista": "2Pac",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ac7fc20391",
+"cupo": "Hip-hop",
+"titulo": "Like Water for Chocolate",
+"anio": 2000,
+"artista": "Common",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4b37332235",
+"cupo": "Hip-hop",
+"titulo": "Donuts",
+"anio": 2006,
+"artista": "J Dilla",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "692cf0175b",
+"cupo": "Hip-hop",
+"titulo": "We Got It from Here... Thank You 4 Your Service",
+"anio": 2016,
+"artista": "A Tribe Called Quest",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ae12d6fb6f",
+"cupo": "Hip-hop",
+"titulo": "The Infamous",
+"anio": 1995,
+"artista": "Mobb Deep",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "d6504a1089",
+"cupo": "Hip-hop",
+"titulo": "Daytona",
+"anio": 2018,
+"artista": "Pusha T",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "5619434e51",
+"cupo": "Hip-hop",
+"titulo": "Supreme Clientele",
+"anio": 2000,
+"artista": "Ghostface Killah",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4af34acfa9",
+"cupo": "Hip-hop",
+"titulo": "Things Fall Apart",
+"anio": 1999,
+"artista": "The Roots",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ead77145b5",
+"cupo": "Hip-hop",
+"titulo": "IGOR",
+"anio": 2019,
+"artista": "Tyler, the Creator",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "04e268f5ee",
+"cupo": "Asia del Este",
+"titulo": "Eoddeonnal II",
+"anio": 1989,
+"artista": "Eoddeonnal (어떤날)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "daf03331f6",
+"cupo": "Asia del Este",
+"titulo": "Atsureki",
+"anio": 1980,
+"artista": "Friction",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "67a52515f9",
+"cupo": "Asia del Este",
+"titulo": "Noizegarden",
+"anio": 1996,
+"artista": "Noizegarden (노이즈가든)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "0a9d10449e",
+"cupo": "Asia del Este",
+"titulo": "Nanban Torai",
+"anio": 1982,
+"artista": "Jagatara",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "692427c4b6",
+"cupo": "Asia del Este",
+"titulo": "Seo Taiji and Boys",
+"anio": 1992,
+"artista": "Seo Taiji and Boys (서태지와 아이들)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "123033c114",
+"cupo": "Asia del Este",
+"titulo": "Warning from Stardust",
+"anio": 1982,
+"artista": "Bow Wow",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "df996a0503",
+"cupo": "Asia del Este",
+"titulo": "Songolmae 2",
+"anio": 1983,
+"artista": "Songolmae (송골매)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "9ea309f6d3",
+"cupo": "Hip-hop",
+"titulo": "Invasion of Privacy",
+"anio": 2018,
+"artista": "Cardi B",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4c04835c59",
+"cupo": "Asia del Este",
+"titulo": "Gedo",
+"anio": 1974,
+"artista": "Gedo",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "3731292882",
+"cupo": "Asia del Este",
+"titulo": "Re-sing 2 (다시 부르기 2)",
+"anio": 1995,
+"artista": "Kim Kwang-seok (김광석)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "1247b7e077",
+"cupo": "Asia del Este",
+"titulo": "Chocolate Synthesizer",
+"anio": 1994,
+"artista": "Boredoms",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "9e987b6c85",
+"cupo": "Asia del Este",
+"titulo": "Cho Dong-jin 1",
+"anio": 1979,
+"artista": "Cho Dong-jin (조동진)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "c84a840935",
+"cupo": "Asia del Este",
+"titulo": "Japanese Girl",
+"anio": 1976,
+"artista": "Akiko Yano",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f95589ecca",
+"cupo": "Asia del Este",
+"titulo": "Anger (怒)",
+"anio": 2000,
+"artista": "No Brain (노브레인)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "39e97c7f3e",
+"cupo": "Asia del Este",
+"titulo": "Stop Jap",
+"anio": 1982,
+"artista": "The Stalin",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "a4cb562c51",
+"cupo": "Asia del Este",
+"titulo": "Sinchon Blues II",
+"anio": 1989,
+"artista": "Sinchon Blues (신촌블루스)",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "b587164ab8",
+"cupo": "Hip-hop",
+"titulo": "All Eyez on Me",
+"anio": 1996,
+"artista": "2Pac",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "82fbb9ec96",
+"cupo": "Bandas sonoras",
+"titulo": "Schindler's List",
+"anio": 1993,
+"artista": "John Williams",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "7a3be5e6e2",
+"cupo": "Hip-hop",
+"titulo": "Coloring Book",
+"anio": 2016,
+"artista": "Chance the Rapper",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ebe4a0a2a7",
+"cupo": "Hip-hop",
+"titulo": "Flower Boy",
+"anio": 2017,
+"artista": "Tyler, the Creator",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "022afcf496",
+"cupo": "Hip-hop",
+"titulo": "Big Fish Theory",
+"anio": 2017,
+"artista": "Vince Staples",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4fb364ec27",
+"cupo": "Bandas sonoras",
+"titulo": "Taxi Driver",
+"anio": 1976,
+"artista": "Bernard Herrmann",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "3dabb791db",
+"cupo": "Bandas sonoras",
+"titulo": "Merry Christmas Mr. Lawrence",
+"anio": 1983,
+"artista": "Ryuichi Sakamoto",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "29ff437a3a",
+"cupo": "Bandas sonoras",
+"titulo": "On Her Majesty's Secret Service",
+"anio": 1969,
+"artista": "John Barry",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "d5f44e2179",
+"cupo": "Bandas sonoras",
+"titulo": "The Social Network",
+"anio": 2010,
+"artista": "Trent Reznor and Atticus Ross",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "b49f7f9496",
+"cupo": "Bandas sonoras",
+"titulo": "Le Mépris",
+"anio": 1963,
+"artista": "Georges Delerue",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "a4e40277ea",
+"cupo": "Bandas sonoras",
+"titulo": "The Lord of the Rings: The Return of the King",
+"anio": 2003,
+"artista": "Howard Shore",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "0d0a8af6be",
+"cupo": "Bandas sonoras",
+"titulo": "Suspiria",
+"anio": 1977,
+"artista": "Goblin",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "bb79640669",
+"cupo": "Soul/R&B",
+"titulo": "Al Green Is Love",
+"anio": 1975,
+"artista": "Al Green",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "bd15f8bd0a",
+"cupo": "Soul/R&B",
+"titulo": "Whitney",
+"anio": 1987,
+"artista": "Whitney Houston",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "7afbaa4b54",
+"cupo": "Clásica",
+"titulo": "Schubert: String Quintet D956",
+"anio": null,
+"artista": null,
+"compositor": "Schubert",
+"obra": "String Quintet D956",
+"interpretes": "Pablo Casals et al"
+},
+{
+"id": "94624917da",
+"cupo": "Clásica",
+"titulo": "Schubert: 'Trout' Quintet",
+"anio": null,
+"artista": null,
+"compositor": "Schubert",
+"obra": "'Trout' Quintet",
+"interpretes": "Clifford Curzon, Vienna Octet"
+},
+{
+"id": "f133144327",
+"cupo": "Clásica",
+"titulo": "Schubert: Music for Piano Four Hands",
+"anio": null,
+"artista": null,
+"compositor": "Schubert",
+"obra": "Music for Piano Four Hands",
+"interpretes": "Yaara Tal, Andreas Groethuysen"
+},
+{
+"id": "5a22e1873d",
+"cupo": "Clásica",
+"titulo": "Schubert: Variations D813",
+"anio": null,
+"artista": null,
+"compositor": "Schubert",
+"obra": "Variations D813",
+"interpretes": "Sviatoslav Richter, Benjamin Britten"
+},
+{
+"id": "038f464f04",
+"cupo": "Clásica",
+"titulo": "Schoenberg: A Survivor from Warsaw",
+"anio": null,
+"artista": null,
+"compositor": "Schoenberg",
+"obra": "A Survivor from Warsaw",
+"interpretes": "Wiener Philharmoniker / Claudio Abbado"
+},
+{
+"id": "9df0697d36",
+"cupo": "Clásica",
+"titulo": "Schumann: Symphonies",
+"anio": null,
+"artista": null,
+"compositor": "Schumann",
+"obra": "Symphonies",
+"interpretes": "ORR / John Eliot Gardiner"
+},
+{
+"id": "68991a551f",
+"cupo": "Clásica",
+"titulo": "Schumann: Lieder",
+"anio": null,
+"artista": null,
+"compositor": "Schumann",
+"obra": "Lieder",
+"interpretes": "Dietrich Fischer-Dieskau, Christoph Eschenbach"
+},
+{
+"id": "5cb83b8185",
+"cupo": "Clásica",
+"titulo": "Schumann: Dichterliebe",
+"anio": null,
+"artista": null,
+"compositor": "Schumann",
+"obra": "Dichterliebe",
+"interpretes": "Ian Bostridge, Julius Drake"
+},
+{
+"id": "8835995427",
+"cupo": "Clásica",
+"titulo": "Scriabin: Piano Works",
+"anio": null,
+"artista": null,
+"compositor": "Scriabin",
+"obra": "Piano Works",
+"interpretes": "Vladimir Sofronitsky"
+},
+{
+"id": "6e65444eab",
+"cupo": "Clásica",
+"titulo": "Sheppard: Church Music",
+"anio": null,
+"artista": null,
+"compositor": "Sheppard",
+"obra": "Church Music",
+"interpretes": "The Sixteen / Harry Christophers"
+},
+{
+"id": "4d8f4af1e8",
+"cupo": "Clásica",
+"titulo": "Shostakovich: Symphonies 5-8, 10-12, 15",
+"anio": null,
+"artista": null,
+"compositor": "Shostakovich",
+"obra": "Symphonies 5-8, 10-12, 15",
+"interpretes": "Yevgeny Mravinsky"
+},
+{
+"id": "ed4b68389b",
+"cupo": "Clásica",
+"titulo": "Shostakovich: Symphony No. 7",
+"anio": null,
+"artista": null,
+"compositor": "Shostakovich",
+"obra": "Symphony No. 7",
+"interpretes": "St Petersburg PO / Yuri Temirkanov"
+},
+{
+"id": "6ca8abb45c",
+"cupo": "Clásica",
+"titulo": "Shostakovich: Symphony No. 14",
+"anio": null,
+"artista": null,
+"compositor": "Shostakovich",
+"obra": "Symphony No. 14",
+"interpretes": "Moscow CO / Rudolf Barshai"
+},
+{
+"id": "4511aa9406",
+"cupo": "Clásica",
+"titulo": "Shostakovich: Symphony No. 15",
+"anio": null,
+"artista": null,
+"compositor": "Shostakovich",
+"obra": "Symphony No. 15",
+"interpretes": "Cleveland / Kurt Sanderling"
+},
+{
+"id": "35ccd4f092",
+"cupo": "Clásica",
+"titulo": "Shostakovich, Tchaikovsky: Violin Concertos",
+"anio": null,
+"artista": null,
+"compositor": "Shostakovich, Tchaikovsky",
+"obra": "Violin Concertos",
+"interpretes": "David Oistrakh / Ormandy, Mitropoulos"
+},
+{
+"id": "27bf1e81ae",
+"cupo": "Bandas sonoras",
+"titulo": "Paris, Texas",
+"anio": 1985,
+"artista": "Ry Cooder",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ef5c6f9da0",
+"cupo": "Soul/R&B",
+"titulo": "Reach Out",
+"anio": 1967,
+"artista": "Four Tops",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "2b82a38c14",
+"cupo": "Bandas sonoras",
+"titulo": "Star Trek II: The Wrath of Khan",
+"anio": 1982,
+"artista": "James Horner",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "44402bd777",
+"cupo": "Electrónica",
+"titulo": "Parallel Universe",
+"anio": 1994,
+"artista": "4 Hero",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "d7fdf4051c",
+"cupo": "Soul/R&B",
+"titulo": "Kiwanuka",
+"anio": 2019,
+"artista": "Michael Kiwanuka",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "cdef885c68",
+"cupo": "Bandas sonoras",
+"titulo": "Princess Mononoke",
+"anio": 1997,
+"artista": "Joe Hisaishi",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "792313b722",
+"cupo": "Electrónica",
+"titulo": "BCD",
+"anio": 1994,
+"artista": "Basic Channel",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "65d9dda845",
+"cupo": "Soul/R&B",
+"titulo": "The Diary of Alicia Keys",
+"anio": 2003,
+"artista": "Alicia Keys",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ac3d36709a",
+"cupo": "Bandas sonoras",
+"titulo": "The Deer Hunter",
+"anio": 1978,
+"artista": "Stanley Myers",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "70df70eebe",
+"cupo": "Electrónica",
+"titulo": "In Colour",
+"anio": 2015,
+"artista": "Jamie xx",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "8d125b643d",
+"cupo": "Electrónica",
+"titulo": "Internal Empire",
+"anio": 1994,
+"artista": "Robert Hood",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "daf3ff418c",
+"cupo": "Bandas sonoras",
+"titulo": "There Will Be Blood",
+"anio": 2007,
+"artista": "Jonny Greenwood",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "587fb88db8",
+"cupo": "Electrónica",
+"titulo": "Black Origami",
+"anio": 2017,
+"artista": "Jlin",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "adb71fd6f6",
+"cupo": "Bandas sonoras",
+"titulo": "Inception",
+"anio": 2010,
+"artista": "Hans Zimmer",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f0e52effbc",
+"cupo": "Electrónica",
+"titulo": "Give Up",
+"anio": 2003,
+"artista": "The Postal Service",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "b56727caca",
+"cupo": "Bandas sonoras",
+"titulo": "Halloween",
+"anio": 1978,
+"artista": "John Carpenter",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e41a3bdbed",
+"cupo": "Electrónica",
+"titulo": "Dubnobasswithmyheadman",
+"anio": 1994,
+"artista": "Underworld",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "91e2bcc771",
+"cupo": "Electrónica",
+"titulo": "Just an Example",
+"anio": 1995,
+"artista": "Shy FX",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "5a0304f246",
+"cupo": "Blues/folk/country",
+"titulo": "The World's Greatest Blues Singer",
+"anio": 1970,
+"artista": "Bessie Smith",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4c72f1219a",
+"cupo": "Blues/folk/country",
+"titulo": "Showdown!",
+"anio": 1985,
+"artista": "Albert Collins, Robert Cray & Johnny Copeland",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "6279d030e9",
+"cupo": "Blues/folk/country",
+"titulo": "Live on Maxwell Street 1964",
+"anio": 1980,
+"artista": "Robert Nighthawk",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f7965fcb57",
+"cupo": "Blues/folk/country",
+"titulo": "The Complete 1931 Session",
+"anio": 1986,
+"artista": "Skip James",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e8a17d95f9",
+"cupo": "Blues/folk/country",
+"titulo": "Black Magic",
+"anio": 1969,
+"artista": "Magic Sam Blues Band",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "a00c950723",
+"cupo": "Blues/folk/country",
+"titulo": "The Best of Little Walter",
+"anio": 1958,
+"artista": "Little Walter",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e0626f6f77",
+"cupo": "Blues/folk/country",
+"titulo": "Parchman Farm",
+"anio": 1970,
+"artista": "Bukka White",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "202c2190cf",
+"cupo": "Blues/folk/country",
+"titulo": "Father of the Folk Blues",
+"anio": 1965,
+"artista": "Son House",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "7d63d40848",
+"cupo": "Blues/folk/country",
+"titulo": "Chicago Bound",
+"anio": 1970,
+"artista": "Jimmy Rogers",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "81f2f8e548",
+"cupo": "Blues/folk/country",
+"titulo": "Otis Spann Is the Blues",
+"anio": 1961,
+"artista": "Otis Spann",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e03f39ca4c",
+"cupo": "Blues/folk/country",
+"titulo": "I'll Play the Blues for You",
+"anio": 1972,
+"artista": "Albert King",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "189d5a9980",
+"cupo": "Blues/folk/country",
+"titulo": "Blues Hit Big Town",
+"anio": 1977,
+"artista": "Junior Wells",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "9437dfa0a6",
+"cupo": "Blues/folk/country",
+"titulo": "Mississippi Delta Blues",
+"anio": 1964,
+"artista": "Mississippi Fred McDowell",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "11c15096fa",
+"cupo": "Blues/folk/country",
+"titulo": "It's My Life, Baby!",
+"anio": 1966,
+"artista": "Junior Wells",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "6f7b3735b4",
+"cupo": "Blues/folk/country",
+"titulo": "Down Home",
+"anio": 1982,
+"artista": "Z. Z. Hill",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "37ab3d6c9e",
+"cupo": "Electrónica",
+"titulo": "D.o.A. The Third And Final Report",
+"anio": 1978,
+"artista": "Throbbing Gristle",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f1303a2f83",
+"cupo": "Electrónica",
+"titulo": "Duck Stab / Buster & Glen",
+"anio": 1978,
+"artista": "The Residents",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "0e3a566669",
+"cupo": "Electrónica",
+"titulo": "Quiet Life",
+"anio": 1979,
+"artista": "Japan",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "3074bb026e",
+"cupo": "Electrónica",
+"titulo": "Architecture & Morality",
+"anio": 1981,
+"artista": "Orchestral Manoeuvres In The Dark",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "9fe533b392",
+"cupo": "Electrónica",
+"titulo": "Penthouse And Pavement",
+"anio": 1981,
+"artista": "Heaven 17",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "b5cc5644e0",
+"cupo": "Soul/R&B",
+"titulo": "The Poet",
+"anio": 1981,
+"artista": "Bobby Womack",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "3e89b1786f",
+"cupo": "Electrónica",
+"titulo": "Tom Tom Club",
+"anio": 1981,
+"artista": "Tom Tom Club",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "5bfbb5c94b",
+"cupo": "Soul/R&B",
+"titulo": "Café Bleu",
+"anio": 1984,
+"artista": "The Style Council",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "754d43abbe",
+"cupo": "Electrónica",
+"titulo": "Cupid & Psyche 85",
+"anio": 1985,
+"artista": "Scritti Politti",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "2e24dcffba",
+"cupo": "Soul/R&B",
+"titulo": "Picture Book",
+"anio": 1985,
+"artista": "Simply Red",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "5ab106ab95",
+"cupo": "Latinoamérica",
+"titulo": "The New Tango",
+"anio": 1987,
+"artista": "Astor Piazzolla, Gary Burton",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "6f5aefc632",
+"cupo": "Latinoamérica",
+"titulo": "Arise",
+"anio": 1991,
+"artista": "Sepultura",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "37a9dcb4af",
+"cupo": "Latinoamérica",
+"titulo": "The Roots Of Sepultura",
+"anio": 1996,
+"artista": "Sepultura",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "007e974aeb",
+"cupo": "Latinoamérica",
+"titulo": "São Paulo Confessions",
+"anio": 1999,
+"artista": "Suba",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "65003a0516",
+"cupo": "Latinoamérica",
+"titulo": "Tanto Tempo",
+"anio": 2000,
+"artista": "Bebel Gilberto",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f3563b269f",
+"cupo": "Soul/R&B",
+"titulo": "Survivor",
+"anio": 2001,
+"artista": "Destiny's Child",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "91df6dea0a",
+"cupo": "Soul/R&B",
+"titulo": "25",
+"anio": 2015,
+"artista": "Adele",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "cc762b1f55",
+"cupo": "Soul/R&B",
+"titulo": "Two Steps from the Blues",
+"anio": 1961,
+"artista": "Bobby Bland",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "00580a3fbc",
+"cupo": "Soul/R&B",
+"titulo": "Portrait of a Legend 1951-1964",
+"anio": 2003,
+"artista": "Sam Cooke",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4ade615274",
+"cupo": "Latinoamérica",
+"titulo": "Descarga",
+"anio": 1972,
+"artista": "Totem",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "5d581938fd",
+"cupo": "Latinoamérica",
+"titulo": "Novo Aeon",
+"anio": 1975,
+"artista": "Raul Seixas",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "bfcb5be417",
+"cupo": "Latinoamérica",
+"titulo": "El bestial sonido de Ricardo Ray y Bobby Cruz",
+"anio": 1971,
+"artista": "Ricardo Ray y Bobby Cruz",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ffb99f41cc",
+"cupo": "Latinoamérica",
+"titulo": "Refavela",
+"anio": 1977,
+"artista": "Gilberto Gil",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "da12f3cd45",
+"cupo": "Soul/R&B",
+"titulo": "One in A Million",
+"anio": 1996,
+"artista": "Aaliyah",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f5b1c6fd83",
+"cupo": "Soul/R&B",
+"titulo": "Fresh",
+"anio": 1973,
+"artista": "Sly and the Family Stone",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "97539db92f",
+"cupo": "Latinoamérica",
+"titulo": "Vol. 1",
+"anio": 2015,
+"artista": "Mon Laferte",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "aad32d37f8",
+"cupo": "Latinoamérica",
+"titulo": "Nervos de Aço",
+"anio": 1973,
+"artista": "Paulinho da Viola",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "12a35089cc",
+"cupo": "Latinoamérica",
+"titulo": "Así se compone un son",
+"anio": 1973,
+"artista": "Ismael Miranda",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4068c4c20f",
+"cupo": "Soul/R&B",
+"titulo": "First Take",
+"anio": 1969,
+"artista": "Roberta Flack",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "dad4f42303",
+"cupo": "Latinoamérica",
+"titulo": "Gilberto Gil",
+"anio": 1968,
+"artista": "Gilberto Gil",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "343f6826d1",
+"cupo": "Latinoamérica",
+"titulo": "Todo a su tiempo",
+"anio": 1995,
+"artista": "Marc Anthony",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "7a6e3a6a50",
+"cupo": "Latinoamérica",
+"titulo": "The Composer of Desafinado, Plays",
+"anio": 1963,
+"artista": "Tom Jobim",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "68ace7fe33",
+"cupo": "Jazz",
+"titulo": "Body and Soul",
+"anio": 1939,
+"artista": "Coleman Hawkins",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "f98f54c859",
+"cupo": "Jazz",
+"titulo": "Far East Suite",
+"anio": 1967,
+"artista": "Duke Ellington",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "475ac3779c",
+"cupo": "Jazz",
+"titulo": "We Insist! Max Roach's Freedom Now Suite",
+"anio": 1961,
+"artista": "Max Roach",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "9f2ce0894e",
+"cupo": "Jazz",
+"titulo": "Blues and Roots",
+"anio": 1960,
+"artista": "Charles Mingus",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ff791ab9f8",
+"cupo": "Jazz",
+"titulo": "Money Jungle",
+"anio": 1963,
+"artista": "Duke Ellington",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "5532e46a9d",
+"cupo": "Jazz",
+"titulo": "Thelonious Monk with John Coltrane",
+"anio": 1961,
+"artista": "Thelonious Monk with John Coltrane",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e587b0ca6c",
+"cupo": "Jazz",
+"titulo": "Lennie Tristano",
+"anio": 1956,
+"artista": "Lennie Tristano",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4708600b85",
+"cupo": "Jazz",
+"titulo": "Out of the Cool",
+"anio": 1961,
+"artista": "Gil Evans",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "9a54105228",
+"cupo": "Jazz",
+"titulo": "Ella and Louis",
+"anio": 1956,
+"artista": "Ella Fitzgerald and Louis Armstrong",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "459501eda5",
+"cupo": "Jazz",
+"titulo": "Genius of Modern Music, Vol. 2",
+"anio": 1952,
+"artista": "Thelonious Monk",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "427a03b0ad",
+"cupo": "Europa no anglosajona",
+"titulo": "Robyn",
+"anio": 2005,
+"artista": "Robyn",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "da05591443",
+"cupo": "Jazz",
+"titulo": "Four for Trane",
+"anio": 1964,
+"artista": "Archie Shepp",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ad35812757",
+"cupo": "Jazz",
+"titulo": "The Art of the Trio Vol. 3: Songs",
+"anio": 1998,
+"artista": "Brad Mehldau",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "c2220385ae",
+"cupo": "Jazz",
+"titulo": "Way Out West",
+"anio": 1957,
+"artista": "Sonny Rollins",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "b68b68f56c",
+"cupo": "Jazz",
+"titulo": "A Night at the \"Village Vanguard\"",
+"anio": 1958,
+"artista": "Sonny Rollins",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "76ce14bb5f",
+"cupo": "Europa no anglosajona",
+"titulo": "Radio-Activity",
+"anio": 1975,
+"artista": "Kraftwerk",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "0abb746cee",
+"cupo": "Jazz",
+"titulo": "Ella Fitzgerald Sings the George and Ira Gershwin Songbook",
+"anio": 1959,
+"artista": "Ella Fitzgerald",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e63be52783",
+"cupo": "Europa no anglosajona",
+"titulo": "Aux armes et caetera",
+"anio": 1979,
+"artista": "Serge Gainsbourg",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "78cac95722",
+"cupo": "Europa no anglosajona",
+"titulo": "La Superbe",
+"anio": 2009,
+"artista": "Benjamin Biolay",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "95821f5bd6",
+"cupo": "Europa no anglosajona",
+"titulo": "Digital ist besser",
+"anio": 1995,
+"artista": "Tocotronic",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "48ecdfcf04",
+"cupo": "Europa no anglosajona",
+"titulo": "Monster Movie",
+"anio": 1969,
+"artista": "Can",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "7648a7752f",
+"cupo": "Europa no anglosajona",
+"titulo": "Polnareff's",
+"anio": 1971,
+"artista": "Michel Polnareff",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "3fbf299385",
+"cupo": "Caribe",
+"titulo": "Bad Brains",
+"anio": 1982,
+"artista": "Bad Brains",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "6d7ceb601a",
+"cupo": "Europa no anglosajona",
+"titulo": "L'homme à tête de chou",
+"anio": 1976,
+"artista": "Serge Gainsbourg",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "007a1fb8fa",
+"cupo": "Caribe",
+"titulo": "King of Sax",
+"anio": 1975,
+"artista": "Roland Alphonso",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "6484c409bf",
+"cupo": "Europa no anglosajona",
+"titulo": "It's Album Time",
+"anio": 2014,
+"artista": "Todd Terje",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "5b38802101",
+"cupo": "Europa no anglosajona",
+"titulo": "So Far",
+"anio": 1972,
+"artista": "Faust",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "facd5d87f6",
+"cupo": "Medio Oriente y N. África",
+"titulo": "Nujum al-Lail",
+"anio": 1989,
+"artista": "Abdel Gadir Salim",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "c9c663cc79",
+"cupo": "Medio Oriente y N. África",
+"titulo": "The Wind",
+"anio": 2006,
+"artista": "Kayhan Kalhor & Erdal Erzincan",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "87bd1467ea",
+"cupo": "Europa no anglosajona",
+"titulo": "La buona novella",
+"anio": 1970,
+"artista": "Fabrizio De André",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "46f64b6722",
+"cupo": "Europa no anglosajona",
+"titulo": "Anima latina",
+"anio": 1974,
+"artista": "Lucio Battisti",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "6e1bfc6aff",
+"cupo": "Europa no anglosajona",
+"titulo": "La voce del padrone",
+"anio": 1981,
+"artista": "Franco Battiato",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e1d5b3f89b",
+"cupo": "Europa no anglosajona",
+"titulo": "Paolo Conte",
+"anio": 1984,
+"artista": "Paolo Conte",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "90300e1495",
+"cupo": "Europa no anglosajona",
+"titulo": "Arbeit macht frei",
+"anio": 1973,
+"artista": "Area",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "4a5d849dbb",
+"cupo": "Caribe",
+"titulo": "Shaolin Temple",
+"anio": 1979,
+"artista": "Barrington Levy",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "abcc9bcf01",
+"cupo": "Caribe",
+"titulo": "'Til Shiloh",
+"anio": 1995,
+"artista": "Buju Banton",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e3b7e44baf",
+"cupo": "Caribe",
+"titulo": "Never Grow Old",
+"anio": 1964,
+"artista": "The Maytals",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "409c46d2a5",
+"cupo": "Caribe",
+"titulo": "Black Woman & Child",
+"anio": 1997,
+"artista": "Sizzla",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "080ea9e17c",
+"cupo": "Caribe",
+"titulo": "Mr. Rock Steady",
+"anio": 1968,
+"artista": "Ken Boothe",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "97115459fb",
+"cupo": "Caribe",
+"titulo": "Red",
+"anio": 1981,
+"artista": "Black Uhuru",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "9e259bb04a",
+"cupo": "Caribe",
+"titulo": "Scientist Meets the Space Invaders",
+"anio": 1981,
+"artista": "Scientist",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "a13a2c2637",
+"cupo": "Caribe",
+"titulo": "1000 Volts of Holt",
+"anio": 1973,
+"artista": "John Holt",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "e5de49a7a5",
+"cupo": "Caribe",
+"titulo": "It's Growing",
+"anio": 1992,
+"artista": "Garnet Silk",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "ef6d5f0b92",
+"cupo": "Caribe",
+"titulo": "Skylarking",
+"anio": 1972,
+"artista": "Horace Andy",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "27c8a24cd9",
+"cupo": "Caribe",
+"titulo": "Showcase",
+"anio": 1998,
+"artista": "Rhythm & Sound with Tikiman",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "af556603a2",
+"cupo": "Caribe",
+"titulo": "Mister Yellowman",
+"anio": 1982,
+"artista": "Yellowman",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "921b4b9453",
+"cupo": "Asia del Sur",
+"titulo": "Devotional Songs",
+"anio": 1992,
+"artista": "Nusrat Fateh Ali Khan",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "52bff65062",
+"cupo": "África",
+"titulo": "Best of the Classic Years",
+"anio": 2003,
+"artista": "King Sunny Ade",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "fbe70ef003",
+"cupo": "Caribe",
+"titulo": "Aquarius Dub",
+"anio": 1973,
+"artista": "Herman Chin Loy",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "c123abcf05",
+"cupo": "África",
+"titulo": "Imidiwan: Companions",
+"anio": 2009,
+"artista": "Tinariwen",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "de028b027d",
+"cupo": "África",
+"titulo": "The River",
+"anio": 1990,
+"artista": "Ali Farka Touré",
+"compositor": null,
+"obra": null,
+"interpretes": null
+},
+{
+"id": "cf7486e7f6",
+"cupo": "África",
+"titulo": "Nelson Mandela",
+"anio": 1985,
+"artista": "Youssou N'Dour",
 "compositor": null,
 "obra": null,
 "interpretes": null

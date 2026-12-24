@@ -67,15 +67,19 @@ no_disp, usados = [], set()
 cola = {}
 for r in casi: cola.setdefault(r["cupo"], []).append(r)
 final = []
+en_canon = {sid(r["artista"], r["titulo"]) for r in rows}
 for r in rows:
     t = tidal.get(sid(r["artista"], r["titulo"]), {})
     if t.get("estado") != "❌": final.append(r); continue
     no_disp.append({**r, "motivo": t.get("motivo", "no encontrado en TIDAL AR")})
     for c in cola.get(r["cupo"], []):
         k = sid(c["artista"], c["titulo"])
-        if k in usados: continue
+        if k in usados or k in en_canon: continue
         if tidal.get(k, {}).get("estado") in ("✅", "⚠"):
             usados.add(k); final.append({**c, "reemplaza_a": f'{r["artista"]} – {r["titulo"]}'}); break
+    else:
+        # sin suplente disponible en TIDAL: el disco se queda (así no se achica su cupo) y la app ofrece buscarlo o cargar el código a mano
+        final.append(r)
 with open(OUT / "no_disponible_en_tidal.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=["artista", "titulo", "anio", "cupo", "consenso", "motivo"], extrasaction="ignore"); w.writeheader(); w.writerows(no_disp)
 rows = sorted(final, key=lambda r: -float(r["consenso"]))

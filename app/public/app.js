@@ -31,8 +31,9 @@ function armarRecorrido(discos) {
   return out;
 }
 const quien = d => d.artista || [d.compositor, d.interpretes].filter(Boolean).join(" · ");
-const tapa = (d, alt = "", chica = false) => (chica ? d.t?.cs : d.t?.c)
-  ? `<img class="cover" src="${esc(chica ? d.t.cs : d.t.c)}" alt="${esc(alt)}" loading="lazy" decoding="async" width="${chica ? 48 : 420}" height="${chica ? 48 : 420}">`
+const urlTapa = (d, px) => d.t?.i && /^[0-9a-f/]+$/i.test(d.t.i) ? `https://resources.tidal.com/images/${d.t.i}/${px}x${px}.jpg` : null;
+const tapa = (d, alt = "", chica = false) => urlTapa(d, chica ? 320 : 640)
+  ? `<img class="cover" src="${urlTapa(d, chica ? 320 : 640)}" alt="${esc(alt)}" loading="lazy" decoding="async" width="${chica ? 48 : 420}" height="${chica ? 48 : 420}">`
   : `<div class="cover" role="img" aria-label="Sin tapa"></div>`;
 // El código cargado a mano tiene prioridad: es la corrección del usuario.
 const idTidal = d => store.tidalManual(d.id) || d.t?.id || null;
@@ -58,8 +59,8 @@ export function parseTidal(v) {
 const buscarTidal = d => "https://listen.tidal.com/search?q=" + encodeURIComponent(d.cupo === "Clásica" ? `${d.compositor} ${d.obra} ${(d.interpretes || "").split(/[,/]/).pop().trim()}` : `${d.artista} ${d.titulo}`);
 
 const botonTidal = d => linkTidal(d)
-  ? `<a class="btn" href="${esc(linkTidal(d))}" target="_blank" rel="noopener">Escuchar en TIDAL</a>`
-  : `<a class="btn" href="${esc(buscarTidal(d))}" target="_blank" rel="noopener">Buscar en TIDAL</a>`;
+  ? `<a class="btn" href="${esc(linkTidal(d))}" target="_blank" rel="noopener noreferrer">Escuchar en TIDAL</a>`
+  : `<a class="btn" href="${esc(buscarTidal(d))}" target="_blank" rel="noopener noreferrer">Buscar en TIDAL</a>`;
 const fechaLarga = iso => { try { return new Date(iso + "T12:00:00").toLocaleDateString("es-AR", { day: "numeric", month: "long", year: "numeric" }); } catch { return iso; } };
 
 // Botones de filtro: solo opciones con discos según el otro filtro activo, con su cantidad.

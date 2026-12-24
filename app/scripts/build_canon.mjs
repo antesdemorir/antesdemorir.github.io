@@ -12,7 +12,9 @@ for (const d of canon.discos) {
   for (const k of LIVIANO) if (d[k] !== null && d[k] !== undefined) l[k] = d[k];
   l.consenso = Math.round(d.consenso * 1000) / 1000;
   const t = d.tidal || {};
-  if (t.id && t.estado !== "❌") l.t = { id: t.id, c: t.cover || undefined, cs: t.cover_s || t.cover || undefined, e: t.estado };
+  // tapa: solo el identificador de la imagen; la app arma la dirección en 320 o 640 px (ahorra ~40 % del índice)
+  const img = /resources\.tidal\.com\/images\/(.+?)\/\d+x\d+\.jpg/.exec(t.cover || t.cover_s || "")?.[1];
+  if (t.id && t.estado !== "❌") l.t = { id: t.id, i: img, e: t.estado === "⚠" ? "⚠" : undefined };
   if (d.texto) l.f = 1;              // tiene ficha escrita
   indice.push(l);
   const det = {};

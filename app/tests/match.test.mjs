@@ -43,3 +43,35 @@ test("acentos y artículos", () => {
 test("no disponible en AR → ❌", () => assert.equal(estado(0.99, false), "❌"));
 test("duración ISO", () => { assert.equal(isoMin("PT45M44S"), 45.7); assert.equal(isoMin("PT1H2M"), 62); });
 test("calidad", () => assert.equal(calidad(["LOSSLESS", "HIRES_LOSSLESS"]), "Hi-Res"));
+
+test("prefiere la edición original a la Legacy/Deluxe aunque las dos sean perfectas", () => {
+  const canon = { titulo: "Kind of Blue", artista: "Miles Davis", anio: 1959, cupo: "Jazz" };
+  const cands = [
+    { title: "Kind Of Blue (Legacy Edition)", artists: ["Miles Davis"], releaseDate: "1959-08-17", albumType: "ALBUM" },
+    { title: "Kind Of Blue", artists: ["Miles Davis"], releaseDate: "1997-03-18", albumType: "ALBUM" },
+  ];
+  assert.equal(mejor(canon, cands).c.title, "Kind Of Blue");
+});
+
+test("artista con nombre en otra escritura, con '& His …' o con alias", () => {
+  const k = { titulo: "Long Long Road (멀고 먼 길)", artista: "Han Dae-soo (한대수)", anio: 1974, cupo: "Asia del Este" };
+  assert.ok(score(k, { title: "멀고 먼 길", artists: ["한대수"], releaseDate: "1974-01-01", albumType: "ALBUM" }).score >= 0.62);
+  const b = { titulo: "Trout Mask Replica", artista: "Captain Beefheart & His Magic Band", anio: 1969, cupo: "Rock" };
+  assert.ok(score(b, { title: "Trout Mask Replica", artists: ["Captain Beefheart"], releaseDate: "1969-06-16", albumType: "ALBUM" }).score >= 0.86);
+  const u = { titulo: "Enta Omri", artista: "Umm Kulthum", anio: 1964, cupo: "Medio Oriente y N. África" };
+  assert.ok(score(u, { title: "Enta Omri", artists: ["Oum Kalthoum"], releaseDate: "1964-01-01", albumType: "ALBUM" }).score >= 0.86);
+});
+test("mismo título y año con el artista renombrado queda «a revisar», no «no está»", () => {
+  const k = { titulo: "Introducing the Hardline According to Terence Trent D'Arby", artista: "Terence Trent D'Arby", anio: 1987, cupo: "Soul/R&B" };
+  const r = score(k, { title: "Introducing The Hardline According To Terence Trent D'Arby", artists: ["Sananda Maitreya"], releaseDate: "1987-07-13", albumType: "ALBUM" });
+  assert.equal(estado(r.score), "✅");
+});
+test("un disco incluido en un «2 en 1» queda «a revisar»", () => {
+  const k = { titulo: "Yendo de la cama al living", artista: "Charly García", anio: 1982, cupo: "Latinoamérica" };
+  const r = score(k, { title: "Pubis Angelical / Yendo De La Cama Al Living", artists: ["Charly García"], releaseDate: "2001-01-01", albumType: "ALBUM" });
+  assert.equal(estado(r.score), "⚠");
+});
+test("no confunde discos distintos con título parecido", () => {
+  const k = { titulo: "Trout Mask Replica", artista: "Captain Beefheart & His Magic Band", anio: 1969, cupo: "Rock" };
+  assert.equal(estado(score(k, { title: "Mask (Remastered)", artists: ["Vangelis"], releaseDate: "1985-01-01", albumType: "ALBUM" }).score), "❌");
+});

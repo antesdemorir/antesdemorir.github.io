@@ -44,3 +44,10 @@ test("service worker y manifest con rutas relativas (sirve en una subcarpeta de 
   assert.equal(mf.start_url.startsWith("./"), true);
   assert.ok(mf.icons.every(i => !i.src.startsWith("/")));
 });
+
+test("uso personal: la página pide no ser indexada y no filtra su dirección", () => {
+  const h = fs.readFileSync(new URL("../public/index.html", import.meta.url), "utf8");
+  assert.match(h, /<meta name="robots" content="noindex, nofollow/);
+  assert.match(h, /<meta name="referrer" content="no-referrer">/);
+  assert.ok(!/<meta name="description"/.test(h), "sin descripción para buscadores");
+});

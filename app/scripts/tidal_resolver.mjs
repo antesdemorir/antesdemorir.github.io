@@ -5,7 +5,7 @@
 // Escribe data/tidal_resueltos.json de forma incremental (punto de control cada 20 discos): se puede cortar y retomar.
 import fs from "node:fs";
 import { porBarcode, buscar } from "./tidal_api.mjs";
-import { mejor, estado, isoMin, calidad, baseTitle } from "./match.mjs";
+import { mejor, estado, isoMin, calidad, baseTitle, variantes, ALIAS, norm } from "./match.mjs";
 
 const POOL = JSON.parse(fs.readFileSync("data/pool.json", "utf8"));
 const BAR = fs.existsSync("data/barcodes.json") ? JSON.parse(fs.readFileSync("data/barcodes.json", "utf8")) : {};
@@ -15,25 +15,36 @@ const args = process.argv.slice(2);
 const solo = args.includes("--solo") ? new Set(args[args.indexOf("--solo") + 1].split(",")) : null;
 const espera = ms => new Promise(r => setTimeout(r, ms));
 
+// Consultas de búsqueda, de la más precisa a la más amplia (sin repetir)
 function consultas(d) {
+  const q = [];
+  const sinPar = t => String(t || "").replace(/\(.*?\)|\[.*?\]/g, " ").replace(/\s+/g, " ").trim();
   if (d.cupo === "Clásica") {
     const inter = (d.interpretes || "").split(/[\/,]/).map(s => s.trim()).filter(Boolean);
-    return [`${d.compositor} ${d.obra} ${inter.at(-1) || ""}`, `${d.obra} ${inter[0] || ""}`, `${d.compositor} ${d.obra}`];
+    q.push(`${d.compositor} ${d.obra} ${inter.at(-1) || ""}`, `${d.obra} ${inter[0] || ""}`, `${d.compositor} ${d.obra}`, `${d.compositor} ${sinPar(d.obra)}`);
+  } else {
+    const t = sinPar(d.titulo), art = sinPar(d.artista).split(/\s*\/\s*|\s+&\s+(?:his|her|the)\b.*$/i)[0];
+    q.push(`${d.artista} ${d.titulo}`, `${art} ${t}`, `${art} ${baseTitle(d.titulo)}`);
+    for (const a of ALIAS[norm(d.artista)] || []) q.push(`${a} ${t}`);
+    // nombres y títulos en su escritura original (hangul, árabe…)
+    const o = [...String(d.artista).matchAll(/\((.*?)\)/g)].map(m => m[1]), ot = [...String(d.titulo).matchAll(/\((.*?)\)/g)].map(m => m[1]);
+    if (o.length) q.push(`${o[0]} ${ot[0] || t}`);
+    q.push(t);
   }
-  const t = baseTitle(d.titulo);
-  return [`${d.artista} ${d.titulo}`, `${d.artista} ${t}`, t];
+  return [...new Set(q.map(x => x.replace(/\s+/g, " ").trim()).filter(x => x.length > 1))];
 }
 
 let n = 0;
 for (const d of POOL) {
   if (solo && !solo.has(d.id)) continue;
-  if (!solo && res[d.id] && res[d.id].estado !== "error") continue;
+  // en la corrida completa se saltean los ya encontrados (✅); se reintentan los ⚠, ❌ y errores con las búsquedas mejoradas
+  if (!solo && res[d.id] && res[d.id].estado === "✅") continue;
   try {
     let cands = [], via = "texto";
     if (BAR[d.id]) { cands = await porBarcode(BAR[d.id]); via = "barcode"; }
     for (const q of consultas(d)) {
       if (cands.length && via === "barcode") break;
-      const r = await buscar(q); cands.push(...r);
+      const r = await buscar(q, 12); cands.push(...r);
       const m = cands.length ? mejor(d, cands) : null;
       if (m && m.score >= 0.86) break;
       await espera(250);

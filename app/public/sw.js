@@ -1,6 +1,6 @@
 // Service worker: la app y el índice funcionan sin conexión; fichas y tapas quedan en caché a medida que se ven.
 // Rutas relativas: funciona igual en la raíz de un dominio o en una subcarpeta de GitHub Pages (/antes-de-morir/).
-const V = "1.2.1-2026-12-02";
+const V = "1.2.1-2026-12-24";
 const SHELL = `adm-shell-${V}`, DATOS = `adm-fichas-${V}`, IMG = "adm-tapas-v1";
 const BASE = new URL("./", self.location).href;
 const ARCHIVOS = ["./", "index.html", "app.css", "app.js", "store.js", "firebase-config.js", "canon.json",

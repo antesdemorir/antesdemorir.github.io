@@ -311,8 +311,6 @@ for c in orden:
     if cnt[c["cupo"]] >= obj.get(c["cupo"], 0): continue
     if por_art[a] >= (8 if clas else 5): continue
     por_art[a] += 1; cnt[c["cupo"]] += 1; sel.append(c)
-sel_ids = {id(c) for c in sel}
-afuera = [c for c in orden if id(c) not in sel_ids][:200]
 
 def fila(c, i):
     return {"orden": i, "artista": c["artist"], "titulo": c["album"], "anio": c["y"], "cupo": c["cupo"], "consenso": c["consenso_aj"],
@@ -326,6 +324,16 @@ if len(sel) < TOTAL:
         a = key(c["artist"], c["album"]).split("||")[0]
         if por_art[a] >= 5: continue
         por_art[a] += 1; cnt[c["cupo"]] += 1; sel.append(c)
+# "casi entran": suplentes POR CUPO (hasta 15 en cada uno), para reemplazar los que no estén en TIDAL sin cambiar los cupos.
+# Se calcula después del relleno, así ningún suplente repite un disco que ya entró.
+sel_ids = {id(c) for c in sel}
+afuera, por_cupo_sup, art_sup = [], collections.Counter(), collections.Counter(por_art)
+for c in orden:
+    if id(c) in sel_ids or por_cupo_sup[c["cupo"]] >= 15: continue
+    clas = c["cupo"] == "Clásica" and c.get("grabaciones")
+    a = ("COMP::" + norm(c["album"].split(":")[0])) if clas else key(c["artist"], c["album"]).split("||")[0]
+    if art_sup[a] >= (8 if clas else 5): continue
+    art_sup[a] += 1; por_cupo_sup[c["cupo"]] += 1; afuera.append(c)
 with open(B / "candidatos.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=list(fila(orden[0], 1).keys())); w.writeheader()
     for i, c in enumerate(orden, 1): w.writerow(fila(c, i))
