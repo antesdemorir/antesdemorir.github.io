@@ -63,23 +63,11 @@ export async function porIds(ids) {
 export async function porBarcode(upc) {
   return aplanar(await tidalGet("/albums", { "filter[barcodeId]": upc, include: ["artists", "coverArt"] }));
 }
-// Búsqueda: prueba primero la relación de álbumes y, si TIDAL la rechaza, la búsqueda general con álbumes incluidos.
-let VARIANTE = 0;
-const VARIANTES = [
-  q => tidalGet(`/searchResults/${encodeURIComponent(q)}/relationships/albums`, { explicitFilter: "INCLUDE" }),
-  q => tidalGet(`/searchResults/${encodeURIComponent(q)}`, { include: ["albums"], explicitFilter: "INCLUDE" }),
-  q => tidalGet(`/searchResults/${encodeURIComponent(q)}/relationships/albums`, {}),
-];
+// Búsqueda (API actual de TIDAL): GET /searchResults?filter[query]=… devuelve un recurso de resultados con sus álbumes.
 export async function buscar(q, n = 8) {
-  let ultimo;
-  for (let i = VARIANTE; i < VARIANTES.length; i++) {
-    try {
-      const d = await VARIANTES[i](q);
-      VARIANTE = i;                       // la que funcionó se usa para el resto
-      const rel = d.data?.relationships?.albums?.data;
-      const ids = (Array.isArray(d.data) ? d.data : rel || []).filter(x => x.type === "albums").map(x => x.id);
-      return porIds(ids.slice(0, n));
-    } catch (e) { ultimo = e; if (e.status !== 400 && e.status !== 404) throw e; }
-  }
-  throw ultimo;
+  const d = await tidalGet("/searchResults", { "filter[query]": q, include: ["albums"], explicitFilter: "INCLUDE" });
+  const res = [].concat(d.data || [])[0];
+  let ids = (res?.relationships?.albums?.data || []).filter(x => x.type === "albums").map(x => x.id);
+  if (!ids.length) ids = (d.included || []).filter(x => x.type === "albums").map(x => x.id);
+  return porIds(ids.slice(0, n));
 }
