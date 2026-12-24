@@ -1,7 +1,7 @@
 id,rank,rank_cupo,cupo,genero,region,artista,compositor,titulo,anio,pais,consenso,curaduria,subgenero,idioma,temas,tidal_id,tidal_url,tidal_estado
-8746f79675,1,1,Jazz,Jazz,Anglosajón,Miles Davis,,Kind of Blue,1959,,3.5353,False,Jazz modal,instrumental,So What / Blue in Green / All Blues,,,pendiente
-167d7ebf4b,2,1,Rock,Rock,Anglosajón,Prince & The Revolution,,Purple Rain,1984,,3.5229,False,"Pop rock, funk",inglés,When Doves Cry / Let's Go Crazy / Purple Rain,,,pendiente
-d134c46b90,3,2,Jazz,Jazz,Anglosajón,John Coltrane,,A Love Supreme,1965,,3.4535,False,"Jazz espiritual, post-bop",instrumental,Part 1: Acknowledgement / Part 2: Resolution / Part 4: Psalm,,,pendiente
+8746f79675,1,1,Jazz,Jazz,Anglosajón,Miles Davis,,Kind of Blue,1959,,3.5353,False,Jazz modal,instrumental,So What / Blue in Green / All Blues,,,error
+167d7ebf4b,2,1,Rock,Rock,Anglosajón,Prince & The Revolution,,Purple Rain,1984,,3.5229,False,"Pop rock, funk",inglés,When Doves Cry / Let's Go Crazy / Purple Rain,,,error
+d134c46b90,3,2,Jazz,Jazz,Anglosajón,John Coltrane,,A Love Supreme,1965,,3.4535,False,"Jazz espiritual, post-bop",instrumental,Part 1: Acknowledgement / Part 2: Resolution / Part 4: Psalm,,,error
 3d2ccf1df5,4,1,Metal/punk,Metal,Anglosajón,Metallica,,Master of Puppets,1986,,3.371,False,Thrash metal,inglés,Master of Puppets / Battery / Welcome Home (Sanitarium),,,pendiente
 9711124a2b,5,3,Jazz,Jazz,Anglosajón,Miles Davis,,Bitches Brew,1970,,3.3508,False,Jazz fusión,instrumental,Pharaoh's Dance / Bitches Brew / Miles Runs the Voodoo Down,,,pendiente
 b33aa9d8dc,6,1,Blues/folk/country,Country,Anglosajón,Johnny Cash,,At Folsom Prison,1968,,3.17,False,Country,inglés,Folsom Prison Blues / Cocaine Blues / Greystone Chapel,,,pendiente

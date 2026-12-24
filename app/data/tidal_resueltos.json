@@ -1,0 +1,14 @@
+{
+ "8746f79675": {
+  "estado": "error",
+  "motivo": "TIDAL 400 /searchResults/Miles%20Davis%20Kind%20of%20Blue/relationships/albums"
+ },
+ "167d7ebf4b": {
+  "estado": "error",
+  "motivo": "TIDAL 400 /searchResults/Prince%20and%20The%20Revolution%20Purple%20Rain/relationships/albums"
+ },
+ "d134c46b90": {
+  "estado": "error",
+  "motivo": "TIDAL 400 /searchResults/John%20Coltrane%20A%20Love%20Supreme/relationships/albums"
+ }
+}
