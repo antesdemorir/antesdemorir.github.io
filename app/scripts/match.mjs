@@ -44,7 +44,8 @@ export function score(canon, cand) {
   if (/greatest hits|best of|essential|collection|lo mejor/.test(extra) && !/greatest|best|essential|collection|mejor/.test((canon.titulo || "").toLowerCase())) { s -= 0.25; motivos.push("recopilatorio"); }
   if (st < 0.6) motivos.push("título distinto");
   if (sa < 0.6) motivos.push("artista distinto");
-  return { score: Math.max(0, Math.min(1, +s.toFixed(3))), motivos };
+  // "bruto" sin tope: así, entre dos candidatos perfectos, gana la edición original y no la ampliada/remaster
+  return { score: Math.max(0, Math.min(1, +s.toFixed(3))), bruto: +s.toFixed(3), motivos };
 }
 
 export const UMBRAL_OK = 0.86, UMBRAL_DUDA = 0.62;
@@ -53,16 +54,20 @@ export function estado(sc, disponibleAR = true) {
   return sc >= UMBRAL_OK ? "✅" : sc >= UMBRAL_DUDA ? "⚠" : "❌";
 }
 
-// elige el mejor candidato; ante empate cercano prefiere el más antiguo (edición original) y no remaster
+// elige el mejor candidato: primero la edición original (sin "deluxe", "legacy", "remaster"…), después el puntaje,
+// y ante empate cercano el lanzamiento más antiguo
+const ampliada = x => x.motivos.includes("versión ampliada/remaster");
 export function mejor(canon, cands) {
   const r = cands.map(c => ({ c, ...score(canon, c) }))
-    .sort((a, b) => b.score - a.score || (a.c.releaseDate || "9").localeCompare(b.c.releaseDate || "9"));
-  if (r.length > 1 && r[0].score - r[1].score < 0.03) {
-    const orig = r.slice(0, 3).filter(x => x.score >= r[0].score - 0.03)
+    .sort((a, b) => b.bruto - a.bruto || (a.c.releaseDate || "9").localeCompare(b.c.releaseDate || "9"));
+  if (!r.length) return null;
+  const original = r.find(x => !ampliada(x) && x.score >= UMBRAL_OK && x.score >= r[0].score - 0.06);
+  if (original) return original;
+  if (r.length > 1 && r[0].bruto - r[1].bruto < 0.03) {
+    return r.slice(0, 3).filter(x => x.bruto >= r[0].bruto - 0.03)
       .sort((a, b) => (a.c.releaseDate || "9").localeCompare(b.c.releaseDate || "9"))[0];
-    return orig;
   }
-  return r[0] || null;
+  return r[0];
 }
 
 // "PT43M12S" → 43.2
